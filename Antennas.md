@@ -36,7 +36,7 @@ Graphs for all the tested antennas can be found in `graphs`, the s1p file they w
 
 ### Delock 88416
 ?
-<img width="1484" height="1644" alt="Delock_88416_SWR" src="https://github.com/user-attachments/assets/c51590c4-29fa-4c33-a66d-fa07a9e87d95" />
+<img alt="Delock_88416_SWR" src="https://github.com/user-attachments/assets/c51590c4-29fa-4c33-a66d-fa07a9e87d95" />
 
 ### Vievre
 [Shop EU](https://www.amazon.de/dp/B0D9NBCM6D)
