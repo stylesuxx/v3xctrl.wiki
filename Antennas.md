@@ -38,31 +38,31 @@ Graphs for all the tested antennas can be found in `graphs`, the s1p file they w
 ?
 
 ### Vievre
-https://www.amazon.de/dp/B0D9NBCM6D
+[Shop EU](https://www.amazon.de/dp/B0D9NBCM6D)
 
 ### Nelawya
-https://www.amazon.de/dp/B0BG6PLX2L
+[Shop EU](https://www.amazon.de/dp/B0BG6PLX2L)
 
 ### Retoo
-https://www.amazon.de/dp/B09MZ84YS6
+[Shop EU](https://www.amazon.de/dp/B09MZ84YS6)
 
 ### Noname_01
-https://www.amazon.de/dp/B0DL5LHY9P
+[Shop EU](https://www.amazon.de/dp/B0DL5LHY9P)
 
 ### Noname_02
-https://botland.de/lte-antennen/17836-antenne-lte-8db-sma-19cm-2st-5907621817305.html
+[Shop EU](https://botland.de/lte-antennen/17836-antenne-lte-8db-sma-19cm-2st-5907621817305.html)
 
 ### Flex_01
-https://de.aliexpress.com/item/1005004221609925.html
+[Shop EU](https://de.aliexpress.com/item/1005004221609925.html)
 
 ### DollaTek_Lora
-https://www.amazon.de/dp/B07QXPN3YR
+[Shop EU](https://www.amazon.de/dp/B07QXPN3YR)
 
 ### Emsea
-https://www.amazon.de/dp/B0DCZFRDJG
+[Shop EU](https://www.amazon.de/dp/B0DCZFRDJG)
 
 ### EuAcesry
-https://www.amazon.de/dp/B0DPMTG5BG
+[Shop EU](https://www.amazon.de/dp/B0DPMTG5BG)
 
 ### Bingfu
-https://www.amazon.de/dp/B09MYBS23C
+[Shop EU](https://www.amazon.de/dp/B09MYBS23C)
