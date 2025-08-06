@@ -36,44 +36,55 @@ Graphs for all the tested antennas can be found in `graphs`, the s1p file they w
 
 ### Delock 88416
 ?
+
 <img alt="Delock_88416_SWR" src="https://github.com/user-attachments/assets/c51590c4-29fa-4c33-a66d-fa07a9e87d95" />
 
 ### Vievre
 [Shop EU](https://www.amazon.de/dp/B0D9NBCM6D)
+
 <img alt="Vievre_SWR" src="https://github.com/user-attachments/assets/bf76cb04-8de1-4d59-8626-b8f05ad8182a" />
 
 ### Nelawya
 [Shop EU](https://www.amazon.de/dp/B0BG6PLX2L)
+
 <img alt="Nelawya_SWR" src="https://github.com/user-attachments/assets/22a89329-2edd-4fd5-96e7-8267feb594cb" />
 
 ### Retoo
 [Shop EU](https://www.amazon.de/dp/B09MZ84YS6)
+
 <img alt="Retoo_SWR" src="https://github.com/user-attachments/assets/c496a197-fb0c-4c38-b604-61ae59f55f2b" />
 
 ### Noname_01
 [Shop EU](https://www.amazon.de/dp/B0DL5LHY9P)
+
 <img alt="Noname_01_SWR" src="https://github.com/user-attachments/assets/06747eb9-0c61-4e23-b960-c8d1beb07e17" />
 
 ### Noname_02
 [Shop EU](https://botland.de/lte-antennen/17836-antenne-lte-8db-sma-19cm-2st-5907621817305.html)
+
 <img alt="Noname_02_SWR" src="https://github.com/user-attachments/assets/e2b58b7a-d56a-4e9b-8e2e-1a08618e99a5" />
 
 ### Flex_01
 [Shop EU](https://de.aliexpress.com/item/1005004221609925.html)
+
 <img alt="Flex_01_SWR" src="https://github.com/user-attachments/assets/68b39727-e97b-4e80-8d70-4faa8cea5dab" />
 
 ### DollaTek_Lora
 [Shop EU](https://www.amazon.de/dp/B07QXPN3YR)
+
 <img alt="DollaTek_Lora_SWR" src="https://github.com/user-attachments/assets/dbd0a298-51f5-4e68-894b-e152651c4736" />
 
 ### Emsea
 [Shop EU](https://www.amazon.de/dp/B0DCZFRDJG)
+
 <img alt="Emsea_SWR" src="https://github.com/user-attachments/assets/e4577193-172a-47bf-ab80-46f36874f99b" />
 
 ### EuAcesry
 [Shop EU](https://www.amazon.de/dp/B0DPMTG5BG)
+
 <img alt="EuAcesry_SWR" src="https://github.com/user-attachments/assets/d748192e-eac2-4225-8dea-aa44b99bb182" />
 
 ### Bingfu
 [Shop EU](https://www.amazon.de/dp/B09MYBS23C)
+
 <img alt="Bingfu_SWR" src="https://github.com/user-attachments/assets/793904ff-ef05-42c3-ae22-3a00265840b6" />
