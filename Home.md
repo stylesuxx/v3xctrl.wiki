@@ -6,3 +6,4 @@ This is the Main entry point, have a look to the right to see what we have in st
 * [Compatible Hardware]()
 * [Pinout]()
 * [Tested Carriers]()
+* [Developer manual]()
