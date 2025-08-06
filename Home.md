@@ -2,7 +2,7 @@ Welcome to the v3xctrl wiki!
 
 This is the Main entry point, have a look to the right to see what we have in store for you, some highlights:
 
-* [Terminology]()
+* [Terminology](/stylesuxx/v3xctrl/wiki/Terminology)
 * [Compatible Hardware](/stylesuxx/v3xctrl/wiki/Hardware)
 * [How to connect hardware to your RPi](/stylesuxx/v3xctrl/wiki/Pinout)
 * [Best carriers to use](/stylesuxx/v3xctrl/wiki/Carriers)
