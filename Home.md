@@ -1,0 +1,8 @@
+Welcome to the v3xctrl wiki!
+
+This is the Main entry point, have a look to the right to see what we have in store for you, some highlights:
+
+* [Terminology]()
+* [Compatible Hardware]()
+* [Pinout]()
+* [Tested Carriers]()
