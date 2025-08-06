@@ -4,6 +4,6 @@ This is the Main entry point, have a look to the right to see what we have in st
 
 * [Terminology]()
 * [Compatible Hardware](/stylesuxx/v3xctrl/wiki/Hardware)
-* [Pinout]()
-* [Tested Carriers](/stylesuxx/v3xctrl/wiki/Carriers)
+* [How to connect hardware to your RPi](/stylesuxx/v3xctrl/wiki/Pinout)
+* [Best carriers to use](/stylesuxx/v3xctrl/wiki/Carriers)
 * [Developer manual](/stylesuxx/v3xctrl/wiki/Development)
