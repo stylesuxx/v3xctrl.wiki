@@ -3,7 +3,7 @@ Welcome to the v3xctrl wiki!
 This is the Main entry point, have a look to the right to see what we have in store for you, some highlights:
 
 * [Terminology]()
-* [Compatible Hardware]()
+* [Compatible Hardware](/stylesuxx/v3xctrl/wiki/Hardware)
 * [Pinout]()
-* [Tested Carriers]()
+* [Tested Carriers](/stylesuxx/v3xctrl/wiki/Carriers)
 * [Developer manual](/stylesuxx/v3xctrl/wiki/Development)
