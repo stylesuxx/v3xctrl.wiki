@@ -48,3 +48,23 @@ Control packets are sent based on input changes. Input is sampled in a **game lo
 
 * Truncate timestamps to save a few bytes.
 * Use shorter payload keys to further reduce packet size.
+
+## Failsafe System
+
+Failsafe is an action triggered when a disconnect occurs in the UDP communication system. It acts as a safety mechanism to handle loss of connection.
+
+The UDP receiver cycles through three states:
+* Waiting – Idle, waiting for a connection.
+* Connected – A connection has been established.
+* Disconnected – The connection was lost or timed out.
+
+These states transition in a strict sequence:
+Waiting → Connected → Disconnected → Waiting
+
+Each transition is event-based, and these events can be subscribed to in order to perform custom actions.
+
+Example:
+If a failsafe timeout is set to 1000ms (1 second), and no data is received during that time:
+1. The system marks the receiver as Disconnected
+2. A Disconnect event is fired
+3. The Failsafe action is executed
