@@ -20,4 +20,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] OSD settings visible without restart
 * [ ] Gamepad inputs detected
 * [ ] Keyboard inputs detected
-
+* [ ] Throttle widget updates on input
+* [ ] Steering widget updates on input
+* [ ] Debug widgets are updating correctly
+* [ ] Reception widget is updating correctly
+* [ ] Battery widget is updating correctly
