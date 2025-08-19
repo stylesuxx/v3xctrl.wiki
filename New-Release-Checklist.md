@@ -28,3 +28,12 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Saving settings is working
 * [ ] Can quit through menu
 * [ ] Debug flag shows additional output
+
+### Streamer
+
+### UDP Relay
+* [ ] Discord Bot replies to ID requests
+* [ ] Streamer can connect with valid ID
+* [ ] Viewer can connect with valid ID
+* [ ] Streamer is rejected with invalid ID
+* [ ] Viewer is rejected with invalid ID
