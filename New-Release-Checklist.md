@@ -13,8 +13,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Can switch tabs
 * [ ] OSD elements can be enabled/disabled
 * [ ] Input tab detects gamepad for calibration
-* [ ] Gamepad calibration is working
-* [ ] Keyboard re-mapping is working
+* [ ] Can calibrate Gamepad
+* [ ] Can remap Key-bindings
 * [ ] Can start/stop video from Streamer tab
 * [ ] Can close menu
 * [ ] OSD settings visible without restart
@@ -25,3 +25,6 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Debug widgets are updating correctly
 * [ ] Reception widget is updating correctly
 * [ ] Battery widget is updating correctly
+* [ ] Saving settings is working
+* [ ] Can quit through menu
+* [ ] Debug flag shows additional output
