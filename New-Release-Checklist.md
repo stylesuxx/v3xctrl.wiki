@@ -1,10 +1,14 @@
+## Quick function check
 * [ ] Viewer starts
 * [ ] Streamer starts
 * [ ] Direct connection is working
 * [ ] Relay connection is working
 
 
-## Viewer
+## In depth check
+Most issues should be caught by the extensive test suite, a manual check should still be performed, especially before major releases.
+
+### Viewer
 * [ ] Can open menu
 * [ ] Can switch tabs
 * [ ] OSD elements can be enabled/disabled
