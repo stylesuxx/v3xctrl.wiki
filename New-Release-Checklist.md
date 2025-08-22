@@ -37,3 +37,10 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Viewer can connect with valid ID
 * [ ] Streamer is rejected with invalid ID
 * [ ] Viewer is rejected with invalid ID
+
+### UDP Relay (checked on server)
+* [ ] Session does not time out as long as either streamer or viewer are still connected
+* [ ] Mapping times out after Viewer disconnects
+* [ ] Viewer can re-connect after mapping timed out
+* [ ] Session times out after both, viewer and streamer disconnect
+* [ ] New session can be established
