@@ -4,7 +4,6 @@
 * [ ] Direct connection is working
 * [ ] Relay connection is working
 
-
 ## In depth check
 Most issues should be caught by the extensive test suite, a manual check should still be performed, especially before major releases.
 
@@ -37,6 +36,10 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Viewer can connect with valid ID
 * [ ] Streamer is rejected with invalid ID
 * [ ] Viewer is rejected with invalid ID
+
+#### Edge Cases
+* [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
+
 
 ### UDP Relay (checked on server)
 * [ ] Session does not time out as long as either streamer or viewer are still connected
