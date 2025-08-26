@@ -28,6 +28,12 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Can quit through menu
 * [ ] Debug flag shows additional output
 
+### Viewer & Streamer
+* [ ] Viewer displays video from streamer
+* [ ] Streamer receives commands from viewer
+* [ ] Viewer can turn on/off video from menu
+* [ ] Viewer can shutdown streamer from menu
+
 ### Streamer
 
 ### UDP Relay
@@ -47,3 +53,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Viewer can re-connect after mapping timed out
 * [ ] Session times out after both, viewer and streamer disconnect
 * [ ] New session can be established
+
+### Discord bot
+* [ ] Requesting ID works
+* [ ] Stats are displayed
+* [ ] Stats are only displayed to users with `stats` role
