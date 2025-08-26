@@ -47,14 +47,14 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
 
 
-### UDP Relay (checked on server)
+#### UDP Relay (checked on server)
 * [ ] Session does not time out as long as either streamer or viewer are still connected
 * [ ] Mapping times out after Viewer disconnects
 * [ ] Viewer can re-connect after mapping timed out
 * [ ] Session times out after both, viewer and streamer disconnect
 * [ ] New session can be established
 
-### Discord bot
+#### Discord bot
 * [ ] Requesting ID works
 * [ ] Stats are displayed
 * [ ] Stats are only displayed to users with `stats` role
