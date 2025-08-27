@@ -13,6 +13,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] OSD elements can be enabled/disabled
 * [ ] Input tab detects gamepad for calibration
 * [ ] Can calibrate Gamepad
+* [ ] Saves calibration
+* [ ] Saves calibration for multiple gampepads/wheels
 * [ ] Can remap Key-bindings
 * [ ] Can start/stop video from Streamer tab
 * [ ] Can close menu
