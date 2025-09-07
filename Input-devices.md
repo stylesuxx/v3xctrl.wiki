@@ -1,3 +1,6 @@
+## HID Devices
+In theory you may be able to use every HID device that was detected as "gaming device" based on its descriptor.
+
 ## Gamepads 
 The most gamepads with PC support should be quite usable for control of your vehicle. We recommend a gamepad with trigger (Z-Axis) and/or two analog sticks to precisely control steering and throttle.
 
