@@ -102,3 +102,8 @@ The default route with the lowest priority (or none at all) will be chosen one. 
 ```
 
 This will show through which device the traffic is routed. In this case it is routed through `eth0`, which is the RDNIS modem.
+
+### Modem keeps disconnecting
+When you see the modem to connect, disconnect and re-enummerate in DMESG, it indicates a bad connection.
+
+This might especially be a problem with the modem that comes with pogo pins. The best way to fix this is to remove the pogo pins and solder directly to the pads. This can be a bit finecky. Alternatively it can also help to tin the pads slightly.
