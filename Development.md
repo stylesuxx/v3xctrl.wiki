@@ -61,7 +61,7 @@ Then follow the same steps as above to fetch the repo, install dependencies, and
 
 To activate the venv you have created you need to run the activate file that has been created within the scripts folder. (instead of source ./venv/bin/activate)
 ```Powershell
-.\venv\Scripts\activate
+./venv/Scripts/activate
 ```
 
 
