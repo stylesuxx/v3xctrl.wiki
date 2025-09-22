@@ -36,7 +36,7 @@ source ./venv/bin/activate
 Install dependencies and run the GUI:
 
 ```bash
-pip install -r ./build/requirements/develop.txt
+pip install -r ./build/requirements/viewer.txt
 
 cd src
 python -m v3xctrl_ui.main
