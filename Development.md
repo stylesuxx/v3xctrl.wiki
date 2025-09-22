@@ -59,6 +59,12 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope Process
 
 Then follow the same steps as above to fetch the repo, install dependencies, and run the GUI.
 
+To activate the venv you have created you need to run the activate file that has been created within the scripts folder. (instead of source ./venv/bin/activate)
+```Powershell
+.\venv\Scripts\activate
+```
+
+
 ## Streamer
 
 > For development, it’s strongly recommended to use the provided custom PiOS image as a starting point.
