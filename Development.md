@@ -24,7 +24,7 @@ pyenv global 3.11.9
 python --version
 ```
 
-Clone the repo, create a virtual environment, and install dependencies:
+Clone the repo and create a virtual environment:
 
 ```bash
 git clone git@github.com:stylesuxx/v3xctrl.git
@@ -33,7 +33,14 @@ python -m venv ./venv
 source ./venv/bin/activate
 ```
 
-Install dependencies and run the GUI:
+Install 3rd party libraries:
+* libcairo2
+
+```bash
+sudo apt install libcairo2
+```
+
+Install python dependencies and run the GUI:
 
 ```bash
 pip install -r ./build/requirements/viewer.txt
@@ -63,7 +70,6 @@ To activate the venv you have created you need to run the activate file that has
 ```Powershell
 ./venv/Scripts/activate
 ```
-
 
 ## Streamer
 
