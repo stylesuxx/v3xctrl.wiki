@@ -1,28 +1,29 @@
 ## Why does my framerate drop while there are no big changes in the image?
-This one is a bit un-intuitive and one needs to understand how the video pipeline works in more detail. This is a simplified view, to illustrate the relevant parts.
 
+This one is a bit counter-intuitive, and you need to understand how the video pipeline works in more detail. This is a simplified view to illustrate the relevant parts:
 
 ```
 Camera (@30FPS) -> Queue -> Encoder -> Transmitter -> (NETWORK) -> Receiver -> Decoder -> Display(@60FPS)
 ```
 
-The camera feeds images with 30FPS into the Queue, the Queue is leaky, meaning it keeps only the latest 10 (for example) frames and drops all older ones. The encoder encodes as fast as it can and pushes UDP packets out via UDP transmitter. The Receiver decodes the incoming frames and displays them, priority being the newest image being displayed as fast as possible.
+The camera feeds images at 30 FPS into the queue. The queue is leaky, meaning it keeps only the latest 10 frames (for example) and drops all older ones. The encoder encodes frames as fast as it can and pushes UDP packets out via the transmitter. The receiver decodes the incoming frames and displays them, prioritizing the newest image to be displayed as quickly as possible.
 
-Now there are a couple things to keep in mind:
-* The displayed framerate is the amount of frames being RENDERED per second, not the amount of actually received frames
-* Video is processes in "real-time", this wording is wrong, as there is nothing "real-time" in computing, nothing is instantaneous, best case it feels to us like it was
-* Encoding times vary - the less change there is from frame to frame, the faster the encoder can encode (this is not true for every encoder, but is true for the h264 encoder on the RPi Zero)
+A few things to keep in mind:
 
-There are now 2 extreme scenarios
+* The displayed frame rate is the number of frames **rendered per second**, not the number of frames actually received.
+* Video is **processed in "real-time"**, but this wording is misleading: nothing in computing is truly real-time, and nothing is instantaneous. At best, it feels real-time to us.
+* Encoding times vary — the less change there is between frames, the faster the encoder can encode them. (This is not true for every encoder, but it is true for the H.264 encoder on the RPi Zero.)
 
-### Scenario 1
-The image is basically static, not much changes between images.
-
-The queue never gets bigger than 3 images, because the encoder can push out new images very quickly, we can also define this as a latency of 3 frames: While the receiver displays a frame, there are 3 newer frames in the queue ready to be encoded and transmitted. The transmitter has no synchronisation, so it pushes packets out as fast as it can, resulting in a high burst of images, so multiple images arrive at the receiver in a short period of time, faster than they can be displayed: We display with 60 FPS, when frames arrive with 180 FPS, only every 3 arriving frame will be displayed, resulting in 2/3 frames being dropped.
+There are two extreme scenarios:
 
 ### Scenario 1
-The image is changing constantly, there is lots of movement.
+> The image is basically static; not much changes between frames.
 
-The encoder takes a longer time to encode each frame, the queue grows to its maximum of 10 - this results in a latency of 10 frames: While the receiver displays a frame, there are 10 newer frames in the queue ready to be processed. This now on the other hand results in a lower rate of burst, the images arriving in a more processable amount, so the receiver can display them without having to throw any of them away, simply because there is no newer one to be displayed, this now results in a higher video frame-rate - since more of the received images can be rendered.
+The queue never gets bigger than three images because the encoder can push out new images very quickly. We can define this as a latency of three frames: while the receiver displays a frame, there are three newer frames in the queue ready to be encoded and transmitted. The transmitter has no synchronization, so it pushes packets out as fast as it can, resulting in bursts of images. Multiple images arrive at the receiver in a short period of time, faster than they can be displayed. For example, if the display renders at 60 FPS but frames arrive in bursts equivalent to 180 FPS, only every third arriving frame is displayed, and two-thirds of the frames are dropped.
 
-And this is where the un-intuitivitness comes in: More movement in the image, resulting in higher frame-rate, but as we just saw, that's not the full truth - it is higher frame-rate AND a lower latency.
+### Scenario 2
+> The image is changing constantly; there is lots of movement.
+
+The encoder takes longer to encode each frame, so the queue grows to its maximum of 10 frames. This results in a latency of 10 frames: while the receiver displays a frame, there are 10 newer frames in the queue waiting to be processed. The bursts are now smaller, and frames arrive at a more manageable rate. The receiver can display each frame without dropping any, simply because there is no newer frame to replace it. This results in a **higher video frame rate**, as more of the received images can actually be rendered.
+
+And this is where the counter-intuitive behavior comes in: more movement in the image results in **higher frame rate**, but as we just saw, it also results in **higher latency**.
