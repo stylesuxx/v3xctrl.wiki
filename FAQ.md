@@ -11,7 +11,7 @@ The camera feeds images at 30 FPS into the queue. The queue is leaky, meaning it
 A few things to keep in mind:
 
 * The displayed frame rate is the number of frames **rendered per second**, not the number of frames actually received.
-* Video is **processed in "real-time"**, but this wording is misleading: nothing in computing is truly real-time, and nothing is instantaneous. At best, it feels real-time to us.
+* Video is **processed in "real-time"**, but this wording is misleading: nothing in computing is truly real-time, and nothing is instantaneous. At best, it feels real-time to us - there is always some kind of latency.
 * Encoding times vary — the less change there is between frames, the faster the encoder can encode them. (This is not true for every encoder, but it is true for the H.264 encoder on the RPi Zero.)
 
 There are two extreme scenarios:
