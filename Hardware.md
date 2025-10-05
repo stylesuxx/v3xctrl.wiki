@@ -7,6 +7,28 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 * [PiCam V3 (Wide) - only cam so far with HDR](https://www.raspberrypi.com/products/camera-module-3/)
 * [INA231](https://aliexpress.com/item/1005008863593081.html) - smallest breakout board for the INA current/voltage sensor
 
+## Cameras
+### Raspberry Pi Cam V3
+
+#### Pros
+* HDR
+* different FOV Lens options
+* Comes in No IR option for darkness
+
+#### Cons
+* autofocus (thus the lens is moving)
+
+
+### Arducam 12MP IMX708 HDR Wide Angle
+
+#### Pros
+* HDR
+* M12 lens - different lenses possible
+* very small PCB form factor
+
+#### Cons
+* availability
+
 ## Tested
 
 ### Modems
