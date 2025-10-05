@@ -8,26 +8,16 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 * [INA231](https://aliexpress.com/item/1005008863593081.html) - smallest breakout board for the INA current/voltage sensor
 
 ## Cameras
-### Raspberry Pi Cam V3
 
-#### Pros
-* HDR
-* different FOV Lens options
-* Comes in No IR option for darkness
+| Cam | Pros | Cons |
+|-----|------|------|
+|Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive |
+|Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive |
+|Arducam OV5447|+ fixed focus<br/> + Inexpensive<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>|
 
-#### Cons
-* autofocus (thus the lens is moving)
+* (*) Autofocus is a downside because the lens will shake during operation
+* (**) M12 lenses are a standard and can be changed for other lenses
 
-
-### Arducam 12MP IMX708 HDR Wide Angle
-
-#### Pros
-* HDR
-* M12 lens - different lenses possible
-* very small PCB form factor
-
-#### Cons
-* availability
 
 ## Tested
 
