@@ -2,8 +2,8 @@ Connect your periperals according to the following pinout:
 
 | GPIO | Protocol | Function |
 |------|----------|----------|
-| 3 | I2C | SDA (INA) |
-| 5 | I2C | SCL (INA) |
+| 2 | I2C | SDA (INA) |
+| 3 | I2C | SCL (INA) |
 | 14| UART0 | TX (Debug console) |
 | 15| UART0 | RX (Debug console) |
 | 13| PWM | Servo |
