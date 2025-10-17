@@ -2,7 +2,7 @@ The GUI is designed to be straightforward to use.
 
 Press `[ESC]` at any time to toggle the menu.
 
-Some settings require a **GUI restart** to take effect. Where this applies, a note is shown next to the setting.
+Settings will be applied after you hit the "Save" button and click "Back".
 
 ## Debug output
 For troubleshooting, you can run the GUI with debug logging enabled:
