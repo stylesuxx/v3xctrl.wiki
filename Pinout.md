@@ -1,13 +1,13 @@
 Connect your periperals according to the following pinout:
 
-| GPIO | Protocol | Function |
-|------|----------|----------|
-| 2 | I2C | SDA (INA) |
-| 3 | I2C | SCL (INA) |
-| 14| UART0 | TX (Debug console) |
-| 15| UART0 | RX (Debug console) |
-| 13| PWM | Servo |
-| 18| PWM | Speed-controller |
+| GPIO | Pin | Protocol | Function |
+|------|-----|----------|----------|
+| 2 | 3 | I2C | SDA (INA) |
+| 3 | 5 | I2C | SCL (INA) |
+| 14| 8 | UART0 | TX (Debug console) |
+| 15| 10| UART0 | RX (Debug console) |
+| 13| 33| PWM | Servo |
+| 18| 12| PWM | Speed-controller |
 
 > Some pins might be configurable, but wiring up like this will be the easiest, most consistent and reliable way.
 
