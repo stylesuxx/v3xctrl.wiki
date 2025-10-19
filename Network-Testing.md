@@ -9,14 +9,16 @@ On the machine you are running the viewer on, also install `iperf3`. This will o
 
 > **NOTE:** Preferably test on the same port that you are using for your video stream. In the example this will be `9999`.
 
-### On the server, run
+### Server
+On the server run:
 ```
 iperf3 -s -p 9999
 ```
 
 Make sure that port `9999` is forwarded on your router.
 
-### On the streamer, run
+### Streamer
+On the streamer run:
 ```
 iperf3 -c <server-ip> -u -b 2M -t 60 -p 9999 -l 1400 --get-server-output
 ```
@@ -108,3 +110,4 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 * Run a couple tests and average result.
 * Matching stream bitrate - the test runs at 2Mbps, close to the default 1.8Mbps - adapt this to your actual bitrate for results closest to reality
 * the `-l` parameter is payload size, match this to your MTU value in the `gstreamer` transmitter
+* You can play around with the `-b` Parameter to get a feeling on what your maximum bitrate should be
