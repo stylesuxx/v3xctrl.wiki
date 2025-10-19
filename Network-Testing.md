@@ -1,6 +1,11 @@
 Sometimes it might be required to test the network for debugging purposes.
 
-On the streamer, install `iperf3`. On the machine you are running the viewer on, also install `iperf3`. This will only work in direct mode with a fixed IP (or DynDNS for that matter).
+On the streamer, install `iperf3`:
+```bash
+sudo apt install iperf3
+```
+
+On the machine you are running the viewer on, also install `iperf3`. This will only work in direct mode with a fixed IP (or DynDNS for that matter).
 
 > **NOTE:** Preferably test on the same port that you are using for your video stream. In the example this will be `9999`.
 
