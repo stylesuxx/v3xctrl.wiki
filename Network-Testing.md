@@ -18,7 +18,7 @@ Make sure that port `9999` is forwarded on your router.
 
 ### On the streamer, run
 ```
-iperf3 -c <server-ip> -u -b 10M -t 30 -p 9999 --get-server-output
+iperf3 -c <server-ip> -u -b 2M -t 60 -p 9999 -l 1400 --get-server-output
 ```
 
 The interesting output is the "server output" section. It will look something like this:
@@ -26,46 +26,75 @@ The interesting output is the "server output" section. It will look something li
 Accepted connection from <streamer-ip>, port 34356
 [  5] local <server-ip> port 9999 connected to <streamer-ip> port 54751
 [ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
-[  5]   0.00-1.00   sec  1.15 MBytes  9.67 Mbits/sec  0.685 ms  0/835 (0%)  
-[  5]   1.00-2.00   sec  1.20 MBytes  10.0 Mbits/sec  0.845 ms  0/866 (0%)  
-[  5]   2.00-3.00   sec  1.19 MBytes  10.0 Mbits/sec  0.802 ms  0/865 (0%)  
-[  5]   3.00-4.00   sec  1.19 MBytes  9.97 Mbits/sec  0.412 ms  1/862 (0.12%)  
-[  5]   4.00-5.00   sec  1.19 MBytes  10.0 Mbits/sec  0.874 ms  0/863 (0%)  
-[  5]   5.00-6.00   sec  1.19 MBytes  9.97 Mbits/sec  0.939 ms  0/861 (0%)  
-[  5]   6.00-7.00   sec  1.20 MBytes  10.0 Mbits/sec  0.260 ms  0/867 (0%)  
-[  5]   7.00-8.00   sec  1.19 MBytes  10.0 Mbits/sec  0.428 ms  0/864 (0%)  
-[  5]   8.00-9.00   sec  1.19 MBytes  10.0 Mbits/sec  0.685 ms  0/863 (0%)  
-[  5]   9.00-10.00  sec  1.19 MBytes  9.96 Mbits/sec  0.760 ms  1/861 (0.12%)  
-[  5]  10.00-11.00  sec  1.19 MBytes  9.95 Mbits/sec  0.471 ms  2/861 (0.23%)  
-[  5]  11.00-12.00  sec  1.20 MBytes  10.1 Mbits/sec  0.275 ms  0/868 (0%)  
-[  5]  12.00-13.00  sec  1.19 MBytes  10.0 Mbits/sec  0.529 ms  0/863 (0%)  
-[  5]  13.00-14.00  sec  1.19 MBytes  9.95 Mbits/sec  0.545 ms  1/860 (0.12%)  
-[  5]  14.00-15.00  sec  1.19 MBytes  10.0 Mbits/sec  0.610 ms  0/865 (0%)  
-[  5]  15.00-16.00  sec  1.19 MBytes  9.97 Mbits/sec  0.582 ms  4/865 (0.46%)  
-[  5]  16.00-17.00  sec  1.19 MBytes  9.97 Mbits/sec  1.104 ms  0/861 (0%)  
-[  5]  17.00-18.00  sec  1.17 MBytes  9.85 Mbits/sec  0.967 ms  0/850 (0%)  
-[  5]  18.00-19.00  sec  1.21 MBytes  10.2 Mbits/sec  0.406 ms  0/878 (0%)  
-[  5]  19.00-20.00  sec  1.18 MBytes  9.88 Mbits/sec  0.423 ms  8/861 (0.93%)  
-[  5]  20.00-21.00  sec  1.19 MBytes  10.0 Mbits/sec  0.476 ms  1/866 (0.12%)  
-[  5]  21.00-22.00  sec  1.19 MBytes  9.97 Mbits/sec  0.983 ms  1/862 (0.12%)  
-[  5]  22.00-23.00  sec  1.17 MBytes  9.85 Mbits/sec  1.557 ms  0/850 (0%)  
-[  5]  23.00-24.00  sec  1.21 MBytes  10.1 Mbits/sec  0.656 ms  3/878 (0.34%)  
-[  5]  24.00-25.00  sec  1.18 MBytes  9.92 Mbits/sec  0.491 ms  2/858 (0.23%)  
-[  5]  25.00-26.00  sec  1.20 MBytes  10.0 Mbits/sec  0.943 ms  0/867 (0%)  
-[  5]  26.00-27.00  sec  1.19 MBytes  9.95 Mbits/sec  0.714 ms  2/861 (0.23%)  
-[  5]  27.00-28.00  sec  1.20 MBytes  10.1 Mbits/sec  0.372 ms  0/868 (0%)  
-[  5]  28.00-29.00  sec  1.19 MBytes  9.96 Mbits/sec  0.320 ms  0/860 (0%)  
-[  5]  29.00-30.00  sec  1.19 MBytes  10.0 Mbits/sec  0.940 ms  1/865 (0.12%)  
-[  5]  30.00-30.03  sec  33.9 KBytes  9.98 Mbits/sec  0.804 ms  0/24 (0%)  
+[  5]   0.00-1.00   sec   242 KBytes  1.98 Mbits/sec  1.092 ms  0/171 (0%)  
+[  5]   1.00-2.00   sec   245 KBytes  2.00 Mbits/sec  1.463 ms  0/173 (0%)  
+[  5]   2.00-3.00   sec   246 KBytes  2.02 Mbits/sec  1.514 ms  0/174 (0%)  
+[  5]   3.00-4.00   sec   243 KBytes  1.99 Mbits/sec  1.469 ms  0/172 (0%)  
+[  5]   4.00-5.00   sec   245 KBytes  2.00 Mbits/sec  1.481 ms  0/173 (0%)  
+[  5]   5.00-6.00   sec   245 KBytes  2.00 Mbits/sec  1.189 ms  0/173 (0%)  
+[  5]   6.00-7.00   sec   242 KBytes  1.98 Mbits/sec  1.516 ms  1/172 (0.58%)  
+[  5]   7.00-8.00   sec   245 KBytes  2.00 Mbits/sec  1.431 ms  0/173 (0%)  
+[  5]   8.00-9.00   sec   245 KBytes  2.00 Mbits/sec  2.454 ms  0/173 (0%)  
+[  5]   9.00-10.00  sec   243 KBytes  1.99 Mbits/sec  1.962 ms  0/172 (0%)  
+[  5]  10.00-11.00  sec   245 KBytes  2.00 Mbits/sec  3.146 ms  0/173 (0%)  
+[  5]  11.00-12.00  sec   245 KBytes  2.00 Mbits/sec  1.809 ms  0/173 (0%)  
+[  5]  12.00-13.00  sec   243 KBytes  1.99 Mbits/sec  2.192 ms  0/172 (0%)  
+[  5]  13.00-14.00  sec   245 KBytes  2.00 Mbits/sec  0.901 ms  0/173 (0%)  
+[  5]  14.00-15.00  sec   242 KBytes  1.98 Mbits/sec  0.758 ms  1/172 (0.58%)  
+[  5]  15.00-16.00  sec   245 KBytes  2.00 Mbits/sec  2.244 ms  0/173 (0%)  
+[  5]  16.00-17.00  sec   245 KBytes  2.00 Mbits/sec  0.587 ms  0/173 (0%)  
+[  5]  17.00-18.00  sec   242 KBytes  1.98 Mbits/sec  1.495 ms  0/171 (0%)  
+[  5]  18.00-19.00  sec   245 KBytes  2.00 Mbits/sec  1.407 ms  1/174 (0.57%)  
+[  5]  19.00-20.00  sec   245 KBytes  2.00 Mbits/sec  2.603 ms  0/173 (0%)  
+[  5]  20.00-21.00  sec   243 KBytes  1.99 Mbits/sec  1.016 ms  0/172 (0%)  
+[  5]  21.00-22.00  sec   245 KBytes  2.00 Mbits/sec  1.290 ms  0/173 (0%)  
+[  5]  22.00-23.00  sec   245 KBytes  2.00 Mbits/sec  1.011 ms  0/173 (0%)  
+[  5]  23.00-24.00  sec   243 KBytes  1.99 Mbits/sec  0.691 ms  0/172 (0%)  
+[  5]  24.00-25.00  sec   245 KBytes  2.00 Mbits/sec  1.268 ms  0/173 (0%)  
+[  5]  25.00-26.00  sec   245 KBytes  2.00 Mbits/sec  2.551 ms  0/173 (0%)  
+[  5]  26.00-27.00  sec   243 KBytes  1.99 Mbits/sec  1.510 ms  0/172 (0%)  
+[  5]  27.00-28.00  sec   245 KBytes  2.00 Mbits/sec  1.103 ms  0/173 (0%)  
+[  5]  28.00-29.00  sec   245 KBytes  2.00 Mbits/sec  1.283 ms  0/173 (0%)  
+[  5]  29.00-30.00  sec   243 KBytes  1.99 Mbits/sec  1.469 ms  0/172 (0%)  
+[  5]  30.00-31.00  sec   243 KBytes  1.99 Mbits/sec  0.882 ms  0/172 (0%)  
+[  5]  31.00-32.00  sec   245 KBytes  2.00 Mbits/sec  0.595 ms  0/173 (0%)  
+[  5]  32.00-33.00  sec   245 KBytes  2.00 Mbits/sec  1.181 ms  0/173 (0%)  
+[  5]  33.00-34.00  sec   245 KBytes  2.00 Mbits/sec  1.283 ms  0/173 (0%)  
+[  5]  34.00-35.00  sec   245 KBytes  2.00 Mbits/sec  1.313 ms  0/173 (0%)  
+[  5]  35.00-36.00  sec   242 KBytes  1.98 Mbits/sec  1.023 ms  1/172 (0.58%)  
+[  5]  36.00-37.00  sec   245 KBytes  2.00 Mbits/sec  1.355 ms  0/173 (0%)  
+[  5]  37.00-38.00  sec   228 KBytes  1.87 Mbits/sec  1.487 ms  12/173 (6.9%)  
+[  5]  38.00-39.00  sec   243 KBytes  1.99 Mbits/sec  6.699 ms  0/172 (0%)  
+[  5]  39.00-40.00  sec   245 KBytes  2.00 Mbits/sec  1.390 ms  0/173 (0%)  
+[  5]  40.00-41.00  sec   245 KBytes  2.00 Mbits/sec  0.744 ms  0/173 (0%)  
+[  5]  41.00-42.00  sec   235 KBytes  1.92 Mbits/sec  6.339 ms  4/170 (2.4%)  
+[  5]  42.00-43.00  sec   247 KBytes  2.03 Mbits/sec  2.109 ms  0/175 (0%)  
+[  5]  43.00-44.00  sec   245 KBytes  2.00 Mbits/sec  1.451 ms  0/173 (0%)  
+[  5]  44.00-45.00  sec   243 KBytes  1.99 Mbits/sec  0.678 ms  0/172 (0%)  
+[  5]  45.00-46.00  sec   245 KBytes  2.00 Mbits/sec  1.730 ms  0/173 (0%)  
+[  5]  46.00-47.00  sec   243 KBytes  1.99 Mbits/sec  1.291 ms  0/172 (0%)  
+[  5]  47.00-48.00  sec   243 KBytes  1.99 Mbits/sec  1.777 ms  0/172 (0%)  
+[  5]  48.00-49.00  sec   245 KBytes  2.00 Mbits/sec  0.597 ms  0/173 (0%)  
+[  5]  49.00-50.00  sec   243 KBytes  1.99 Mbits/sec  1.951 ms  1/173 (0.58%)  
+[  5]  50.00-51.00  sec   245 KBytes  2.00 Mbits/sec  1.422 ms  0/173 (0%)  
+[  5]  51.00-52.00  sec   245 KBytes  2.00 Mbits/sec  1.482 ms  0/173 (0%)  
+[  5]  52.00-53.00  sec   243 KBytes  1.99 Mbits/sec  0.826 ms  0/172 (0%)  
+[  5]  53.00-54.00  sec   245 KBytes  2.00 Mbits/sec  0.762 ms  0/173 (0%)  
+[  5]  54.00-55.00  sec   245 KBytes  2.00 Mbits/sec  0.788 ms  0/173 (0%)  
+[  5]  55.00-56.00  sec   243 KBytes  1.99 Mbits/sec  0.737 ms  0/172 (0%)  
+[  5]  56.00-57.00  sec   245 KBytes  2.00 Mbits/sec  1.516 ms  0/173 (0%)  
+[  5]  57.00-58.00  sec   245 KBytes  2.00 Mbits/sec  0.496 ms  0/173 (0%)  
+[  5]  58.00-59.00  sec   243 KBytes  1.99 Mbits/sec  1.351 ms  0/172 (0%)  
+[  5]  59.00-60.00  sec   245 KBytes  2.00 Mbits/sec  1.809 ms  0/173 (0%)  
 - - - - - - - - - - - - - - - - - - - - - - - - -
 [ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
-[  5]   0.00-30.03  sec  35.7 MBytes  9.98 Mbits/sec  0.804 ms  27/25898 (0.1%)  receiver
+[  5]   0.00-60.00  sec  14.3 MBytes  2.00 Mbits/sec  1.809 ms  21/10359 (0.2%)  receiver
 ```
 
 ### Interpreting the results
-The last line shows us the average jitter: **0.804 ms**.
-The last line also shows us packet loss: 0.1%.
-Looking at the jitter column, we want to find the maximum jitter, which is **1.557 ms** - this happened during seconds 22-23.
+The last line shows us the average jitter: **1.809 ms**.
+The last line also shows us packet loss: 0.2%.
+Looking at the jitter column, we want to find the maximum jitter, which is **6.699 ms** - this happened during seconds 38-39.
 
 When looking at the values, the weight is as follows, from most important to least important:
 * Lowest possible max jitter
@@ -73,3 +102,9 @@ When looking at the values, the weight is as follows, from most important to lea
 * Lowest possible average jitter
 
 These metrics should be used when evaluating carriers, modems and antennas. Keep in mind that those tests need to be run under the same conditions to be comparable. Streamer needs to be in the same position, and server has to be the same one. So basically keep everything the same apart from the one thing you are trying to compare.
+
+## Considerations
+* The above test is only running for 60 seconds, consider it running for a longer time-frame to catch thermal throttling, congestion patterns or periodic interference.
+* Run a couple tests and average result.
+* Matching stream bitrate - the test runs at 2Mbps, close to the default 1.8Mbps - adapt this to your actual bitrate for results closest to reality
+* the `-l` parameter is payload size, match this to your MTU value in the `gstreamer` transmitter
