@@ -98,8 +98,8 @@ Looking at the jitter column, we want to find the maximum jitter, which is **6.6
 
 When looking at the values, the weight is as follows, from most important to least important:
 * Lowest possible max jitter
-* Lowest possible packet loss
 * Lowest possible average jitter
+* Lowest possible packet loss
 
 These metrics should be used when evaluating carriers, modems and antennas. Keep in mind that those tests need to be run under the same conditions to be comparable. Streamer needs to be in the same position, and server has to be the same one. So basically keep everything the same apart from the one thing you are trying to compare.
 
