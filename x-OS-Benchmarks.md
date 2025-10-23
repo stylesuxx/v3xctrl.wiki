@@ -22,6 +22,19 @@ free -h
 ```
 
 ## Debian Bullseye
+### Boot time till login console (serial)
+```
+Startup finished in 9.422s (kernel) + 34.667s (userspace) = 44.089s 
+multi-user.target reached after 34.598s in userspace
+```
+
+### Load
+```
+```
+
+### Resources
+```
+```
 
 ## Debian Trixie
 ### Boot time till login console (serial)
