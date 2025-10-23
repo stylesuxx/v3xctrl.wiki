@@ -30,10 +30,14 @@ multi-user.target reached after 34.598s in userspace
 
 ### Load
 ```
+11:51:04 up 43 min,  1 user,  load average: 1.04, 1.07, 1.01
 ```
 
 ### Resources
 ```
+               total        used        free      shared  buff/cache   available
+Mem:           419Mi       183Mi       123Mi        26Mi       111Mi       154Mi
+Swap:           99Mi       3.0Mi        96Mi
 ```
 
 ## Debian Trixie
