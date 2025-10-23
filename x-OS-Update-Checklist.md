@@ -33,4 +33,4 @@ When updating to a new OS version, this Checklist should help to catch broken fu
 * [ ] rw/ro switch works
 * [ ] SMB share works
 
-After this has been verified, the [Release checklist]() should be checked too.
+After this has been verified, the [Release checklist](/stylesuxx/v3xctrl/wiki/x-New-Release-Checklist) should be checked too.
