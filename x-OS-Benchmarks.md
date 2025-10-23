@@ -1,7 +1,7 @@
 This page is meant to document differences between OS versions:
 
 ## Tests
-### Boot time till login console (serial)
+### Boot time
 
 ```
 systemd-analyze
@@ -22,7 +22,7 @@ free -h
 ```
 
 ## Debian Bullseye
-### Boot time till login console (serial)
+### Boot time
 ```
 Startup finished in 9.422s (kernel) + 34.667s (userspace) = 44.089s 
 multi-user.target reached after 34.598s in userspace
@@ -41,7 +41,7 @@ Swap:           99Mi       3.0Mi        96Mi
 ```
 
 ## Debian Trixie
-### Boot time till login console (serial)
+### Boot time
 ```
 Startup finished in 5.584s (kernel) + 23.014s (userspace) = 28.598s
 multi-user.target reached after 23.011s in userspace.
