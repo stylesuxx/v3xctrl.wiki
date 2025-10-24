@@ -1,5 +1,6 @@
 Sometimes it might be required to test the network for debugging purposes.
 
+## Performance
 On the streamer, install `iperf3`:
 ```bash
 sudo apt install iperf3
@@ -105,9 +106,11 @@ When looking at the values, the weight is as follows, from most important to lea
 
 These metrics should be used when evaluating carriers, modems and antennas. Keep in mind that those tests need to be run under the same conditions to be comparable. Streamer needs to be in the same position, and server has to be the same one. So basically keep everything the same apart from the one thing you are trying to compare.
 
-## Considerations
+### Considerations
 * The above test is only running for 60 seconds, consider it running for a longer time-frame to catch thermal throttling, congestion patterns or periodic interference.
 * Run a couple tests and average result.
 * Matching stream bitrate - the test runs at 2Mbps, close to the default 1.8Mbps - adapt this to your actual bitrate for results closest to reality
 * the `-l` parameter is payload size, match this to your MTU value in the `gstreamer` transmitter
 * You can play around with the `-b` Parameter to get a feeling on what your maximum bitrate should be. You can set it to 100M, the test will then cap out somewhere below that, that will be the absolute maximum you will be able to push through your connection. Keep in mind, that we also need some bandwidth for the control channel, so given this value, try capping your bitrate at 2/3 of that value. But also test if lower bitrates provide similar good image. Just because you _can_ go with a higher bandwith, does not mean you _should_ also consider your data-limits.
+
+## Routing
