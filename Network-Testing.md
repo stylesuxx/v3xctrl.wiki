@@ -114,3 +114,9 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 * You can play around with the `-b` Parameter to get a feeling on what your maximum bitrate should be. You can set it to 100M, the test will then cap out somewhere below that, that will be the absolute maximum you will be able to push through your connection. Keep in mind, that we also need some bandwidth for the control channel, so given this value, try capping your bitrate at 2/3 of that value. But also test if lower bitrates provide similar good image. Just because you _can_ go with a higher bandwith, does not mean you _should_ also consider your data-limits.
 
 ## Routing
+To get a feeling of how your packages are routed, run:
+```
+mtr --udp redezvous.websium.at
+```
+
+Or even better - use the IP address of your Viewer machine if you are using a direct connection. This will show you if there is a particular hop that might be causing issues.
