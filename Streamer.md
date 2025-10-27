@@ -84,3 +84,18 @@ This service is responsible for the control connection between streamer and view
 There is a samba share for the recordings directory. You can access it via `smb://v3xctrl.local/recordings`. Use the username and password are both `v3xctrl`.
 
 Samba is not enabled by default, you need to enable it in the config in the `Extras` section.
+
+## Helpers
+
+There are a couple scripts in place that will assist you with configuration.
+
+### v3xctrl-video-control
+This script will allow you to change parameters of the running video pipeline, this is mainly meant to adjust camera settings on the fly. Unfortunately there is no easy way to see which cameras support which parameters, so this is a bit of a trial and error situation. There are a couple elements that are named and can be changed on the fly:
+
+* `camera`
+
+Examples:
+
+```
+v3xctrl-video-control list camera
+```
