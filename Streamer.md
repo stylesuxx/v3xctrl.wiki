@@ -110,7 +110,10 @@ This script will allow you to change parameters of the running video pipeline, t
 * `udpsink`
 
 #### Recording
-
+* `queue_rec`
+* `parser`
+* `muxer`
+* `filesink`
 
 Examples:
 
