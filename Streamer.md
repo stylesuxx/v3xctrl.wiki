@@ -90,9 +90,27 @@ Samba is not enabled by default, you need to enable it in the config in the `Ext
 There are a couple scripts in place that will assist you with configuration.
 
 ### v3xctrl-video-control
-This script will allow you to change parameters of the running video pipeline, this is mainly meant to adjust camera settings on the fly. Unfortunately there is no easy way to see which cameras support which parameters, so this is a bit of a trial and error situation. There are a couple elements that are named and can be changed on the fly:
+This script will allow you to change parameters of the running video pipeline, this is mainly meant to adjust camera settings on the fly, but you can use it to adjust any of the elements. Unfortunately there is no easy way to see which cameras support which parameters, so this is a bit of a trial and error situation. The following elements are available:
 
+#### Camera Source
 * `camera`
+
+#### Test Source
+* `testsrc`
+* `overlay`
+
+#### Always
+* `input_caps`
+* `queue_encoder`
+* `encoder`
+* `encoder_caps`
+* `t`
+* `queue_udp`
+* `payloader`
+* `udpsink`
+
+#### Recording
+
 
 Examples:
 
