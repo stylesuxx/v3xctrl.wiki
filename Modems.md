@@ -155,3 +155,32 @@ AT*BANDIND?
 ```
 
 Here, the middle number (`3`) is the LTE band currently in use.
+
+## Modem Test
+The following AT commands must be understood by the modem, otherwise ATlib has to be undated accordingly:
+
+```
+# AIR780
+get_allowed_bands()
+AT*BAND?
+
+get_active_band()
+AT*BANDIND?
+
+# LTE
+get_contexts()
+AT+CGDCONT?
+
+get_addresses()
+AT+CGPADDR
+
+# GSM
+get_current_operator()
+AT+COPS?
+
+get_sim_status()
+AT+CPIN?
+
+get_version()
+AT+VER?
+```
