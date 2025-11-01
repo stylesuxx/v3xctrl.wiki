@@ -159,6 +159,8 @@ Here, the middle number (`3`) is the LTE band currently in use.
 ## Modem Test
 The following AT commands must be understood by the modem, otherwise ATlib has to be undated accordingly:
 
+GSM and LTE commands should be understood by any modem, the rest might need some custom adaptations per modem.
+
 ```
 # AIR780
 get_allowed_bands()
@@ -166,6 +168,9 @@ AT*BAND?
 
 get_active_band()
 AT*BANDIND?
+
+get_signal_quality()
+AT+CESQ
 
 # LTE
 get_contexts()
@@ -175,6 +180,9 @@ get_addresses()
 AT+CGPADDR
 
 # GSM
+set_operator_auto()
+AT+COPS=0
+
 get_current_operator()
 AT+COPS?
 
@@ -183,4 +191,10 @@ AT+CPIN?
 
 get_version()
 AT+VER?
+
+enable_location_reporting()
+AT+CREG=2
+
+get_cell_location()
+AT+CREG?
 ```
