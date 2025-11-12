@@ -38,6 +38,9 @@ Most issues should be caught by the extensive test suite, a manual check should 
 
 ### Streamer
 
+* [ ] Streamer starts in AP mode when no known Host WiFi is nearby
+* [ ] Services Autostart when configured to do so
+
 ### UDP Relay
 * [ ] Discord Bot replies to ID requests
 * [ ] Streamer can connect with valid ID
