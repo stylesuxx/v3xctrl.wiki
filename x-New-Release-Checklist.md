@@ -38,7 +38,9 @@ Most issues should be caught by the extensive test suite, a manual check should 
 
 ### Streamer
 
+* [ ] Web interface is accessible in Client mode
 * [ ] Streamer starts in AP mode when no known Host WiFi is nearby
+* [ ] Web interface is accessible in AP mode
 * [ ] Services Autostart when configured to do so
 
 ### UDP Relay
