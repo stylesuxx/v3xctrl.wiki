@@ -34,6 +34,11 @@ If you can connect, you are ready for the next step of the configuration.
 
 If you can not connect, check the [trouble shooting section](/master/docs/Troubleshooting.md#ssh-connection)
 
+## WiFi
+After going through setup via Imager, you most likely already added your Host WiFi. You can add arbitrary other Host WiFi networks. Keep in mind that on startup the streamer will attempt to connect to any of the pre-configured WiFi networks if possible.
+
+> **Note:** Best practice is to only have one Host WiFi configured, this way you can be confident wo which network the streamer will connect. If no pre-configured Host Network is found, the streamer will create an Access Point.
+
 ## Services
 
 After installation there will be a few services available, some of them enabled by default. `systemd` is used for service management and all the services can be controlled by it:
