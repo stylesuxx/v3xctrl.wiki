@@ -39,6 +39,9 @@ After going through setup via Imager, you most likely already added your Host Wi
 
 > **Note:** Best practice is to only have one Host WiFi configured, this way you can be confident wo which network the streamer will connect. If no pre-configured Host Network is found, the streamer will create an Access Point.
 
+### Adding a Host network
+To add another host network, connect via SSH
+
 ### Access Point
 When WiFi is configured to operate in Access Point mode, or no host network is found, the ESSID of the Access Point will be `v3xctrl-$$$ID$$$` where `$$$ID$$$` id a part of your RPis ID, eg.: v3xctrl-c2868cdc.
 
