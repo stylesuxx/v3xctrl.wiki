@@ -49,7 +49,14 @@ sudo nmcli device wifi list --rescan yes
 Then connect to the network, this will create a configuration file in `/data/config/NetworkManager`:
 
 ```bash
-sudo nmcli device wifi add "ExactSSIDFromScan" password "YourPassword"
+sudo nmcli connection add \
+    type wifi \
+    con-name "ConnectionName" \
+    ifname wlan0 \
+    ssid "Exact ESSID from scan" \
+    wifi-sec.key-mgmt wpa-psk \
+    wifi-sec.psk "password" \
+    connection.autoconnect yes
 ```
 
 > **NOTE:** Be aware that this will only add a connection but not connect you. You will only be connected after a reboot.
