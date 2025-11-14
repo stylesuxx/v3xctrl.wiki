@@ -61,6 +61,8 @@ sudo nmcli connection add \
 
 > **NOTE:** Be aware that this will only add a connection but not connect you. You will only be connected after a reboot.
 
+To remove a network, simply delete the config file.
+
 ### Access Point
 When WiFi is configured to operate in Access Point mode, or no host network is found, the ESSID of the Access Point will be `v3xctrl-$$$ID$$$` where `$$$ID$$$` id a part of your RPis ID, eg.: v3xctrl-c2868cdc.
 
