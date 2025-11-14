@@ -46,7 +46,7 @@ To add another host network, connect via SSH and scan for available networks:
 sudo nmcli device wifi list --rescan yes
 ```
 
-Then connect to the network, this will create a configuration file in `/data/config/NetworkManager`:
+Then connect to the network, this will create a configuration file in `/data/config/netplan`:
 
 ```bash
 sudo nmcli connection add \
