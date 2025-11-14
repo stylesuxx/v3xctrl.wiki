@@ -52,7 +52,7 @@ Then connect to the network, this will create a configuration file in `/data/con
 sudo nmcli device wifi add "ExactSSIDFromScan" password "YourPassword"
 ```
 
-> **NOTE:** Be aware that this will obviously disconnect you from your current network and your SSH session will be invalidated.
+> **NOTE:** Be aware that this will only add a connection but not connect you. You will only be connected after a reboot.
 
 ### Access Point
 When WiFi is configured to operate in Access Point mode, or no host network is found, the ESSID of the Access Point will be `v3xctrl-$$$ID$$$` where `$$$ID$$$` id a part of your RPis ID, eg.: v3xctrl-c2868cdc.
