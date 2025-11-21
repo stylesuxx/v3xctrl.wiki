@@ -181,3 +181,32 @@ Once you have found the rough range, you can try to fine tune it to start at the
 ```
 v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 90 --increment 10
 ```
+
+```
+```
+
+And refine it one more time:
+```
+v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 110 --increment 1
+```
+
+```
+--- UDP hole duration test ---
++ Received timeout request:  110.00 OK
++ Received timeout request:  111.00 OK
++ Received timeout request:  112.00 OK
++ Received timeout request:  113.00 OK
++ Received timeout request:  114.00 OK
++ Received timeout request:  115.00 OK
++ Received timeout request:  116.00 OK
++ Received timeout request:  117.00 OK
++ Received timeout request:  118.00 OK
++ Received timeout request:  119.00 OK
++ Received timeout request:  120.00 OK
++ Received timeout request:  121.00 FAILED
+No new request received from client.
+--- Results ---
+Minimum hole lifetime: 120.0s
+```
+
+At this point you can conclude that the NAT keeps a UDP hole open for 120 seconds.
