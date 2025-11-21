@@ -20,6 +20,15 @@ Make sure that port `9999` is forwarded on your router.
 
 ### Streamer
 
+#### Maximum bandwidth test
+
+On the streamer run:
+```bash
+iperf3 -c <server-ip> -u -b 100M -t 60 -p 9999 -l 1400 --get-server-output
+```
+
+This will saturate your connection and show the actual maximum throughput. Look at the final "sender" line to see the peak bitrate achieved. Your video stream target should be around 2/3 of this value to account for the control channel and leave headroom for reliability.
+
 #### Constant bitrate jitter and reliability test
 
 On the streamer run:
