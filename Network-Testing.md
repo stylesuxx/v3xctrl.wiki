@@ -136,9 +136,13 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 * Data usage - Just because you _can_ go with a higher bandwidth, doesn't mean you _should_. Also consider your data limits.
 
 ## Routing
-To get a feeling of how your packages are routed, run:
+To get a feeling of how your packets are routed, run:
 ```
 mtr rendezvous.websium.at
 ```
 
 Or even better - use the IP address of your Viewer machine if you are using a direct connection. This will show you if there is a particular hop that might be causing issues.
+
+Unfortunately routing is not something you can change, but it can help you with debugging networking issues: You can identify hops that are causing issues (high loss or high jitter). This is very useful for comparing different carriers with each other. When looking at loss, focus at the loss at the destination hop first. If you see loss there, then work backwards through the hops to identify where it originates. Loss at an intermediate hop does not tell the full truth - it could just mean that the hop is deprioritizing ICMP replies and not actually dropping your packets.
+
+Generally speaking you are looking for the least loss and lowest jitter. Less than 1% loss is ideal for video streaming, 1-5% is acceptable with modern codecs, and anything above 5% will likely cause visible problems.
