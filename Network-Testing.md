@@ -146,3 +146,38 @@ Or even better - use the IP address of your Viewer machine if you are using a di
 Unfortunately routing is not something you can change, but it can help you with debugging networking issues: You can identify hops that are causing issues (high loss or high jitter). This is very useful for comparing different carriers with each other. When looking at loss, focus at the loss at the destination hop first. If you see loss there, then work backwards through the hops to identify where it originates. Loss at an intermediate hop does not tell the full truth - it could just mean that the hop is deprioritizing ICMP replies and not actually dropping your packets.
 
 Generally speaking you are looking for the least loss and lowest jitter. Less than 1% loss is ideal for video streaming, 1-5% is acceptable with modern codecs, and anything above 5% will likely cause visible problems.
+
+## UDP Hole Duration
+Without going into too much details, mobile devices usually are assigned an local (to the carrier) IP address, so they will not have their dedicated IP address. This makes it difficult to directly access a device behind a mobile carrier NAT. An easy way is to allow the mobile device to "punch a hole" through the carrier NAT, establishing an open channel to a different peer. While this hole is open, the two peers can communicat freely through the port they established the connection through. This hole is kept open as long as traffic flows. It is important to know how long this hole will be open, so that heartbeats can be sent in order to keep the hole open.
+
+In order to test this, there are two scripts in place, you need to first run the server script on the viewer:
+
+```
+python -m src/v3xctrl_self_test.viewer 9999
+```
+
+Then on the streamer run
+```
+v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999
+```
+
+This will test the hole opening duration in 30 second increments.
+
+The output will look like this
+```
+--- UDP hole duration test ---
++ Received timeout request:   30.00 OK
++ Received timeout request:   60.00 OK
++ Received timeout request:   90.00 OK
++ Received timeout request:  120.00 FAILED
+No new request received from client.
+--- Results ---
+Minimum hole lifetime: 90.0s
+```
+
+We now now that the minimum lifetime of the UDP hole is somewhere between 90 and 120 seconds.
+
+Once you have found the rough range, you can try to fine tune it to start at the last known min time and increment by 10 seconds:
+```
+v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 90 --increment 10 --max-timeout 300
+```
