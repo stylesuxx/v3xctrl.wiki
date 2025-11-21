@@ -179,5 +179,5 @@ We now now that the minimum lifetime of the UDP hole is somewhere between 90 and
 
 Once you have found the rough range, you can try to fine tune it to start at the last known min time and increment by 10 seconds:
 ```
-v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 90 --increment 10 --max-timeout 300
+v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 90 --increment 10
 ```
