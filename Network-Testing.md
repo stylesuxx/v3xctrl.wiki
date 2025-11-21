@@ -19,6 +19,9 @@ iperf3 -s -p 9999
 Make sure that port `9999` is forwarded on your router.
 
 ### Streamer
+
+#### Constant bitrate jitter and reliability test
+
 On the streamer run:
 ```
 iperf3 -c <server-ip> -u -b 2M -t 60 -p 9999 -l 1400 --get-server-output
