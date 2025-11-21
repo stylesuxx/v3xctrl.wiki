@@ -29,6 +29,8 @@ iperf3 -c <server-ip> -u -b 100M -t 60 -p 9999 -l 1400 --get-server-output
 
 This will saturate your connection and show the actual maximum throughput. Look at the final "sender" line to see the peak bitrate achieved. Your video stream target should be around 2/3 of this value to account for the control channel and leave headroom for reliability.
 
+> **NOTE:** We are testing up to 100Mbps, but since the video encoder uses h264 encoding level 4.1 which caps out at 50Mbps we would not be able to use the max bandwith anyway.
+
 #### Constant bitrate jitter and reliability test
 
 On the streamer run:
@@ -123,7 +125,7 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 * Run a couple tests and average result.
 * Matching stream bitrate - the test runs at 2Mbps, close to the default 1.8Mbps - adapt this to your actual bitrate for results closest to reality
 * the `-l` parameter is payload size, match this to your MTU value in the `gstreamer` transmitter
-* You can play around with the `-b` Parameter to get a feeling on what your maximum bitrate should be. You can set it to 100M, the test will then cap out somewhere below that, that will be the absolute maximum you will be able to push through your connection. Keep in mind, that we also need some bandwidth for the control channel, so given this value, try capping your bitrate at 2/3 of that value. But also test if lower bitrates provide similar good image. Just because you _can_ go with a higher bandwith, does not mean you _should_ also consider your data-limits.
+* Data usage - Just because you _can_ go with a higher bandwidth, doesn't mean you _should_. Also consider your data limits.
 
 ## Routing
 To get a feeling of how your packages are routed, run:
