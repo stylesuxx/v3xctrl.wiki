@@ -27,7 +27,14 @@ On the streamer run:
 iperf3 -c <server-ip> -u -b 100M -t 60 -p 9999 -l 1400 --get-server-output
 ```
 
-This will saturate your connection and show the actual maximum throughput. Look at the final "sender" line to see the peak bitrate achieved. Your video stream target should be around 2/3 of this value to account for the control channel and leave headroom for reliability.
+This will saturate your connection and show the actual maximum throughput. Look at the final "sender" line to see the peak bitrate achieved. Your video stream target should be around 3/4 to 2/3 of this value to account for the control channel and leave headroom for reliability.
+
+```
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-60.19  sec  28.7 MBytes  3.99 Mbits/sec  3.183 ms  2/21464 (0.0093%)  receiver
+```
+
+This test tells us that we had an average bitrate of 3.99Mbps for a duration of 60 seconds. This test makes me confident enough to choose the 3.0Mbps setting (realistic maximum for 4G, Cat-1)
 
 > **NOTE:** We are testing up to 100Mbps, but since the video encoder uses h264 encoding level 4.1 which caps out at 50Mbps we would not be able to use the max bandwith anyway.
 
