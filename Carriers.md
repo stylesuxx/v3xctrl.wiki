@@ -36,8 +36,8 @@ Country code is `232`.
 | Georg        | A1      | No   | 01 | Yes       | 3, 7, 20 | webapn.at | |
 | Yesss!       | A1      | No   | 12 | ???       | 3, 7, 20 | | |
 | Magenta      | Magenta | Yes  | 03 | Yes       | 1, 3, 7, 8, 20 | internet.t-mobile.at | |
-| Hot          | Magenta | No   | ?? | Yes       | 1, 3, 7, 8, 20 | drei.at | |
-| Drei         | Drei    | Yes  | ?? | Yes       | |  | | |
+| Hot          | Magenta | No   | ?? | Yes       | 1, 3, 7, 8, 20 | | |
+| Drei         | Drei    | Yes  | ?? | Yes       | |  | drei.at | |
 | eety         | Drei    | No   | ?? | ???       | |  | | |
 | Lidl Connect | Drei    | No   | ?? | ???       | |  | | |
 | spusu        | Drei    | Yes  | ?? | ???       | |  | | |
