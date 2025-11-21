@@ -138,7 +138,7 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 ## Routing
 To get a feeling of how your packages are routed, run:
 ```
-mtr --udp redezvous.websium.at
+mtr rendezvous.websium.at
 ```
 
 Or even better - use the IP address of your Viewer machine if you are using a direct connection. This will show you if there is a particular hop that might be causing issues.
