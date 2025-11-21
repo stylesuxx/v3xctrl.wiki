@@ -27,7 +27,7 @@ On the streamer run:
 iperf3 -c <server-ip> -u -b 100M -t 60 -p 9999 -l 1400 --get-server-output
 ```
 
-This will saturate your connection and show the actual maximum throughput. Look at the final "sender" line to see the peak bitrate achieved. Your video stream target should be around 3/4 to 2/3 of this value to account for the control channel and leave headroom for reliability.
+This will saturate your connection and show the actual maximum throughput. Look at the final "receiver" line to see the peak bitrate achieved. Your video stream target should be around 3/4 to 2/3 of this value to account for the control channel and leave headroom for reliability.
 
 ```
 [ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
