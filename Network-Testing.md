@@ -1,4 +1,4 @@
-Sometimes it might be required to test the network for debugging purposes.
+Testing network performance is important in order to assess your mobile carrier and your network situation in general. `v3xctrl` is pretty flexible in regards to network requirements but will require at least an LTE connection with 2Mbps upload bandwidth on the streamer side and a connection with at least 2Mbps download bandwidth on the viewer side. Technically less than that is possible, but then the video quality will suffer. 4Mbps bandwidth will give you great results with smooth, clear video - this is achievable on LTE Cat-1 hardware, so basically the lowest specced LTE modems should be fine.
 
 ## Performance
 On the streamer, install `iperf3`:
