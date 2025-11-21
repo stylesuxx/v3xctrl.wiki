@@ -131,7 +131,7 @@ These metrics should be used when evaluating carriers, modems and antennas. Keep
 ### Considerations
 * The above test is only running for 60 seconds, consider it running for a longer time-frame to catch thermal throttling, congestion patterns or periodic interference.
 * Run a couple tests and average result.
-* Matching stream bitrate - the test runs at 2Mbps, close to the default 1.8Mbps - adapt this to your actual bitrate for results closest to reality
+* Match the test bitrate to your target stream bitrate for results closest to reality
 * the `-l` parameter is payload size, match this to your MTU value in the `gstreamer` transmitter
 * Data usage - Just because you _can_ go with a higher bandwidth, doesn't mean you _should_. Also consider your data limits.
 
