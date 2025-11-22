@@ -183,25 +183,25 @@ v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-tim
 ```
 
 ```
+--- UDP hole duration test ---
++ Received timeout request:   90.00 OK
++ Received timeout request:  100.00 OK
++ Received timeout request:  110.00 OK
++ Received timeout request:  120.00 OK
++ Received timeout request:  130.00 FAILED
+No new request received from client.
+--- Results ---
+Minimum hole lifetime: 120.0s
+
 ```
 
 And refine it one more time:
 ```
-v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 110 --increment 1
+v3xctrl-python -m /opt/.../v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 120 --increment 1
 ```
 
 ```
 --- UDP hole duration test ---
-+ Received timeout request:  110.00 OK
-+ Received timeout request:  111.00 OK
-+ Received timeout request:  112.00 OK
-+ Received timeout request:  113.00 OK
-+ Received timeout request:  114.00 OK
-+ Received timeout request:  115.00 OK
-+ Received timeout request:  116.00 OK
-+ Received timeout request:  117.00 OK
-+ Received timeout request:  118.00 OK
-+ Received timeout request:  119.00 OK
 + Received timeout request:  120.00 OK
 + Received timeout request:  121.00 FAILED
 No new request received from client.
