@@ -1,4 +1,10 @@
 Connect your peripherals according to the following pinout:
+<table>
+<tr>
+<td width="400px">
+<img alt="zero2-close-up webp" src="https://github.com/user-attachments/assets/b12df9a9-5fe8-4d1a-a2a3-672e65cdd50f" />
+</td>
+<td>
 
 |Func.|Pin|Pin|Func.|
 |-----|---|---|----|
@@ -22,6 +28,10 @@ Connect your peripherals according to the following pinout:
 | --- | 35 | 36 | --- |
 | --- | 37 | 38 | --- |
 | --- | 39 | 40 | --- |
+
+</td>
+</tr>
+</table>
 
 > Some pins might be configurable, but wiring up like this will be the easiest, most consistent and reliable way.
 
