@@ -175,7 +175,7 @@ No new request received from client.
 Minimum hole lifetime: 90.0s
 ```
 
-We now now that the minimum lifetime of the UDP hole is somewhere between 90 and 120 seconds.
+We now know that the minimum lifetime of the UDP hole is somewhere between 90 and 120 seconds.
 
 Once you have found the rough range, you can try to fine tune it to start at the last known min time and increment by 10 seconds:
 ```
