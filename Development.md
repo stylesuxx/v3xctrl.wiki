@@ -116,6 +116,11 @@ Build deb package:
 sudo ./build/build-in-chroot.sh
 ```
 
+Once dependencies are installed you can use this instead to build
+```bash
+sudo ./build/build-in-chroot.sh --skip-deps
+```
+
 Quick build-and-copy one-liner:
 
 ```bash
