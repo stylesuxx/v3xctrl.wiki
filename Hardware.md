@@ -9,16 +9,26 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 
 ## Cameras
 
-| Cam | Pros | Cons |
-|-----|------|------|
-|Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive |
-|Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive |
-|Bewinner OV5447|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>|
+| Cam | Pros | Cons | Setup |
+|-----|------|------|-------|
+|Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive | Works out of the box |
+|Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive | [additional Setup](#arducam-12mp-imx708) |
+|Bewinner OV5447|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box |
 
 * (*) Autofocus is a downside because the lens will shake during operation
 * (**) M12 lenses are a standard and can be changed for other lenses
 
-_For the Arducam with IMX708 sensor you need to add "dtoverlay=imx708" to the camera section in "/boot/firmware/config.txt"_
+### Additional Setup
+Some cameras require additional setup to work at all, or have some recommended additional settings.
+
+#### Arducam 12MP IMX708
+This camera will not be automatically picked up and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
+
+And then add the following line to `/boot/firmware/config.txt`:
+
+```
+dtoverlay=imx708
+```
 
 ## Tested
 
