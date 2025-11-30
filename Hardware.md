@@ -22,7 +22,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 Some cameras require additional setup to work at all, or have some recommended additional settings.
 
 #### Arducam 12MP IMX708
-This camera will not be automatically picked up and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
+Although this camera uses the same chipset as the RPi Cam v3, the Arducam version will not be automatically picked up and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
 
 ```
 sudo v3xctrl-remount rw
@@ -38,7 +38,13 @@ dtoverlay=imx708
 Make sure that the camera is picked up properly:
 
 ```
-TODO: dmesg check
+dmesg | grep imx708
+```
+
+This should show output similar to following
+
+```
+[   12.173300] imx708 10-001a: camera module ID 0x0302
 ```
 
 Change to RO again:
