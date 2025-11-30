@@ -22,7 +22,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 Some cameras require additional setup to work at all, or have some recommended additional settings.
 
 #### Arducam 12MP IMX708
-Although this camera uses the same chipset as the RPi Cam v3, the Arducam version will not be automatically picked up and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
+Although this camera uses the same chipset as the RPi Cam v3, there are still some hardware differences that will not allow for the Arducam version to be picked up automatically and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
 
 ```
 sudo v3xctrl-remount rw
