@@ -24,11 +24,29 @@ Some cameras require additional setup to work at all, or have some recommended a
 #### Arducam 12MP IMX708
 This camera will not be automatically picked up and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
 
+```
+sudo v3xctrl-remount rw
+sudo reboot
+```
+
 Add the following line to `/boot/firmware/config.txt`:
 
 ```
 dtoverlay=imx708
 ```
+
+Make sure that the camera is picked up properly:
+
+```
+TODO: dmesg check
+```
+
+Change to RO again:
+```
+sudo v3xctrl-remount ro
+sudo reboot
+```
+
 
 ## Tested
 
