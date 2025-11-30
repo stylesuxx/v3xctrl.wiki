@@ -18,6 +18,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 * (*) Autofocus is a downside because the lens will shake during operation
 * (**) M12 lenses are a standard and can be changed for other lenses
 
+_For the Arducam with IMX708 sensor you need to add dtoverlay=imx708 to the camera section in /boot/firmware/config.txt_
 
 ## Tested
 
