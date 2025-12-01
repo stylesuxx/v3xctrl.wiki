@@ -34,6 +34,11 @@ Add the following line to `/boot/firmware/config.txt`:
 ```
 dtoverlay=imx708
 ```
+and optionally set
+```
+autodetect=0
+```
+
 
 Make sure that the camera is picked up properly:
 
