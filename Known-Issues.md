@@ -19,3 +19,14 @@ There is a couple ways of mitigationg this issue, which one is the right one for
 
 #### Verification
 When stutter stops, you have mitigated the issue. For better debugging you can monitor the INFO debug output of the video service, it will show you i-frame size. You can use this as an indicator to find an i-frame size at which the stutter stops.
+
+### Purple lines in the video feed / Camera jitter in the video service log
+
+#### Reason
+This issue may be caused by EMI (electromagnetic interference). It can be induced by power cables, BECs, the modem, or antennas.
+
+#### Solution
+The easiest solution is to move the source of EMI away from the camera cable or the camera itself. If this is not possible, shielding the cable with copper tape may help. You can also connect the tape to GND to improve the shielding effectiveness.
+
+
+
