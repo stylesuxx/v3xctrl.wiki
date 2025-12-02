@@ -17,6 +17,25 @@ There is a couple ways of mitigationg this issue, which one is the right one for
 1. Decrease framerate: Often time this is fixed by simply decreasing framerate to 24FPS. Lower framerate means that frames have more time to arrive, since less have to arrive per second
 2. Decrease QP range, increase min QP - this will make i-frames smaller
 
+##### Calculating maximum i-frame size
+Maximum i-frame size can be calculated: Given the framerate and the maximal bandwith you can calculate how big an i-frame can be to still be transmitted inbetween frames. (Keep in mind, the is an approximation not considering network conditions and jitter, just pure bandwith).
+
+Given a framerate of **30FPS and a maximum bandwidth of 2.8Mbps** we can calculate:
+
+Time per frame: `1/FPS = 1/30 s = 33.3 ms`
+
+So if we want each frame arrive before the next one is being processes we basically have 33.3ms to do so, bandwidth is our limiting factor:
+Max frame size: 
+```
+Bandwidth (bps) * Time per frame (s)
+= 2.8 Mbps * (1/30) s
+= 2800 bits/ms * 33.3 ms
+= 93240 bits
+= 11.655kB
+```
+
+So you should target i-frames no bigger than 11.655kB. You can assume that i-Frames are always a multiple of the p-frames, so it is enough to find out maximum i-frame size to be in the optimal range.
+
 #### Verification
 When stutter stops, you have mitigated the issue. For better debugging you can monitor the INFO debug output of the video service, it will show you i-frame size. You can use this as an indicator to find an i-frame size at which the stutter stops.
 
