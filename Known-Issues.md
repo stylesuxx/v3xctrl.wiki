@@ -36,6 +36,8 @@ Bandwidth (bps) * Time per frame (s)
 
 So you should target i-frames no bigger than 11.655kB. You can assume that i-Frames are always a multiple of the p-frames, so it is enough to find out maximum i-frame size to be in the optimal range.
 
+> **NOTE:** The practical limit is usually higher here since the piepline does have a buffer and you will always have some lag which will compensate for the i-frame burst in size. But with this conservative value you should definitely not see any stuttering. You can move up from that and see what your practical limits are.
+
 #### Verification
 When stutter stops, you have mitigated the issue. For better debugging you can monitor the INFO debug output of the video service, it will show you i-frame size. You can use this as an indicator to find an i-frame size at which the stutter stops.
 
