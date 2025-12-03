@@ -1,0 +1,9 @@
+The default settings should work reliable in most cases, but they are not the optimum in all cases.
+
+To find the optimum for your situation, follow these steps:
+
+1. Measure your bandwidth by running the [maximum Bandwidth test](https://github.com/stylesuxx/v3xctrl/wiki/Network-Testing#maximum-bandwidth-test) and adjust your bitrate in the configurator accordingly - do not forget to leave some headroom.
+2. Enable auto adjusting I-frame size
+3. Lower `Min QP` to 10
+4. Increase `Maximum I-frame bytes`: if you increased bandwidth from 1.8Mbps to 3Mbps for example, you can try increasing this value by the same factor (~1.5).
+5. Set log level to `DEBUG`
