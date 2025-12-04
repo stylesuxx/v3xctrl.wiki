@@ -50,4 +50,6 @@ journalctl -u v3xctrl-video -f
 
 In the back corners of my flat I see that frames start being dropped, but generally speaking, things are looking good. In the viewer I don't see stuttter and the max Jitter is well below 100 ms.
 
-I-frame size stays way below my set maximum of 88KB - sometimes the I-frame size spikes up to 53KB.
+I-frame size stays way below my set maximum of 88KB - sometimes the I-frame size spikes up to 53KB. At this point I am quite happy with how things are, I set `Maximum I-frame bytes` to 61440 (60KB). Just to have a sane limit which does not get hit anyway, but at least I can be sure to not go over this size should any factor change.
+
+I could tighten up `Min QP` a bit, but since I have `Enable auto adjust I-frame size` checked, I am not really bothered by that. Should I see some stuttering in the future, I might increase `Min QP` for a smoother start.
