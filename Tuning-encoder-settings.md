@@ -22,10 +22,18 @@ Once you found your preferred settings, you can tighten them up a bit:
 1. Check the video service log and have a look at the I-frame sizes. If you see that the sizes never come close to your `Maximum I-frame bytes` size, just lower that setting to be closer to real world circumstances. This will help you handling spikes better should the circumstances change.
 
 ## Example tuning session
-Let's assume we start with the default values:
+Szenario: Driving a small 1/8 crawler inside the flat in a big city with good LTE coverage. There is some natural light but most of the driving is happening in the evening/night with artificial lightning.
+
+We start with the default values:
 * FPS: 30
 * I-frame Interval: 15
 * Bitrate: 1.8Mbps
 * Min QP: 20
 * Max QP: 44
 * Max I-frame bytes: 40960
+
+The bandwidth test shows close to maximum LTE performance:
+```
+[  5]   0.00-60.16  sec  34.1 MBytes  4.76 Mbits/sec  5.738 ms  0/28864 (0%)  receiver
+```
+I know that this is just the case because it is late in the evening but even during the day tests show that it does never drop below 4Mbps, so I set the `Bitrate` to 4.0Mbps
