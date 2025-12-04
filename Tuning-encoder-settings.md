@@ -17,3 +17,15 @@ To find the optimum for your situation, follow these steps:
 8. Check your viewer log - max jitter is a good indicator: if it is too high, it is a confirmation for stutter
 
 If you did not see stutters and the log does not show any dropped frames, you can repeat steps 4-7, going lower with `Min QP` und higher with `Maximum I-frame bytes`.
+
+Once you found your preferred settings, you can tighten them up a bit:
+1. Check the video service log and have a look at the I-frame sizes. If you see that the sizes never come close to your `Maximum I-frame bytes` size, just lower that setting to be closer to real world circumstances. This will help you handling spikes better should the circumstances change.
+
+## Example tuning session
+Let's assume we start with the default values:
+* FPS: 30
+* I-frame Interval: 15
+* Bitrate: 1.8Mbps
+* Min QP: 20
+* Max QP: 44
+* Max I-frame bytes: 40960
