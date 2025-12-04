@@ -7,3 +7,4 @@ To find the optimum for your situation, follow these steps:
 3. Lower `Min QP` to 10
 4. Increase `Maximum I-frame bytes`: if you increased bandwidth from 1.8Mbps to 3Mbps for example, you can try increasing this value by the same factor (~1.5).
 5. Set log level to `DEBUG`
+6. Go use your rig for a couple of minutes. Watch for stutters.
