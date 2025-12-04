@@ -36,4 +36,6 @@ The bandwidth test shows close to maximum LTE performance:
 ```
 [  5]   0.00-60.16  sec  34.1 MBytes  4.76 Mbits/sec  5.738 ms  0/28864 (0%)  receiver
 ```
-I know that this is just the case because it is late in the evening but even during the day tests show that it does never drop below 4Mbps, so I set the `Bitrate` to 4.0Mbps
+I know that this is just the case because it is late in the evening but even during the day tests show that it does never drop below 4Mbps, so I set the `Bitrate` to 4.0Mbps. That is an increase of 2.2x.
+
+I drop `Min QP` to 1 and set `Maximum I-frame bytes` to about 2.2x it's default size so `90112` (88KB).
