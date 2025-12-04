@@ -38,4 +38,16 @@ The bandwidth test shows close to maximum LTE performance:
 ```
 I know that this is just the case because it is late in the evening but even during the day tests show that it does never drop below 4Mbps, so I set the `Bitrate` to 4.0Mbps. That is an increase of 2.2x.
 
-I drop `Min QP` to 1 and set `Maximum I-frame bytes` to about 2.2x it's default size so `90112` (88KB).
+I drop `Min QP` to 1 and set `Maximum I-frame bytes` to about 2.2x it's default size so `90112` (88KB). I check `Enable auto adjusting I-frame size` and leave the rest as it is. Since I am going slowly, I considered to increase `I-frame period` to 30, but I'll leave it at 15 for now.
+
+I set `Log Level` to `DEBUG`.
+
+Time to drive! I am connected via SSH and follow the video service log:
+
+```
+journalctl -u v3xctrl-video -f
+```
+
+In the back corners of my flat I see that frames start being dropped, but generally speaking, things are looking good. In the viewer I don't see stuttter and the max Jitter is well below 100 ms.
+
+I-frame size stays way below my set maximum of 88KB - sometimes the I-frame size spikes up to 53KB.
