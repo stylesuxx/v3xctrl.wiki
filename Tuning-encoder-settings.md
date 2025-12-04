@@ -1,5 +1,10 @@
 The default settings should work reliable in most cases, but they are not the optimum in all cases.
 
+The perfect settings depend on a lot of factors:
+* Available Bandwidth
+* Lightning situation indoor/outdoor/day/night
+* Quickly changing image (crawler vs. racecar)
+
 To find the optimum for your situation, follow these steps:
 
 1. Measure your bandwidth by running the [maximum Bandwidth test](https://github.com/stylesuxx/v3xctrl/wiki/Network-Testing#maximum-bandwidth-test) and adjust your bitrate in the configurator accordingly - do not forget to leave some headroom.
