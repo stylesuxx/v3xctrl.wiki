@@ -7,7 +7,8 @@ To find the optimum for your situation, follow these steps:
 3. Enable auto adjusting I-frame size
 4. Lower `Min QP` to for example 10
 5. Increase `Maximum I-frame bytes`: if you increased bandwidth from 1.8Mbps to 3Mbps for example, you can try increasing this value by the same factor (~1.5). 
-6. Go use your rig for a couple of minutes. Watch for stutters.
+6. Go use your rig for a couple of minutes. Watch for stutters
 7. Check the video service log - look for dropped packets here
+8. Check your viewer log - max jitter is a good indicator: if it is too high, it is a confirmation for stutter
 
 If you did not see stutters and the log does not show any dropped frames, you can repeat steps 4-7, going lower with `Min QP` und higher with `Maximum I-frame bytes`.
