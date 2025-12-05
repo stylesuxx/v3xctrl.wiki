@@ -150,16 +150,16 @@ Generally speaking you are looking for the least loss and lowest jitter. Less th
 ## UDP Hole Duration
 Without going into too much details, mobile devices usually are assigned an local (to the carrier) IP address, so they will not have their dedicated IP address. This makes it difficult to directly access a device behind a mobile carrier NAT. An easy way is to allow the mobile device to "punch a hole" through the carrier NAT, establishing an open channel to a different peer. While this hole is open, the two peers can communicat freely through the port they established the connection through. This hole is kept open as long as traffic flows. It is important to know how long this hole will be open, so that heartbeats can be sent in order to keep the hole open.
 
-In order to test this, there are two scripts in place, you need to first run the server script on the viewer:
+In order to test this, there are two scripts in place, you need to first run the server script on the viewer from the `src` directory:
 
 ```
-cd /home/username/v3xctrl/src
+cd ./src
 python -m v3xctrl_self_test.viewer 9999
 ```
 
-Then on the streamer run
+Then on the streamer change into the self test directory and run the tests
 ```
-cd /opt
+cd /opt/v3xctrl-venv/lib/python3.11/site-packages/v3xctrl_self_test/
 v3xctrl-python -m v3xctrl_self_test.streamer <VIEWER_IP> 9999
 ```
 
@@ -181,7 +181,6 @@ We now know that the minimum lifetime of the UDP hole is somewhere between 90 an
 
 Once you have found the rough range, you can try to fine tune it to start at the last known min time and increment by 10 seconds:
 ```
-cd /opt
 v3xctrl-python -m v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 90 --increment 10
 ```
 
@@ -200,7 +199,6 @@ Minimum hole lifetime: 120.0s
 
 And refine it one more time:
 ```
-cd /opt
 v3xctrl-python -m v3xctrl_self_test.streamer <VIEWER_IP> 9999 --min-timeout 120 --increment 1
 ```
 
