@@ -112,3 +112,9 @@ This might especially be a problem with the modem that comes with pogo pins. The
 > Only use this when you know what you are doing or when any of team asks you to.
 
 Sometimes it might be helpful to have access to the streamer via SSH when in field. For this a reverse SSH shell is in place. In the "Extras" tab you will find a setting for a remote Server which the reverse shell will open to.
+
+On the computer you want the reverse shell to connect to, run:
+
+```
+socat TCP-LISTEN:9999 -
+```
