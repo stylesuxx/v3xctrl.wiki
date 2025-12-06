@@ -118,3 +118,5 @@ On the computer you want the reverse shell to connect to, run:
 ```
 socat TCP-LISTEN:9999 -
 ```
+
+You can then start the Reverse Shell view the viewers "Streamer" menu.
