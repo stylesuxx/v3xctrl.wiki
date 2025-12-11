@@ -13,7 +13,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 |-----|------|------|-------|----------|
 |Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive | Works out of the box | Brightness, Sharpness, Contrast, Saturation, Focus (Auto & Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
 |Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive | [additional Setup](#arducam-12mp-imx708) | Brightness, Sharpness, Contrast, Saturation, Focus (Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
-|Bewinner OV5647|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box | |
+|Bewinner OV5647|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
 
 * (*) Autofocus is a downside because the lens will shake during operation
 * (**) M12 lenses are a standard and can be changed for other lenses
