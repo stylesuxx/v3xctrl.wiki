@@ -133,6 +133,7 @@ On the Streamer, remove the old version and install the new one:
 sudo apt remove -y --purge v3xctrl && sudo apt install ./v3xctrl.deb
 ```
 
+**Build flashable image**
 You may also build a flashable image after you have built the .deb package
 
 ```
