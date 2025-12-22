@@ -8,6 +8,6 @@ For most parts you will finde different vendors, this list is a reference of whe
 |RPi Zero 2 W|||Preferably source from your local dealer|
 |RPi camera v3 (*)|||Choose the "wide" option|
 |Arducam (*)|||Same sensor as the RPi camera v3, but no autofocus|
-|USB UART|[Aliexpress - select USB C](https://aliexpress.com/item/1005005847955898.html)|[CP2102 - USB C](https://www.amazon.de/-/en/Heevhas-CP2102-Converter-Adapter-Downloader/dp/B0DRFZZM71)|Optional, great for debugging, mandatory for development|
+|USB UART|[Aliexpress - select USB C](https://aliexpress.com/item/1005005847955898.html)|[CP2102 - USB C](https://www.amazon.de/-/en/Heevhas-CP2102-Converter-Adapter-Downloader/dp/B0DRFZZM71)|Optional. Great for debugging, mandatory for development|
 
 (*) Select one of the camera options
