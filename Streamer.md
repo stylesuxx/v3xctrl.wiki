@@ -2,27 +2,29 @@ The streamer is the heart of the project: Transmitting video, receiving control 
 
 ## Installation (recommended)
 
-We provide a PiOS based - ready to flash - image. Just [download the image](/releases/latest/v3xctrl-raspios.img.xz) and flash it to your SD card using the [Raspberry Pi Imager Utility](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/).
+We provide a PiOS based - ready to flash - image. Just [download the image](/releases/latest/v3xctrl-raspios.img.xz) and flash it to your SD card using the [Raspberry Pi Imager Utility](https://www.raspberrypi.com/software/).
 
-When Imager asks you to apply OS customization settings, select "Edit Settings" and set up the following:
+> **NOTE:** You will need to use RPi Imager v2.x - the old v1.x version will not work reliably.
+
+During customization, set the following details
 
 General tab
-* Set hostname to something unique in your network, e.g.: `v3xctrl`
-* Set username and password - if you don't set this, the defaults will be applied, e.g.: `pi` and `raspberry`
-* Configure wireless LAN - set SSID and password of your home network
-* Set regulatory domain to your country (if you simply care for max TX power, set to US)
+* Hostname: Set hostname to something unique in your network, if left blank it will default to `v3xctrl`
+* Localization: set your actual timezone
+* User: Set username and password - if you don't set this, the defaults will be applied, e.g.: `pi` and `raspberry`
+* Wifi: Configure wireless LAN - set SSID and password of your home network
+* Remote Access: Enable SSH and if possible use SSH key for authentication - During normal usage you will do most things via the Web interface, but having direct system access might be necessary at times.
+* Raspberry Pi Connect: This is optional
 
-Services tab
-* Enable SSH
-* Enable "public-key authentication only" (optional, but recommended)
+Write the image and wait for verification to pass.
 
-Then "Save" and "Yes" to apply the settings.
-
-### Verification
+### First boot
+After flashing, insert the SD card into your RPi Zero 2 W and power it up.
 
 > Do not attach your 4G modem yet, we want to make sure that everything is working through your internal network first.
 
-Once done, insert the SD card into your RPI and power up - it will take a while, but after about two and a half minutes you should be able to connect via SSH using your user and hostname:
+
+First boot will take a while, but after about five minutes you should be able to connect via SSH using the user and hostname you chose during customization:
 
 ```bash
 ssh pi@v3xctrl.local
@@ -30,12 +32,12 @@ ssh pi@v3xctrl.local
 
 If you can connect, you are ready for the next step of the configuration.
 
-> Be aware that only the first boot will take longer, afterwards you should be able to connect via SSH after about 30 seconds from plugging in the streamer.
+> Be aware that only the first boot will take longer, afterwards you should be able to connect via SSH after around 30 seconds from plugging in the streamer.
 
 If you can not connect, check the [trouble shooting section](/master/docs/Troubleshooting.md#ssh-connection)
 
 ## WiFi
-After going through setup via Imager, you most likely already added your Host WiFi. You can add arbitrary other Host WiFi networks. Keep in mind that on startup the streamer will attempt to connect to any of the pre-configured WiFi networks if possible.
+After going through setup via Imager, you should already be connected to your home WiFi. You can add arbitrary other Host WiFi networks. Keep in mind that on startup the streamer will attempt to connect to any of the pre-configured WiFi networks if possible.
 
 > **Note:** Best practice is to only have one Host WiFi configured, this way you can be confident wo which network the streamer will connect. If no pre-configured Host Network is found, the streamer will create an Access Point.
 
@@ -96,10 +98,6 @@ This service checks your wifi config on startup and starts your WiFi device in *
 ### v3xctrl-service-manager (enabled by default)
 
 This service starts services on startup according to the configuration.
-
-### v3xctrl-cleanup (enabled by default)
-
-This service is responsible for cleaning up fragments of a previous unclean shutdown.
 
 ### v3xctrl-video
 
