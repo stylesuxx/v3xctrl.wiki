@@ -120,3 +120,22 @@ socat TCP-LISTEN:9999 -
 ```
 
 You can then start the Reverse Shell view the viewers "Streamer" menu.
+
+## SD card
+SD card issues are more common then you might think.
+It is a good idea to benchmark fresh SD cards and keep track of their degradation over time.
+
+### Useful commands (NON-DESTRUCIVE)
+```
+# Read entire card and check for errors
+sudo dd if=/dev/sdX of=/dev/null bs=4M status=progress
+
+# Non-destructive read test
+sudo badblocks -v /dev/sdX
+```
+
+### Useful commands (DESTRUCIVE)
+```
+# Read-write test (DESTROYS DATA)
+sudo badblocks -wsv /dev/sdX
+```
