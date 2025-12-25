@@ -1,4 +1,4 @@
-For most parts you will finde different vendors, this list is a reference of where we buy our parts. Some of the links are affiliate links and we will get a small commission from your purchase without any additional costs to you. There is more details about each part in the [Hardware section](#).
+For most parts you will find different vendors, this list is a reference of where we buy our parts. Some of the links are affiliate links and we will get a small commission from your purchase without any additional costs to you. There is more details about each part in the [Hardware section](/stylesuxx/v3xctrl/wiki//hardware).
 
 ## EU
 | Part | Vendor | Aliexpress | Amazon |Comment|
