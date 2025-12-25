@@ -15,14 +15,14 @@ For most parts you will finde different vendors, this list is a reference of whe
 ## US
 | Part | Vendor | Aliexpress | Amazon |Comment|
 |------|--------|------------|--------|-------|
-|Modem ||[select CAT 1 US](https://aliexpress.com/item/1005007960858994.html)|| This one is ONLY available via Aliexpress, we could not find it listed anywhere else.|
-|Voltage sensor | ??? | [select INA231](https://aliexpress.com/item/1005008863593081.html)|[INA226](https://www.amazon.com/Voltage-Current-Monitoring-Function-Bi-Directional/dp/B0DG5BKRLB)| INA231 is slightly smaller|
+|Modem ||[select CAT 1 US](https://s.click.aliexpress.com/e/_c2Qgww4N)|| This one is ONLY available via Aliexpress, we could not find it listed anywhere else.|
+|Voltage sensor | ??? | [select INA231](https://s.click.aliexpress.com/e/_c3g1D8UN)|[INA226](https://www.amazon.com/Voltage-Current-Monitoring-Function-Bi-Directional/dp/B0DG5BKRLB)| INA231 is slightly smaller|
 |RPi Zero 2 W| ??? | (**) | [RPi Zero 2 W](https://www.amazon.com/Raspberry-Zero-Bluetooth-RPi-2W/dp/B09LH5SBPS)|Preferably source from your local dealer. Use version without headers.|
 |RPi camera v3 (*)| ??? | (**) | [RPi Cam v3](https://www.amazon.com/Raspberry-Pi-Camera-Module/dp/B0BRY6MVXL) | Choose the "wide" option|
 |Arducam (*)| ??? | (**) | [IMX 708](https://www.amazon.com/Arducam-Raspberry-Camera-Module-IMX708/dp/B0BZR6XL3Y) | Same sensor as the RPi camera v3, but no autofocus. Sometimes difficult to get.|
-|Ribbon Cable| ??? | [8, 16 & 30cm pack](https://de.aliexpress.com/item/1005002385135166.html) | [8, 16 & 30cm pack](https://www.amazon.com/Arducam-Raspberry-Camera-Ribbon-Extension/dp/B085RW9K13)|The arducam comes with a matching one, for the picam you need one with mini connector. They come in different lengths, chose the right one for your build.|
-|5V Step Down| ??? | [3A](https://de.aliexpress.com/item/1005007031557776.html) | | This one depends a bit on how you are planning on powering your RPi. Recommended to power from the 5V rail with a clean voltage. 1A is fine for RPi & Modem. The options on Amazon are hit and miss - buy quality one! **NOTE:** Be careful with powering from your ESC, often times they output more than 5V. Avoid variable ones - the potentiometer is a liability.|
-| USB UART | ??? | [select USB C](https://aliexpress.com/item/1005005847955898.html)|[CP2102 - USB C](https://www.amazon.com/CP2102-Communication-Converter-Compatible-Connector/dp/B09F6CZBYT)|Optional. Great for debugging, mandatory for development. Any FTDI adapter will do - make sure it does support 3.3V. |
+|Ribbon Cable| ??? | [8, 16 & 30cm pack](https://s.click.aliexpress.com/e/_c3XjgtPr) | [8, 16 & 30cm pack](https://www.amazon.com/Arducam-Raspberry-Camera-Ribbon-Extension/dp/B085RW9K13)|The arducam comes with a matching one, for the picam you need one with mini connector. They come in different lengths, chose the right one for your build.|
+|5V Step Down| ??? | [3A](https://s.click.aliexpress.com/e/_c4KL3SSh) | | This one depends a bit on how you are planning on powering your RPi. Recommended to power from the 5V rail with a clean voltage. 1A is fine for RPi & Modem. The options on Amazon are hit and miss - buy quality one! **NOTE:** Be careful with powering from your ESC, often times they output more than 5V. Avoid variable ones - the potentiometer is a liability.|
+| USB UART | ??? | [select USB C](https://s.click.aliexpress.com/e/_c4tMNLUh)|[CP2102 - USB C](https://www.amazon.com/CP2102-Communication-Converter-Compatible-Connector/dp/B09F6CZBYT)|Optional. Great for debugging, mandatory for development. Any FTDI adapter will do - make sure it does support 3.3V. |
 
 * (*) Select one of the camera options
 * (**) You will find those parts on Aliexpress but **significantly more expensive** than your local dealer
