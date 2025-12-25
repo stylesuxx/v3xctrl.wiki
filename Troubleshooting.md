@@ -122,8 +122,12 @@ socat TCP-LISTEN:9999 -
 You can then start the Reverse Shell view the viewers "Streamer" menu.
 
 ## SD card
-SD card issues are more common then you might think.
+SD card issues are more common then you might think and symptoms are unfortunately super random.
 It is a good idea to benchmark fresh SD cards and keep track of their degradation over time.
+
+### Symptoms
+* I/O errors are a dead giveaway
+* If random things start happening that have no rhyme or reason
 
 ### Useful commands (NON-DESTRUCIVE)
 ```
@@ -139,3 +143,6 @@ sudo badblocks -v /dev/sdX
 # Read-write test (DESTROYS DATA)
 sudo badblocks -wsv /dev/sdX
 ```
+
+### Third party tools
+You can also use [f3](https://github.com/AltraMayor/f3) or [H2testw](https://h2testw.org/).
