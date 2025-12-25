@@ -125,6 +125,8 @@ You can then start the Reverse Shell view the viewers "Streamer" menu.
 SD card issues are more common then you might think and symptoms are unfortunately super random.
 It is a good idea to benchmark fresh SD cards and keep track of their degradation over time.
 
+> A good, high quality SD card is important. In normal use the SD card is only written for config files and recordings. For that, technically Class 10/U1 is fine. U3 is obviously better, and U3 with A2 (good random I/O performance) is optimum. **Do not cheap out on SD cards, it's simply not worth the hassle.**
+
 ### Symptoms
 * I/O errors are a dead giveaway
 * If random things start happening that have no rhyme or reason
