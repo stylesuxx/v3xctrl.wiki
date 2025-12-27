@@ -40,4 +40,4 @@ Shows information about the modem. This will help you the most to debug conectiv
 
 If **SIM Status** is anything else then "OK", your SIM is either not inserted, not recognized or the PIN is not disabled.
 
-**Allowed Bands** shows the currently configured allowed bands, make sure that you can see some of the bands here that your carrier uses (check with (cellmapper.net)[https://cellmapper.net]).
+**Allowed Bands** shows the currently configured allowed bands, make sure that you can see some of the bands here that your carrier uses (check with [cellmapper.net](https://cellmapper.net).
