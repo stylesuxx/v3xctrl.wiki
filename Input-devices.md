@@ -10,7 +10,7 @@ Choose a steering wheel compatible with PC. Most steering wheels will feature a 
 ### Joystick
 Depending on your vehicle you may prefer a joystick, this may be a good option for planes, quadcopter or maybe also boats.
 
-###Keyboard  
+### Keyboard  
 A PC keyboard also is supported and will always remain active. However, we do not recommend using it as a daily driver, but it might suffice for testing purposes.
 
 ## Settings
