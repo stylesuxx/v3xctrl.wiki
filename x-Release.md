@@ -1,3 +1,5 @@
+> **NOTE:** X-Files are only relevant for developers/maintainers!
+
 Everything can be build via GitHub workflows, directly on the viewer/streamer or via chroot. Preferably we just use Github workflows to build everything, but quotas are in place and during development it might be easier and more efficient to build on the dev machines themselves.
 
 ## Packages
