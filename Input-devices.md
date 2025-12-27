@@ -15,5 +15,11 @@ A PC keyboard also is supported and will always remain active. However, we do no
 
 ## Settings
 
-### Deadband setting - Viewer
-In the Viewer menu, you can set a deadband after calibrating your desired input device. This deadband helps eliminate any twitching around the center of your controls, so your vehicle will not run away or steer without input. Set it as low as possible to preserve the best possible input resolution.
+### Controllers
+
+#### Deadband
+In the Viewer menu you can set a deadband per axis after calibrating your input device. This deadband helps eliminate any twitching around the center of your controls, so your vehicle will not run away or steer without input you actually give. Set it as low as possible to preserve the best possible input resolution.
+
+When a deadband is set, the section is indicated as such in the preview. If you do not touch your controller and the bars do not move out of the set section, you should be fine.
+
+> As  a rule of thumb: If you need to set it higher than 10% you should really consider a different input device.
