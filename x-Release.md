@@ -1,25 +1,35 @@
-Everything can be build via GitHub workflows, directly on the viewer/streamer or via chroot. Preferably we just use Github workflows to build everything, but quotas are in place and during development it might be easier and more efficient to build on the dev machine itself.
+Everything can be build via GitHub workflows, directly on the viewer/streamer or via chroot. Preferably we just use Github workflows to build everything, but quotas are in place and during development it might be easier and more efficient to build on the dev machines themselves.
 
-## Chroot
+## Packages
+### Chroot
 Probably the most convenient way to bundle everything up on your (Linux) dev machine. Start by installing the dependencies:
 
 ```bash
 sudo ./build/prepare-host.sh
 ```
 
-Now you can run the build script which builds the deb files:
+Now you can run the build script which then builds the deb files:
 
 ```bash
 sudo ./build/build-in-chroot.sh
 ```
 
-This will build python only once, but will keep re-building the `v3xctrl` package. After build the deb files will be moved into place for building the image:
+On first run this will build the custom python packages, this will take some time but only needs to be done once. Every subsequent run will skip this step. Also you can skip fetching dependencies to speed up the build process:
+
+```bash
+sudo ./build/build-in-chroot.sh --skip-deps
+```
+
+> When adding python dependencies you will have to re-build with debs again.
+
+### Image
+Once you have built the packages, you can build the customized RPi OS image:
 
 ```bash
 ./build/customize-image.sh
 ```
 
-After that you can find the custom image in `./build/tmp/v3xctrl.img.xz`.
+This will place the custom image in `./build/tmp/v3xctrl.img.xz`.
 
 ## Locally
 
@@ -74,7 +84,6 @@ This will result in an artifact with a deb file, attach that to the latest relea
 
 TODO: as above - do this automatically when tagging
 TODO: This does not take too long to build, we could consider building this on every push and PR too.
-
 
 ### Image
 Building of the custom PiOS image is triggered manually. This will use the `deb` packages attached to the latest release. Once the image is built, it can be attached to the latest release.
