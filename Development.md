@@ -155,7 +155,7 @@ git clone git@github.com:stylesuxx/v3xctrl.git
 After installation, you should be able to access the config web interface at:
 
 ```
-http://<streamer-ip>:5000/
+http://<streamer-ip>
 ```
 
 
