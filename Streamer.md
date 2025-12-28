@@ -89,7 +89,7 @@ journalctl -u v3xctrl-config-server -n50
 
 ### v3xctrl-config-server (enabled by default)
 
-This service is responsible for the confiugration web interface. It is running on port 5000 by default and can be accessed via `http://v3xctrl.local:5000/`.
+This service is responsible for the confiugration web interface. It is running on port `80` by default and can be accessed via `http://v3xctrl.local`.
 
 ### v3xctrl-wifi-mode (enabled by default)
 
