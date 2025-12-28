@@ -1,4 +1,4 @@
-After installation on the streamer there will be a web interface available at `http://192.168.1.89:5000/` - change the IP to the IP of your streamer.
+After installation on the streamer there will be a web interface available at `http://192.168.1.89` - change the IP to the IP of your streamer.
 
 ## Config Editor
 The `Config Editor` should be pretty self-explanatory. The one setting you will have to change is the host.
