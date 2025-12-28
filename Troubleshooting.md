@@ -14,7 +14,7 @@ If on the router you can not see your streamer in the list of connected devices,
 The webserver for configuration is started by default after installing the package.
 
 ### Can not connect
-The webserver is by default running on port `5000` and can be accessed via `http://$CLIENT_IP:5000/`. If the streamer is in Access Point mode, you will be able to connect via `http://192.168.23.1:5000`.
+The webserver is by default running on port `80` and can be accessed via `http://$CLIENT_IP`. If the streamer is in Access Point mode, you will be able to connect via `http://192.168.23.1`.
 
 If you can not connect to the webserver, check the following:
 
