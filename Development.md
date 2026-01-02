@@ -24,7 +24,7 @@ pyenv install 3.11.9
 pyenv global 3.11.9
 python --version
 ```
-Info: You may need some dependencies, which are documented here for pyenv: https://github.com/pyenv/pyenv/wiki
+> **Info:** You may need some dependencies, which are documented here for pyenv: https://github.com/pyenv/pyenv/wiki
 
 Clone the repo and create a virtual environment:
 
