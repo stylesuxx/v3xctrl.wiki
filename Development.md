@@ -18,6 +18,7 @@ You can develop on any OS, though **Linux is the prefered option**. Make sure yo
 We recommend using `pyenv` for managing Python versions:
 
 ```bash
+sudo apt install libssl-dev libbz2-dev liblzma-dev libncurses-dev libreadline-dev libsqlite3-dev tk-dev
 curl -fsSL https://pyenv.run | bash
 pyenv install 3.11.9
 pyenv global 3.11.9
