@@ -1,4 +1,4 @@
-This section is meant to get you up and running within minutes.
+This Wiki page is meant to get you up and running within minutes.
 
 ### Prerequisites
 
