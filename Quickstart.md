@@ -37,15 +37,15 @@ After starting the GUI, enter the Menu and check the *"Enable UDP Relay"* checkb
 
 ### Streamer
 
+Make sure to follow the [Streamer setup guide](https://github.com/stylesuxx/v3xctrl/wiki/Streamer#installation-recommended).
+
 > In this quickstart guide, we assume that the login user is `pi` and the streamers host name has been set to `v3xctrl` - substitute those to the values you used during streamer setup.
 
 > Make sure the modem is attached but do not insert your SIM card yet.
 
-Make sure to follow the [Streamer setup guide](https://github.com/stylesuxx/v3xctrl/wiki/Streamer#installation-recommended).
-
 Once the image is flashed an you have verified you can connect to the streamers web interface under `http://v3xctrl.local` follow the next steps:
 
-* Set the host field, to your viewers IP address
+* Set the host field, to your viewers external IP address
 * In the *"Video"* section, make sure that the *"Test Image"* is enabled
 
 > If you enabled the UDP relay in the previous step, make sure that you enter your *"Relay session ID"* and select *"relay"* in the *"Connection Mode"* dropdown.
