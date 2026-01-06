@@ -27,3 +27,8 @@ The queue never gets bigger than three images because the encoder can push out n
 The encoder takes longer to encode each frame, so the queue grows to its maximum of 10 frames. This results in a latency of 10 frames: while the receiver displays a frame, there are 10 newer frames in the queue waiting to be processed. The bursts are now smaller, and frames arrive at a more manageable rate. The receiver can display each frame without dropping any, simply because there is no newer frame to replace it. This results in a **higher video frame rate**, as more of the received images can actually be rendered.
 
 And this is where the counter-intuitive behavior comes in: more movement in the image results in **higher frame rate**, but as we just saw, it also results in **higher latency**.
+
+##Where can i find my config files?
+Linux: `~/.config/v3xctrl-viewer/settings.toml`
+Windows: `C:\Users\Username\AppData\Local\v3xctrl-viewer\settings.toml`
+macOS: `~/Library/Application Support/v3xctrl-viewer/settings.toml`
