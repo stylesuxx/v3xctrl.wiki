@@ -28,7 +28,7 @@ The encoder takes longer to encode each frame, so the queue grows to its maximum
 
 And this is where the counter-intuitive behavior comes in: more movement in the image results in **higher frame rate**, but as we just saw, it also results in **higher latency**.
 
-## Where can i find my config files?
+## Where can i find my Viewer config file?
 
 Linux: `~/.config/v3xctrl-viewer/settings.toml`
 
