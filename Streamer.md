@@ -91,6 +91,8 @@ journalctl -u v3xctrl-config-server -n50
 
 This service is responsible for the confiugration web interface. It is running on port `80` by default and can be accessed via `http://v3xctrl.local`.
 
+> NOTE: You of course can also reach it with the IP Adress assigned by your router. 
+
 ### v3xctrl-wifi-mode (enabled by default)
 
 This service checks your wifi config on startup and starts your WiFi device in **client** or **access point** mode.
