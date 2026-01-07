@@ -10,7 +10,7 @@ Connect your peripherals according to the following pinout:
 |-----|---|---|----|
 | --- | 1 | 2 | 5V |
 | SDA (I2C) | 3 | 4 | 5V |
-| SDA (I2C) | 5 | 6 | GND |
+| SCL (I2C) | 5 | 6 | GND |
 | --- | 7 | 8 | TX (UART0) |
 | --- | 9 | 10 | RX (UART0) |
 | --- | 11 | 12 | PWM 1 |
