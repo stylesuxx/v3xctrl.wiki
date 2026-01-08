@@ -8,7 +8,7 @@ Connect your peripherals according to the following pinout:
 
 |Func.|Pin|Pin|Func.|
 |-----|---|---|----|
-| --- | 1 | 2 | 5V |
+| 3.3V | 1 | 2 | 5V |
 | SDA (I2C) | 3 | 4 | 5V |
 | SCL (I2C) | 5 | 6 | GND |
 | --- | 7 | 8 | TX (UART0) |
