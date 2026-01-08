@@ -26,17 +26,17 @@ On the machine running the viewer, make sure the following ports are open (you m
 Take note of the **internal IP address** of the machine you are running the viewer on. It has to be in the same network that you set your streamer up to connect with in [step 1](#1-rpi-setup).
 
 # 3. Initial configuration
-While keeping the viewer running, open the streamers web interface: `http://v3xctrl.local`. In the server section make sure "Connectino Mode" is set to "direct". In the Host fiels, set the internal IP address of your viewer machine which you have established in [step 2](#step-2). Scroll to the bottom and click "Save".
+While keeping the viewer running, open the streamers web interface: `http://v3xctrl.local`. In the server section make sure "_Connectino Mode_" is set to "_direct_". In the Host fiels, set the internal IP address of your viewer machine which you have established in [step 2](#step-2). Scroll to the bottom and click "_Save_".
 
-Now switch to the "Services" tab, find the `v3xctrl-control` service and click the "Start" button.
+Now switch to the "_Services_" tab, find the `v3xctrl-control` service and click the "_Start_" button.
 
 In the viewer you should now see the "Latency" and "Data" field changing, further, the "No control signal" message should have disappeared.
 
-On the viewer open the menu by pressing [ESC], switch to the "Steramer" tab and click the "Start Video" button, click "Back" on the bottom right and after a couple of seconds you should see a Test image in the viewer.
+On the viewer open the menu by pressing **[ESC]**, switch to the "_Steramer_" tab and click the "_Start Video_" button, click "_Back_" on the bottom right and after a couple of seconds you should see a Test image in the viewer.
 
 > Congratulations - you have established your first connection!
 
-In the web interface you can now set the control service to autostart on boot. Click the "Config Editor" tab, scroll down to "Autostart" and check "control". Scroll to the bottom and click "Save"
+In the web interface you can now set the control service to autostart on boot. Click the "_Config Editor_" tab, scroll down to "_Autostart_" and check "_control_". Scroll to the bottom and click "_Save_"
 
 # 4. Camera configuration
 
@@ -45,10 +45,13 @@ Prerequisites:
 
 Shut down your streamer via web-interface and attach your Raspberry Pi Zero 2W compatible camera. Double check the polarity of the CIFS connector. Once attached, power it up and wait for the web-interface to be available.
 
-With the viewer running, you will have an indication once the control service autostarts and connects to the viewer. Now open the web-interface, scroll down to the "Video" section and expand it. Scroll down to the "Test image" checkbox and uncheck it. Scroll to the bottom and click "Save".
+With the viewer running, you will have an indication once the control service autostarts and connects to the viewer. Now open the web-interface, scroll down to the "_Video_" section and expand it. Scroll down to the "_Test image_" checkbox and uncheck it. Scroll to the bottom and click "Save".
 
-On the viewer, open the menu by pressing [ESC], switch to the "Streamer" tab and dlick the "Start Video" button, click "Back" on the bottom right and after a couple of seconds you should see the camera image in the viewer.
+On the viewer, open the menu by pressing **[ESC]**, switch to the "_Streamer_" tab and dlick the "Start Video" button, click "_Back_" on the bottom right and after a couple of seconds you should see the camera image in the viewer.
 
 
 # Next steps
-[TBD]
+Now that the basic setup is completed, there is a couple things you should do next:
+
+* Setup controller
+* Tune image settings
