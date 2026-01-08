@@ -50,7 +50,7 @@ With the viewer running, you will have an indication once the control service au
 On the viewer, open the menu by pressing **[ESC]**, switch to the "_Streamer_" tab and dlick the "Start Video" button, click "_Back_" on the bottom right and after a couple of seconds you should see the camera image in the viewer.
 
 # 5. Peripherals
-Following the [pinout guide](/stylesuxx/v3xctrl/wiki/Pinout), connect your hardware. You can attach everything at once, or do it step by step for easier debugging. Attaching things step by step will make your life easier since you will only ever have one thing to debug before progressing to the next step.
+Following the [pinout guide](/stylesuxx/v3xctrl/wiki/Pinout), connect your hardware. You can attach everything at once, or do it step by step for easier debugging. Attaching things step by step will make your life easier since you will only ever have one thing to debug before progressing to the next step, being confident that what you just set up is actually working.
 
 ## 5.a Servo and ESC
 
