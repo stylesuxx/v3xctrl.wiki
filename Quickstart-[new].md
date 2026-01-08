@@ -74,10 +74,14 @@ Attach your power source, wait for the streamer to boot up and verify with the v
 # 6. Modem Setup
 Now that everything has been tested on the local network, the last step is to add the modem. Follow the steps in the [SIM card documentation](/stylesuxx/v3xctrl/wiki/SIM) to prepare your SIM card. Insert the SIM card into your modem and attach the modem to the streamer.
 
-Boot up the streamer, use the web-interface `http://v3xctrl.local` and go to the "_Modem_" tab. Make sure that the following points are true:
+Boot up the streamer, use the web-interface `http://v3xctrl.local` and go to the "_Modem_" tab.
+
+> For the "_Modem_" tab to show details, you have to make sure that the control service is not running, you can stop it from the "_Services_" tab
+
+Confirm the following details:
 
 * "SIM Status" shows OK
-* "Carrier" is not 0
+* "Carrier" is not null
 * "Context 1" is set to IP xxx.xxx.xxx.xxx (yyy)
 
 If those above points are true, then you are ready to stream over your mobile network.
