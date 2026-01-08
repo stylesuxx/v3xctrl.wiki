@@ -53,6 +53,11 @@ On the viewer, open the menu by pressing **[ESC]**, switch to the "_Streamer_" t
 Following the [pinout guide](/stylesuxx/v3xctrl/wiki/Pinout), connect your hardware. You can attach everything at once, or do it step by step for easier debugging. Attaching things step by step will make your life easier since you will only ever have one thing to debug before progressing to the next step.
 
 ## 5.a Servo and ESC
+
+Prerequisites:
+* ESC
+* Servo
+
 ESC should be connected to `GND` and `PWM1`, Servo should be connected to `GND` and `PWM2`.
 
 > Before powering up the streamer, make sure that your vehicle is in a safe position. Depending on your ESC, your motor might start to spin if calibration is not yet done.
@@ -62,9 +67,17 @@ Make sure ESC has power and the servo is being powered from the ESC too. Start t
 Once connected to the viewer, use **[w]**, **[s]**, **[a]**, **[d]** buttons to test that ESC and Servo are reacting to inputs.
 
 ## 5.b Power supply
+
+Prerequisites:
+* 5V power supply, preferably a high quality 5V buck converter powered from a Lipo battery
+
 Before connecting the 5V power supply, make sure the Raspberry Pi is no longer powered via power brick. Connect the 5V power supply to `5V` and `GND`. Double check polarization. Make sure the streamer will boot from your power source.
 
 ## 5.c Voltage sensor
+
+Prerequisites:
+* INA231 or INA226
+
 Voltage sensor is not mandatory, but highly recommended if you want to get the most out of your batteries. Connect the INA of your chosing to `3.3V`, `GND`, `SDA` and `SCL`. Finally connect the `VBUS` pin of your INA to the battery positive plug.
 
 > The INA by default uses the I2C address of 0x40 and will be automatically picked up on boot if attached.
@@ -86,7 +99,11 @@ Confirm the following details:
 
 If those above points are true, then you are ready to stream over your mobile network.
 
-Go to the "_Config Editor_" tab, in the Server section enter the **external IP address** of your viewer (you can use [whatismyipaddress.com](https://whatismyipaddress.com/) to find it, if you don't know it), scroll down to "_Network_", expand scroll to "_routing_" - select "_RNDIS_". Further down in the Modem section, select the "_Model_" of your modem. Scroll to the bottom and click "_Save_"
+Go to the "_Config Editor_" tab, in the Server section enter the **external IP address** of your viewer (you can use [whatismyipaddress.com](https://whatismyipaddress.com/) to find it, if you don't know it), scroll down to "_Network_", expand scroll to "_routing_" and select "_RNDIS_". Further down in the Modem section, select the "_Model_" of your modem. Scroll to the bottom and click "_Save_".
+
+You can now go to the "_Services_" tab and start the control service.
+
+You know everything is working if you can see the OSD change in the viewer. You should now be able to see Latency and Modem details in the upper right corner.
 
 # 7. Next steps
 Congratulations, now that the base setup is completed, there is a couple things you can do next:
