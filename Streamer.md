@@ -32,9 +32,12 @@ ssh pi@v3xctrl.local
 
 If you can connect, you are ready for the next step of the configuration.
 
+
 > Be aware that only the first boot will take longer, afterwards you should be able to connect via SSH after around 30 seconds from plugging in the streamer.
 
 If you can not connect, check the [trouble shooting section](/master/docs/Troubleshooting.md#ssh-connection)
+
+> If at this point you can connect, installation went fine and you can continue with configuration.
 
 ## WiFi
 After going through setup via Imager, you should already be connected to your home WiFi. You can add arbitrary other Host WiFi networks. Keep in mind that on startup the streamer will attempt to connect to any of the pre-configured WiFi networks if possible.
