@@ -101,9 +101,11 @@ If those above points are true, then you are ready to stream over your mobile ne
 
 Go to the "_Config Editor_" tab, in the Server section enter the **external IP address** of your viewer (you can use [whatismyipaddress.com](https://whatismyipaddress.com/) to find it, if you don't know it), scroll down to "_Network_", expand scroll to "_routing_" and select "_RNDIS_". Further down in the Modem section, select the "_Model_" of your modem. Scroll to the bottom and click "_Save_".
 
-You can now go to the "_Services_" tab and start the control service.
+> After changing routing type you will have to restart the streamer.
 
 You know everything is working if you can see the OSD change in the viewer. You should now be able to see Latency and Modem details in the upper right corner.
+
+> To make absolutely sure the modem is being used to transmit data you can connect to the streamer via `ssh` and use `nload` to verify the network device being used. If you see traffic on `eth0`, that is the modem.
 
 # 7. Next steps
 Congratulations, now that the base setup is completed, there is a couple things you can do next:
