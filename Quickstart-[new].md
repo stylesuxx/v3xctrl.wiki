@@ -31,3 +31,24 @@ While keeping the viewer running, open the streamers web interface: `http://v3xc
 Now switch to the "Services" tab, find the `v3xctrl-control` service and click the "Start" button.
 
 In the viewer you should now see the "Latency" and "Data" field changing, further, the "No control signal" message should have disappeared.
+
+On the viewer open the menu by pressing [ESC], switch to the "Steramer" tab and click the "Start Video" button, click "Back" on the bottom right and after a couple of seconds you should see a Test image in the viewer.
+
+> Congratulations - you have established your first connection!
+
+In the web interface you can now set the control service to autostart on boot. Click the "Config Editor" tab, scroll down to "Autostart" and check "control". Scroll to the bottom and click "Save"
+
+# 4. Camera configuration
+
+Prerequisites:
+* A Raspberry Pi Zero 2W compatible camera
+
+Shut down your streamer via web-interface and attach your Raspberry Pi Zero 2W compatible camera. Double check the polarity of the CIFS connector. Once attached, power it up and wait for the web-interface to be available.
+
+With the viewer running, you will have an indication once the control service autostarts and connects to the viewer. Now open the web-interface, scroll down to the "Video" section and expand it. Scroll down to the "Test image" checkbox and uncheck it. Scroll to the bottom and click "Save".
+
+On the viewer, open the menu by pressing [ESC], switch to the "Streamer" tab and dlick the "Start Video" button, click "Back" on the bottom right and after a couple of seconds you should see the camera image in the viewer.
+
+
+# Next steps
+[TBD]
