@@ -1,6 +1,6 @@
 The streamer is the heart of the project: Transmitting video, receiving control commands, and managing the actuators.
 
-## Installation (recommended)
+## Installation
 
 We provide a PiOS based - ready to flash - image. Just [download the image](/releases/latest/v3xctrl-raspios.img.xz) and flash it to your SD card using the [Raspberry Pi Imager Utility](https://www.raspberrypi.com/software/).
 
