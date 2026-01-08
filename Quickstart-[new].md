@@ -59,7 +59,7 @@ ESC should be connected to `GND` and `PWM1`, Servo should be connected to `GND` 
 
 Make sure ESC has power and the servo is being powered from the ESC too. Start the streamer.
 
-Once connected to the viewer, use [w], [s], [a], [d] buttons to test that ESC and Servo are reacting to inputs.
+Once connected to the viewer, use **[w]**, **[s]**, **[a]**, **[d]** buttons to test that ESC and Servo are reacting to inputs.
 
 ## 5.b Power supply
 Before connecting the 5V power supply, make sure the Raspberry Pi is no longer powered via power brick. Connect the 5V power supply to `5V` and `GND`. Double check polarization. Make sure the streamer will boot from your power source.
