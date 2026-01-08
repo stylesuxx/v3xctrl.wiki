@@ -86,9 +86,11 @@ Confirm the following details:
 
 If those above points are true, then you are ready to stream over your mobile network.
 
+Go to the "_Config Editor_" tab, in the Server section enter the **external IP address** of your viewer (you can use [whatismyipaddress.com](https://whatismyipaddress.com/) to find it, if you don't know it), scroll down to "_Network_", expand scroll to "_routing_" - select "_RNDIS_". Further down in the Modem section, select the "_Model_" of your modem. Scroll to the bottom and click "_Save_"
+
 # 7. Next steps
 Congratulations, now that the base setup is completed, there is a couple things you can do next:
 
-* Setup controller
-* Tune image settings
 * Calibration
+* Controller Setup
+* Tune image settings
