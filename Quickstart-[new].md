@@ -55,14 +55,25 @@ Following the [pinout guide](/stylesuxx/v3xctrl/wiki/Pinout), connect your hardw
 ## 5.a Servo and ESC
 ESC should be connected to `GND` and `PWM1`, Servo should be connected to `GND` and `PWM2`.
 
+> Before powering up the streamer, make sure that your vehicle is in a safe position. Depending on your ESC, your motor might start to spin if calibration is not yet done.
+
+Make sure ESC has power and the servo is being powered from the ESC too. Start the streamer.
+
+Once connected to the viewer, use [w], [s], [a], [d] buttons to test that ESC and Servo are reacting to inputs.
+
 ## 5.b Power supply
-Before connecting the 5V power supply, make sure the Raspberry Pi is no longer powered via power brick. Connect the 5V power supply to `5V` and `GND`. Double check polarization. Make sure the streamer will boot via your power source.
+Before connecting the 5V power supply, make sure the Raspberry Pi is no longer powered via power brick. Connect the 5V power supply to `5V` and `GND`. Double check polarization. Make sure the streamer will boot from your power source.
 
 ## 5.c Voltage sensor
-Voltage sensor is not mandatory, but highly recommended if you want to get the most out of your batteries.
+Voltage sensor is not mandatory, but highly recommended if you want to get the most out of your batteries. Connect the INA of your chosing to `3.3V`, `GND`, `SDA` and `SCL`. Finally connect the `VBUS` pin of your INA to the battery positive plug.
+
+> The INA by default uses the I2C address of 0x40 and will be automatically picked up on boot if attached.
+
+Attach your power source, wait for the streamer to boot up and verify with the viewer that voltage telemetry is being transmitted.
 
 # Next steps
 Now that the basic setup is completed, there is a couple things you should do next:
 
 * Setup controller
 * Tune image settings
+* Calibration
