@@ -1,0 +1,28 @@
+This guide is meant to get you up and running as quick as possible. It is structured in such a way that you can set things up step by step, validating correct functionality in each step.
+
+# 1. RPi Setup
+
+Prerequisites:
+* A Raspberry Pi Zero 2 W - without soldered pins
+* A good quality SD card - preferably 32GB, Class 10, U3
+* Power supply to power the Raspberry Pi
+
+Follow the [Streamer installation guide](https://github.com/stylesuxx/v3xctrl/wiki/Streamer), if you can connect to the web interface: `http://v3xctrl.local` you are ready for the next step.
+
+# 2. Viewer Setup
+The Viewer is where the video feed will be displayed and your inputs connect to, basically the UI you will use to control your streamer.
+
+Download, extract and run the GUI for your operating system:
+
+* [Linux](https://github.com/releases/latest/GUI_Linux.zip)
+* [Windows](https://github.com/releases/latest/GUI_Windows.zip)
+* [MacOS](https://github.com/releases/latest/GUI_MacOS.zip)
+
+On the machine running the viewer, make sure the following ports are open (you might need to forward them through your router):
+
+* 6666: UDP for receiving video (UDP & TCP for running self-tests)
+* 6668: UDP for receiving UDP messages
+
+Take note of the **internal IP address** of the machine you are running the viewer on. It has to be in the same network that you set your streamer up to connect with in [step 1](#1-rpi-setup).
+
+# 3. Initial configuration
