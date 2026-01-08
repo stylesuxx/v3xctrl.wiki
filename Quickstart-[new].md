@@ -26,3 +26,8 @@ On the machine running the viewer, make sure the following ports are open (you m
 Take note of the **internal IP address** of the machine you are running the viewer on. It has to be in the same network that you set your streamer up to connect with in [step 1](#1-rpi-setup).
 
 # 3. Initial configuration
+While keeping the viewer running, open the streamers web interface: `http://v3xctrl.local`. In the server section make sure "Connectino Mode" is set to "direct". In the Host fiels, set the internal IP address of your viewer machine which you have established in [step 2](#step-2). Scroll to the bottom and click "Save".
+
+Now switch to the "Services" tab, find the `v3xctrl-control` service and click the "Start" button.
+
+In the viewer you should now see the "Latency" and "Data" field changing, further, the "No control signal" message should have disappeared.
