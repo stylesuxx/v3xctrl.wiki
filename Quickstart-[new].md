@@ -49,6 +49,17 @@ With the viewer running, you will have an indication once the control service au
 
 On the viewer, open the menu by pressing **[ESC]**, switch to the "_Streamer_" tab and dlick the "Start Video" button, click "_Back_" on the bottom right and after a couple of seconds you should see the camera image in the viewer.
 
+# 5. Peripherals
+Following the [pinout guide](/stylesuxx/v3xctrl/wiki/Pinout), connect your hardware. You can attach everything at once, or do it step by step for easier debugging. Attaching things step by step will make your life easier since you will only ever have one thing to debug before progressing to the next step.
+
+## 5.a Servo and ESC
+ESC should be connected to `GND` and `PWM1`, Servo should be connected to `GND` and `PWM2`.
+
+## 5.b Power supply
+Before connecting the 5V power supply, make sure the Raspberry Pi is no longer powered via power brick. Connect the 5V power supply to `5V` and `GND`. Double check polarization. Make sure the streamer will boot via your power source.
+
+## 5.c Voltage sensor
+Voltage sensor is not mandatory, but highly recommended if you want to get the most out of your batteries.
 
 # Next steps
 Now that the basic setup is completed, there is a couple things you should do next:
