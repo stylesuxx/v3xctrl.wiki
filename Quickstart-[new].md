@@ -111,5 +111,5 @@ You know everything is working if you can see the OSD change in the viewer. You 
 Congratulations, now that the base setup is completed, there is a couple things you can do next:
 
 * [Calibration](/stylesuxx/v3xctrl/wiki/Calibration)
-* Controller Setup
+* [Controller Setup](/stylesuxx/v3xctrl/wiki/Controller-Setup)
 * Tune image settings
