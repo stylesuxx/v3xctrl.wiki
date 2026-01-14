@@ -68,7 +68,7 @@ Make sure ESC has power and the servo is being powered from the ESC too. Start t
 Once connected to the viewer, use **[w]**, **[s]**, **[a]**, **[d]** buttons to test that ESC and Servo are reacting to inputs.
 
 ### Servo
-If the serve is moving in the wrong direction, go to the "_Controls_" section, expand it, scroll down to "_Steering_" and check the "_invert Steering_" checkbox.
+If the servo is moving in the wrong direction, go to the "_Controls_" section, expand it, scroll down to "_Steering_" and check the "_invert Steering_" checkbox.
 
 > You can go through the full [Calibration](/stylesuxx/v3xctrl/wiki/Calibration) step now, or leave it for after you are done with the base configuration.
 
