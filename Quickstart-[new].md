@@ -41,9 +41,10 @@ In the web interface you can now set the control service to autostart on boot. C
 # 4. Camera configuration
 
 Prerequisites:
-* A Raspberry Pi Zero 2W compatible camera
+* A Raspberry Pi Zero 2W compatible camera 
+* Some cameras may need additional setup. You can check out the [Hardware](https://github.com/stylesuxx/v3xctrl/wiki/Hardware#cameras) section of the wiki for instructions.
 
-Shut down your streamer via web-interface and attach your Raspberry Pi Zero 2W compatible camera. Double check the polarity of the CIFS connector. Once attached, power it up and wait for the web-interface to be available.
+Shut down your streamer via web-interface and attach your Raspberry Pi Zero 2W compatible camera. Double check the polarity of the CIFS connector. Once attached, power it up and wait for the web-interface to be available. 
 
 With the viewer running, you will have an indication once the control service autostarts and connects to the viewer. Now open the web-interface, scroll down to the "_Video_" section and expand it. Scroll down to the "_Test image_" checkbox and uncheck it. Scroll to the bottom and click "Save".
 
