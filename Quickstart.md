@@ -20,8 +20,8 @@ Download, extract and run the GUI for your operating system:
 
 On the machine running the viewer, make sure the following ports are open (you might need to forward them through your router):
 
-* 6666: UDP for receiving video (UDP & TCP for running self-tests)
-* 6668: UDP for receiving UDP messages
+* 16384: UDP for receiving video (UDP & TCP for running self-tests)
+* 16386: UDP for receiving UDP messages
 
 Take note of the **internal IP address** of the machine you are running the viewer on. It has to be in the same network that you set your streamer up to connect with in [step 1](#1-rpi-setup).
 
