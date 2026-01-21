@@ -74,6 +74,16 @@ To activate the venv you have created you need to run the activate file that has
 ./venv/Scripts/activate
 ```
 
+## Architecture
+The viewer is one of the more complex parts architecture wise and is split up into multiple folders for easier contextualization:
+
+* controllers
+* core
+* **menu**: Functionality related to the menu and it's tabs. If you want to add more settings, this is the place you should be looking in
+* network
+* **osd**: Functionality related to the on-screen-display, widgets and telemetry parsing functionality. If you want to add telemetry or change how OSD elements look, this is the correct folder.
+* **utils**: Shared functionality that is not easy to assign to any specific category above, small helper functions that are used here and there.
+
 ## Streamer
 
 > For development, it’s strongly recommended to use the provided custom PiOS image as a starting point.
