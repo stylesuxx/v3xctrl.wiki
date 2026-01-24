@@ -33,7 +33,7 @@ Optionally change the existing line in `/boot/firmware/config.txt`:
 autodetect=0
 ```
 
-Make sure that the camera is picked up properly:
+After rebooting, make sure that the camera is picked up properly:
 
 ```
 dmesg | grep imx708
@@ -45,6 +45,8 @@ This should show output similar to following
 [   12.173300] imx708 10-001a: camera module ID 0x0302
 ```
 
+> NOTE: Do not forget to switch back to RO mode once you are done.
+
 ### Rotating Image
 If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode):
 
@@ -54,6 +56,8 @@ dtoverlay=imx708,rotation=0
 ```
 
 > NOTE: IMX708 cams are rotated by default (rotation=180), your mileage may vary with different sensors.
+
+> NOTE: Do not forget to switch back to RO mode once you are done.
 
 ## Tested
 
