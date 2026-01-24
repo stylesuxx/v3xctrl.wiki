@@ -22,14 +22,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 Some cameras require additional setup to work at all, or have some recommended additional settings.
 
 #### Arducam 12MP IMX708
-Although this camera uses the same chipset as the RPi Cam v3, there are still some hardware differences that will not allow for the Arducam version to be picked up automatically and instead needs an overlay to be enabled. In order to do this, you have to make sure that `/boot/firmware` is writable:
-
-```
-sudo v3xctrl-remount rw
-sudo reboot
-```
-
-Add the following line to `/boot/firmware/config.txt`:
+Although this camera uses the same chipset as the RPi Cam v3, there are still some hardware differences that will not allow for the Arducam version to be picked up automatically and instead needs an overlay to be enabled. In order to do this, switch to [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode) and add the following line to `/boot/firmware/config.txt`:
 
 ```
 dtoverlay=imx708
@@ -52,13 +45,8 @@ This should show output similar to following
 [   12.173300] imx708 10-001a: camera module ID 0x0302
 ```
 
-Change to RO again:
-```
-sudo v3xctrl-remount ro
-sudo reboot
-```
 ### Rotating Image
-If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing to RW mode:
+If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode):
 
 ```
 camera_auto_detect=0
