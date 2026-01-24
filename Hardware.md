@@ -57,7 +57,15 @@ Change to RO again:
 sudo v3xctrl-remount ro
 sudo reboot
 ```
+### Rotating Image
+If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing to RW mode:
 
+```
+camera_auto_detect=0
+dtoverlay=imx708,rotation=0
+```
+
+> NOTE: IMX708 cams are rotated by default (rotation=180), your mileage may vary with different sensors.
 
 ## Tested
 
