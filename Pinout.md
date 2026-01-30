@@ -24,7 +24,7 @@ Connect your peripherals according to the following pinout:
 | --- | 27 | 28 | --- |
 | LED0* | 29 | 30 | GND |
 | LED1* | 31 | 32 | PWM1.1* |
-| PWM2 | 33 | 34 | --- |
+| PWM2 | 33 | 34 | GND |
 | PWM2.1* | 35 | 36 | LED2* |
 | IO26* | 37 | 38 | --- |
 | GND | 39 | 40 | IO21* |
