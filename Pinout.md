@@ -33,6 +33,8 @@ Connect your peripherals according to the following pinout:
 </tr>
 </table>
 
+> **\*** those pins are additionally broken out on our custom Pi-Hat and you do not need to connect them if you don't want this extra functionality: LED0-2 Debugging LEDs showing current state of the streamer. IO21 & IO26 IO pins that do not have functionality yet but can be used for additional functionality. PWM2.1 and PWM1.1 Can either be used as additional GPIO or as Backup PWM pins in case the main ones get damaged for some reason. 
+
 > Some pins might be configurable, but wiring up like this will be the easiest, most consistent and reliable way.
 
 The only really mandatory connections are `PWM1` and `PWM2` for Servo and Speed-controller. The INA is highly recommended for Voltage monitoring.
