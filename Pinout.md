@@ -22,12 +22,12 @@ Connect your peripherals according to the following pinout:
 | --- | 23 | 24 | --- |
 | GND | 25 | 26 | --- |
 | --- | 27 | 28 | --- |
-| --- | 29 | 30 | GND |
-| --- | 31 | 32 | --- |
+| LED0* | 29 | 30 | GND |
+| LED1* | 31 | 32 | PWM 1.1* |
 | PWM 2 | 33 | 34 | --- |
-| --- | 35 | 36 | --- |
-| --- | 37 | 38 | --- |
-| --- | 39 | 40 | --- |
+| PWM 2.1* | 35 | 36 | LED2* |
+| IO26* | 37 | 38 | --- |
+| GND | 39 | 40 | IO21* |
 
 </td>
 </tr>
@@ -35,7 +35,7 @@ Connect your peripherals according to the following pinout:
 
 > Some pins might be configurable, but wiring up like this will be the easiest, most consistent and reliable way.
 
-The only really mandatory connections are PWM for Servo and Speed-controller. The INA is highly recommended for Voltage monitoring.
+The only really mandatory connections are PWM 1 and PWM 2 for Servo and Speed-controller. The INA is highly recommended for Voltage monitoring.
 
 UART0 is the only available hardware UART and can be used for one of the following:
 * Serial console - great for debugging
