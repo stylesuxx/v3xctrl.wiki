@@ -9,11 +9,11 @@ Connect your peripherals according to the following pinout:
 |Func.|Pin|Pin|Func.|
 |-----|---|---|----|
 | 3.3V | 1 | 2 | 5V |
-| SDA (I2C) | 3 | 4 | 5V |
-| SCL (I2C) | 5 | 6 | GND |
+| SDA (I2C) | 3 | 4 | **5V** |
+| SCL (I2C) | 5 | 6 | **GND** |
 | --- | 7 | 8 | TX (UART0) |
 | --- | 9 | 10 | RX (UART0) |
-| --- | 11 | 12 | PWM1 |
+| --- | 11 | 12 | **PWM1** |
 | --- | 13 | 14 | GND |
 | --- | 15 | 16 | --- |
 | --- | 17 | 18 | --- |
@@ -24,7 +24,7 @@ Connect your peripherals according to the following pinout:
 | --- | 27 | 28 | --- |
 | LED0* | 29 | 30 | GND |
 | LED1* | 31 | 32 | PWM1.1* |
-| PWM2 | 33 | 34 | GND |
+| **PWM2** | 33 | 34 | GND |
 | PWM2.1* | 35 | 36 | LED2* |
 | IO26* | 37 | 38 | --- |
 | GND | 39 | 40 | IO21* |
