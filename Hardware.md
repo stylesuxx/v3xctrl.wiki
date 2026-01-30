@@ -50,16 +50,19 @@ This should show output similar to following
 ### Rotating Image
 If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode):
 
+For `IMX708` based cameras (they are usually rotated by 180 degrees):
 ```
 camera_auto_detect=0
 dtoverlay=imx708,rotation=0
 ```
 
-> NOTE: IMX708 cams are rotated by default (rotation=180), your mileage may vary with different sensors.
+For `OV5647` based cameras:
+```
+camera_auto_detect=0
+dtoverlay=ov5647,rotation=180
+```
 
 > NOTE: Do not forget to switch back to RO mode once you are done.
-
-> NOTE: If you are using a camera with OV5647 sensor you just need to replace imx708 with ov5647 and set rotation=180
 
 ## Tested
 
