@@ -59,7 +59,7 @@ dtoverlay=imx708,rotation=0
 
 > NOTE: Do not forget to switch back to RO mode once you are done.
 
-> NOTE: If you are using the OV5647 sensor you just need to replace imx708 with ov5647
+> NOTE: If you are using a camera with OV5647 sensor you just need to replace imx708 with ov5647
 
 ## Tested
 
