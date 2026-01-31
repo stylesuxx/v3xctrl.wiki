@@ -8,26 +8,40 @@
 Most issues should be caught by the extensive test suite, a manual check should still be performed, especially before major releases.
 
 ### Viewer
+
+#### Menu
 * [ ] Can open menu
 * [ ] Can switch tabs
-* [ ] OSD elements can be enabled/disabled
-* [ ] Input tab detects gamepad for calibration
-* [ ] Can calibrate Gamepad
-* [ ] Saves calibration
-* [ ] Saves calibration for multiple gampepads/wheels
-* [ ] Can remap Key-bindings
-* [ ] Can start/stop video from Streamer tab
-* [ ] Can close menu
-* [ ] OSD settings visible without restart
-* [ ] Gamepad inputs detected
+* [ ] Can close menu (via [ESC] and back button)
+* [ ] General: Disabling connection info works
+* [ ] General: Fullscreen toggle works via checkbox and [F11] (updates the checkbox correctly)
+* [ ] Input: Detects gamepad for calibration
+* [ ] Input: Can calibrate Gamepad
+* [ ] Input: Saves calibration between restarts
+* [ ] Input: Saves calibration for multiple gampepads/wheels
+* [ ] Input: Can remap Key-bindings
+* [ ] OSD: elements can be enabled/disabled
+* [ ] OSD: Setting changes are visible without restart
+* [ ] Network: Toggling "Use UDP Relay" checkbox reconnects on "Save" and Back
+* [ ] Network: Spectator Mode connects with valid spectator ID
+* [ ] Streamer: Can start/stop video
+* [ ] Streamer: Can reboot streamer
+* [ ] Streamer: Can shutdown streamer
+* [ ] Streamer: Can start/stop recording
+* [ ] Quit button stops the viewer
+
+#### Main screen
+* [ ] Displays direct connection settings
 * [ ] Keyboard inputs detected
+* [ ] Gamepad inputs detected
 * [ ] Throttle widget updates on input
 * [ ] Steering widget updates on input
 * [ ] Debug widgets are updating correctly
 * [ ] Reception widget is updating correctly
 * [ ] Battery widget is updating correctly
-* [ ] Saving settings is working
-* [ ] Can quit through menu
+* [ ] Toggling fullscreen with [F11] works
+* [ ] Fullscreen setting remembered between restarts
+* [ ] Saving settings is working (settings are reloaded after viewer restart)
 * [ ] Debug flag shows additional output
 
 ### Viewer & Streamer
