@@ -20,6 +20,7 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Input: Saves calibration between restarts
 * [ ] Input: Saves calibration for multiple gampepads/wheels
 * [ ] Input: Can remap Key-bindings
+* [ ] Input: Shows axis input for calibrated gamepad
 * [ ] OSD: elements can be enabled/disabled
 * [ ] OSD: Setting changes are visible without restart
 * [ ] Network: Toggling "Use UDP Relay" checkbox reconnects on "Save" and Back
