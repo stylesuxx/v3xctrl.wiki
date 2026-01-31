@@ -62,6 +62,7 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] New session can be established
 
 #### Discord bot
-* [ ] Requesting ID works
+* [ ] Requesting ID works (session ID & spectator id)
+* [ ] Reewing ID works (session ID & spectator id are both changed)
 * [ ] Stats are displayed
 * [ ] Stats are only displayed to users with `stats` role
