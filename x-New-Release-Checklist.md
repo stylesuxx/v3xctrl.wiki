@@ -47,6 +47,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Video from streamer is correctly displayed in viewer
 * [ ] Viewer shows recording indicator when recording has been triggered from viewer
 * [ ] Viewer shows recording indicator when auto recording is enabled on the streamer
+* [ ] Trimming with hotkeys works
+* [ ] Toggling recording works with hotkey
 
 #### Edge Cases
 * [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
