@@ -43,32 +43,35 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Fullscreen setting remembered between restarts
 * [ ] Saving settings is working (settings are reloaded after viewer restart)
 * [ ] Debug flag shows additional output
+* [ ] Video from streamer is correctly displayed in viewer
+* [ ] Viewer shows recording indicator when recording has been triggered from viewer
+* [ ] Viewer shows recording indicator when auto recording is enabled on the streamer
 
-### Viewer & Streamer
-* [ ] Viewer displays video from streamer
-* [ ] Streamer receives commands from viewer
-* [ ] Viewer can turn on/off video from menu
-* [ ] Viewer can shutdown streamer from menu
+#### Edge Cases
+* [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
 
 ### Streamer
 
 * [ ] Web interface is accessible in Client mode
 * [ ] Streamer starts in AP mode when no known Host WiFi is nearby
 * [ ] Web interface is accessible in AP mode
-* [ ] Services Autostart when configured to do so
+* [ ] Control service auto starts by default
+* [ ] Video service autostarts when configured to do so
+* [ ] Settings are saved between reboots
+* [ ] Remounting to RW works (disables overlay FS and remounts /root/firmeare as RW)
+* [ ] Remounting to RO works (reverse from above)
+* [ ] Shows RO state on login via SSH
+* [ ] Shows connection info on login via SSH
 
 ### UDP Relay
-* [ ] Discord Bot replies to ID requests
 * [ ] Streamer can connect with valid ID
 * [ ] Viewer can connect with valid ID
 * [ ] Streamer is rejected with invalid ID
 * [ ] Viewer is rejected with invalid ID
+* [ ] Spectator can connect with valid ID
+* [ ] Spectator is rejected with invalid ID
 
-#### Edge Cases
-* [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
-
-
-#### UDP Relay (checked on server)
+#### UDP Relay (checked on server by admin)
 * [ ] Session does not time out as long as either streamer or viewer are still connected
 * [ ] Mapping times out after Viewer disconnects
 * [ ] Viewer can re-connect after mapping timed out
