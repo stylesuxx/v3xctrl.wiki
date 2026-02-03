@@ -19,7 +19,9 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Input: Can calibrate Gamepad
 * [ ] Input: Saves calibration between restarts
 * [ ] Input: Saves calibration for multiple gampepads/wheels
-* [ ] Input: can map keys on gamepad
+* [ ] Input: can map buttons on gamepad
+* [ ] Input: can set deadband on gamepad
+* [ ] Input: can invert axis on gamepad
 * [ ] Input: Can remap Key-bindings
 * [ ] Input: Shows axis input for calibrated gamepad
 * [ ] OSD: elements can be enabled/disabled
