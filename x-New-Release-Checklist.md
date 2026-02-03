@@ -31,7 +31,8 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Streamer: Can start/stop video
 * [ ] Streamer: Can reboot streamer
 * [ ] Streamer: Can shutdown streamer
-* [ ] Streamer: Can start/stop recording
+* [ ] Streamer: Can start/stop recording via hotkey
+* [ ] Streamer: Can start/stop recording via button on gamepad
 * [ ] Quit button stops the viewer
 
 #### Main screen
