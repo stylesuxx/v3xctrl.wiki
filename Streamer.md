@@ -2,9 +2,11 @@ The streamer is the heart of the project: Transmitting video, receiving control 
 
 ## Installation
 
-We provide a PiOS based - ready to flash - image. Just [download the image](/releases/latest/v3xctrl-raspios.img.xz) and flash it to your SD card using the [Raspberry Pi Imager Utility](https://www.raspberrypi.com/software/).
+We provide a PiOS based - ready to flash - image. It can be flashed to an SD card using the [Raspberry Pi Imager Utility](https://www.raspberrypi.com/software/).
 
 > **NOTE:** You will need to use RPi Imager v2.x - the old v1.x version will not work reliably.
+
+> **NOTE:** We are currently in the process of getting the image added to the official RPi Imager repository. Until this is done, you will have to point Imager to our custom repository located at https://v3xctrl.com/rpi-imager/v3xctrl_repo.json
 
 During customization, set the following details
 
