@@ -8,15 +8,19 @@ We provide a PiOS based - ready to flash - image. It can be flashed to an SD car
 
 > **NOTE:** We are currently in the process of getting the image added to the official RPi Imager repository. Until this is done, you will have to point Imager to our custom repository located at https://v3xctrl.com/rpi-imager/v3xctrl_repo.json
 
-During customization, set the following details
+Setup steps:
 
-General tab
-* Hostname: Set hostname to something unique in your network, if left blank it will default to `v3xctrl`
-* Localization: set your actual timezone
-* User: Set username and password - if you don't set this, the defaults will be applied, e.g.: `pi` and `raspberry`
-* Wifi: Configure wireless LAN - set SSID and password of your home network
-* Remote Access: Enable SSH and if possible use SSH key for authentication - During normal usage you will do most things via the Web interface, but having direct system access might be necessary at times.
-* Raspberry Pi Connect: This is optional
+* Device: Select "_Raspberry Pi Zero 2 W_"
+* OS: Select "_v3xctrl_", in the version selection select the latest stable release
+* Storage: Make sure your SD card is inserted and select it
+
+Customization
+* **Hostname**: Set hostname to something unique in your network, preferably identifying your model like: `v3xctrl-scx24`
+* **Localization**: set your actual timezone and preferred keyboard layout
+* **User**: Set username and password of your chosing
+* **Wifi**: Set SSID and password of your home network
+* **Remote Access**: Enable SSH and if possible use SSH key for authentication. During normal usage you will do most things via the Web interface, but having direct system access might be necessary at times.
+* **Raspberry Pi Connect**: This is optional and not really required for `v3xctrl` - we do provide other means of remote access should the need be
 
 Write the image and wait for verification to pass.
 
