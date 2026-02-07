@@ -1,4 +1,4 @@
-The streamer is the heart of the project: Transmitting video, receiving control commands, and managing the actuators.
+The streamer is the heart of the project: Transmitting (and recording) video, receiving control commands, and managing the actuators like servos and ESC.
 
 ## Installation
 
@@ -8,13 +8,13 @@ We provide a PiOS based - ready to flash - image. It can be flashed to an SD car
 
 > **NOTE:** We are currently in the process of getting the image added to the official RPi Imager repository. Until this is done, you will have to point Imager to our custom repository located at https://v3xctrl.com/rpi-imager/v3xctrl_repo.json
 
-Setup steps:
+### Setup steps
 
 * Device: Select "_Raspberry Pi Zero 2 W_"
 * OS: Select "_v3xctrl_", in the version selection select the latest stable release
 * Storage: Make sure your SD card is inserted and select it
 
-Customization
+### Customization
 * **Hostname**: Set hostname to something unique in your network, preferably identifying your model like: `v3xctrl-scx24`
 * **Localization**: set your actual timezone and preferred keyboard layout
 * **User**: Set username and password of your chosing
