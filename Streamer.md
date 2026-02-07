@@ -6,7 +6,7 @@ We provide a PiOS based - ready to flash - image. It can be flashed to an SD car
 
 > **NOTE:** You will need to use RPi Imager v2.x - the old v1.x version will not work reliably.
 
-> **NOTE:** We are currently in the process of getting the image added to the official RPi Imager repository. Until this is done, you will have to point Imager to our custom repository located at https://v3xctrl.com/rpi-imager/v3xctrl_repo.json
+> **NOTE:** We are currently in the process of getting the image added to the official RPi Imager repository. Until this is done, you will have to point Imager to our custom repository located at https://v3xctrl.com/rpi-imager/v3xctrl_repo.json You can add this through "`App Options`" -> "_Content Repository_" - > "_Edit_" -> "`Use custom URL`". Be aware that this needs to be set every time you restart RPi Imager. When starting the imager via command line you can also pass the repository as a parameter: `sudo ./Raspberry_Pi_Imager-v2.0.3-desktop-x86_64.AppImage --repo https://v3xctrl.com/rpi-imager/v3xctrl_repo.json`
 
 ### Setup steps
 
