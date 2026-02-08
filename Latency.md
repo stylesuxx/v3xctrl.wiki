@@ -57,3 +57,15 @@ Combined latency is therefore in the range of 65–135 ms, under normal conditio
 
 ## UDP Relay
 When using a UDP Relay instead of a direct connection, expect **additional latency of 2–8 ms** due to extra packet processing and routing through the relay server. The increase is typically negligible compared to total 4G latency but may add up if the relay server is geographically distant.
+
+## Measured glass to glass video latency
+
+### Wifi
+
+|     | Direct | Relay |
+|-----|--------|-------|
+| Min | 166ms  | 174ms |
+| Max | 207ms  | 208ms |
+| **Avg** | **186ms**  | **193ms** |
+
+### 4G
