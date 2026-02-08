@@ -1,31 +1,37 @@
+# Latency
+
 This flow chart illustrates where latency occurs in the system. We consider two chains:
 
-- Streamer -> Viewer (video path)
-- Viewer -> Streamer (control path)
+- Streamer → Viewer (video path)
+- Viewer → Streamer (control path)
 
-There are multiple stages where latency is introduced, and only some of them are under our control:
+There are multiple stages where latency is introduced, and only some of them are under our control.
+
+## Video Path (Streamer → Viewer)
 
 ```
 ------------
 | Streamer |
 ------------
-| Camera   | 15–25 ms (sensor exposure & frame readout, may increase in low light)
-| Encoder  | 3-6 ms (H.264 hardware encoder, resolution and bitrate dependent)
-| UDP      | 0.5–1.5 ms (RTP packaging + kernel/network stack delay)
+| Camera   | 25–45 ms  (sensor exposure up to 32ms + libcamerasrc ISP processing)
+| Encoder  | 10–20 ms  (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
+| UDP      | 0.5–1.5 ms (rtph264pay + udpsink, sync=false)
 ------------
-| Network  | 20–40 ms (typical 4G RTT, variable; occasional spikes possible)
+| Network  | 5–40 ms   (WiFi to 4G, variable; occasional spikes possible)
 ------------
 | Viewer   |
 ------------
 | UDP      | 0.5–1.5 ms
-| Decoder  | 1–3 ms (hardware-accelerated H.264 decode)
+| Decoder  | 15–30 ms  (software FFmpeg H.264, low_delay flag, 4 threads)
+| Buffer   | 0–33 ms   (frame buffer, render_ratio dependent)
 ------------
-| Display  | 2–8 ms (OS buffering, vsync interval, display refresh delay)
+| Display  | 8–16 ms   (pygame-ce at 60fps, vsync, monitor refresh)
 ------------
 ```
 
-From capturing a frame to displaying it on-screen, the average latency is roughly **42–84 ms**, depending on network conditions. Latency spikes beyond this range are possible during poor signal quality or congested networks.
+From capturing a frame to displaying it on-screen, the average latency is roughly **65–190 ms**, with typical values around **180–210 ms** depending on network conditions.
 
+## Control Path (Viewer → Streamer)
 
 ```
 ------------
@@ -34,45 +40,46 @@ From capturing a frame to displaying it on-screen, the average latency is roughl
 | Control  | 0.1–0.3 ms (input event handling, message queueing)
 | UDP      | 0.5–1.5 ms (kernel stack, NIC buffer)
 ------------
-| Network  | 20–40 ms (typical 4G RTT, variable)
+| Network  | 5–40 ms   (WiFi to 4G, variable)
 ------------
 | Streamer |
 ------------
 | UDP      | 0.5–1.5 ms (receive, buffer copy)
-| Process  | 0.5–2 ms (command parsing & execution)
+| Process  | 0.5–2 ms  (command parsing & execution)
 ------------
-| Actuator | 1–5 ms (GPIO/PWM write, motor driver response time)
+| Actuator | 1–5 ms    (GPIO/PWM write, motor driver response time)
 ------------
 ```
 
-From reacting to a video frame and sending a control packet back to the streamer, the control latency is typically **22–50 ms**.
+From reacting to a video frame and sending a control packet back to the streamer, the control latency is typically **8–50 ms**.
 
 ## Total End-to-End Latency
 
-Combined latency is therefore in the range of 65–135 ms, under normal conditions.
+Combined latency (video + control round-trip) is therefore in the range of **75–240 ms** under normal conditions, with typical values around **190–230 ms**.
 
-> End-to-end latency below ~150 ms is generally considered acceptable for responsive remote control.
+> End-to-end latency below ~250 ms is generally considered acceptable for responsive remote control, though lower is better for fast maneuvers.
 > The **largest contributor** to latency is the **cellular network**. Choosing a strong, low-congestion 4G provider is crucial for good performance.
 
-
 ## UDP Relay
-When using a UDP Relay instead of a direct connection, expect **additional latency of 2–8 ms** due to extra packet processing and routing through the relay server. The increase is typically negligible compared to total 4G latency but may add up if the relay server is geographically distant.
 
-## Measured glass to glass video latency
-25 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average off all measurements is calculated.
+When using a UDP Relay instead of a direct connection, expect **additional latency of 6–8 ms** due to extra packet processing and routing through the relay server. The increase is typically negligible compared to total pipeline latency but may add up if the relay server is geographically distant.
 
-### Wifi
+## Measured Glass-to-Glass Video Latency
+
+25 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
+
+### WiFi
 
 |     | Direct | Relay |
 |-----|--------|-------|
-| Min | 166ms  | 174ms |
-| Max | 207ms  | 208ms |
-| **Avg** | **186ms**  | **193ms** |
+| Min | 166 ms | 174 ms |
+| Max | 207 ms | 208 ms |
+| **Avg** | **186 ms** | **193 ms** |
 
 ### 4G
 
 |     | Direct | Relay |
 |-----|--------|-------|
-| Min | 165ms  | 167ms |
-| Max | 259ms  | 264ms |
-| **Avg** | **210ms**  | **216ms** |
+| Min | 165 ms | 167 ms |
+| Max | 259 ms | 264 ms |
+| **Avg** | **210 ms** | **216 ms** |
