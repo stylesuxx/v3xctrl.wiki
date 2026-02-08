@@ -80,9 +80,9 @@ On the streamer, default settings are being used:
 
 |     | Direct | GST |
 |-----|--------|-----|
-| Min | 142 ms | ms |
-| Max | 204 ms | ms |
-| **Avg** | **174 ms** | **ms** |
+| Min | 142 ms | 101ms |
+| Max | 204 ms | 566ms |
+| **Avg** | **174 ms** | **148ms** |
 
 ### 4G
 
