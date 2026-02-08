@@ -78,11 +78,11 @@ On the streamer, default settings are being used:
 
 ### WiFi
 
-|     | Direct |
-|-----|--------|
-| Min | 166 ms |
-| Max | 207 ms |
-| **Avg** | **186 ms** |
+|     | Direct | GST |
+|-----|--------|-----|
+| Min | 142 ms | ms |
+| Max | 204 ms | ms |
+| **Avg** | **174 ms** | **ms** |
 
 ### 4G
 
