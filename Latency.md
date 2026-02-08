@@ -68,13 +68,21 @@ When using a UDP Relay instead of a direct connection, expect **additional laten
 
 25 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
 
+Benchmarks are done with all the OSD elements disabled and either direct connection within the local WiFi or 4G via direct connection and relay.
+
+On the streamer, default settings are being used:
+
+* iFrame interval 15
+* 30FPS
+* 1.8Mbps
+
 ### WiFi
 
-|     | Direct | Relay |
-|-----|--------|-------|
-| Min | 166 ms | 174 ms |
-| Max | 207 ms | 208 ms |
-| **Avg** | **186 ms** | **193 ms** |
+|     | Direct |
+|-----|--------|
+| Min | 166 ms |
+| Max | 207 ms |
+| **Avg** | **186 ms** |
 
 ### 4G
 
