@@ -83,9 +83,9 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 
 |     | PyAV | Gst |
 |-----|--------|-----|
-| Min | 142 ms | 101ms |
-| Max | 204 ms | 190ms |
-| **Avg** | **174 ms** | **148ms** |
+| Min | 156 ms | 139ms |
+| Max | 450 ms | 195ms |
+| **Avg** | **184 ms** | **166ms** |
 
 ### 4G
 
