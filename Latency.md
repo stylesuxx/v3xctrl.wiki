@@ -100,4 +100,4 @@ To decrease latency more, you can overclock the GPU frequency to 450MHz instead 
 gpu_freq=450
 ```
 
-> Note: When overclocking you will need some additional cooling, either a heatsink or a small fan, otherwise the RPi will overheat and start thermal throttling, resulting in jitter from the camera and ultimately, lots of dropped frames.
+> **NOTE:** When overclocking you will need some additional cooling, either a heatsink or a small fan, otherwise the RPi will overheat and start thermal throttling, resulting in jitter from the camera and ultimately, lots of dropped frames.
