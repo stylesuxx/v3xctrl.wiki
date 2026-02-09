@@ -76,9 +76,12 @@ On the streamer, default settings are being used:
 * 30FPS
 * 1.8Mbps
 
-### WiFi
+### WiFi (Direct)
+Comparison via local WiFi and direct connections. Tests for different receivers repeated back to back with the streamer in the exact same position, only changing the receiver.
 
-|     | Direct | GST |
+> **NOTE:** When tests are repeated, repeat them all together so the results are always valid relative to each other.
+
+|     | PyAV | Gst |
 |-----|--------|-----|
 | Min | 142 ms | 101ms |
 | Max | 204 ms | 566ms |
