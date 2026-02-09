@@ -89,7 +89,7 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 
 ### 4G
 
-|     | Direct | Relay |
+|     | PyAV | PyAV (Relay) |
 |-----|--------|-------|
 | Min | 165 ms | 167 ms |
 | Max | 259 ms | 264 ms |
