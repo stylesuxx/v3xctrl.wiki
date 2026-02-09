@@ -14,15 +14,15 @@ There are multiple stages where latency is introduced, and only some of them are
 | Streamer |
 ------------
 | Camera   | 25–45 ms  (sensor exposure up to 32ms + libcamerasrc ISP processing)
-| Encoder  | 10–20 ms  (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
-| UDP      | 0.5–1.5 ms (rtph264pay + udpsink, sync=false)
+| Encoder  | 20–30 ms  (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
+| UDP      | 1.0–2.5 ms (rtph264pay + udpsink, sync=false)
 ------------
 | Network  | 5–40 ms   (WiFi to 4G, variable; occasional spikes possible)
 ------------
 | Viewer   |
 ------------
 | UDP      | 0.5–1.5 ms
-| Decoder  | 15–30 ms  (software FFmpeg H.264, low_delay flag, 4 threads)
+| Decoder  | 1.5–15 ms  (software FFmpeg H.264)
 | Buffer   | 0–33 ms   (frame buffer, render_ratio dependent)
 ------------
 | Display  | 8–16 ms   (pygame-ce at 60fps, vsync, monitor refresh)
