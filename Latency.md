@@ -94,7 +94,7 @@ On the streamer, default settings are being used:
 
 
 ## Pushing latency
-To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of about 15-20ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
+To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of around 15ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
 
 ```
 gpu_freq=450
