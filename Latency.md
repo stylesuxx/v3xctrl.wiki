@@ -66,7 +66,7 @@ When using a UDP Relay instead of a direct connection, expect **additional laten
 
 ## Measured Glass-to-Glass Video Latency
 
-25 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
+50 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
 
 Benchmarks are done with all the OSD elements disabled and either direct connection within the local WiFi or 4G via direct connection and relay.
 
