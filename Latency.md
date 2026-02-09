@@ -92,7 +92,7 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 |     | PyAV | PyAV (Relay) |
 |-----|--------|-------|
 | Min | 165 ms | 167 ms |
-| Max | 259 ms | 264 ms |
+| Max | 259 ms | 190 ms |
 | **Avg** | **210 ms** | **216 ms** |
 
 
