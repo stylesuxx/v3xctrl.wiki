@@ -66,7 +66,7 @@ When using a UDP Relay instead of a direct connection, expect **additional laten
 
 ## Measured Glass-to-Glass Video Latency
 
-50 measurements are taken with random delays of 1-2 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
+100 measurements are taken with random delays of 0.5-1 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
 
 Benchmarks are done with all the OSD elements disabled and either direct connection within the local WiFi or 4G via direct connection and relay.
 
@@ -97,6 +97,11 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 
 
 ## Pushing latency
+
+### Uncapping viewer
+You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to up to 300FPS, resulting in frames being displayed significantly quicker if they are available.
+
+### Overclocking streamer
 To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of around 15ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
 
 ```
