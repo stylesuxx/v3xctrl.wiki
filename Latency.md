@@ -99,7 +99,7 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 ## Pushing latency
 
 ### Uncapping viewer
-You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to up to 300FPS, resulting in frames being displayed significantly quicker if they are available.
+You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to whatever the system can handle, resulting in frames being displayed significantly quicker if they are available. This can improve latency by about 10ms.
 
 ### Overclocking streamer
 To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of around 15ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
