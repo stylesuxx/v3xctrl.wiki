@@ -16,9 +16,15 @@ On a Debian based Linux system you will have to install the following dependenci
 sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
 ```
 
+Install gst dependencies for python:
+
+```
+pip install -r ./packages/requirements/viewer-gst.txt
+```
+
 Running with INFO log level will show you which plugins might be missing
 ```
-python  --log INFO
+python -m v3xctrl_ui.main --log INFO
 ```
 
 ### Windows
