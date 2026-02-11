@@ -13,11 +13,11 @@ There are multiple stages where latency is introduced, and only some of them are
 ------------
 | Streamer |
 ------------
-| Camera   | 25–45 ms  (sensor exposure up to 32ms + libcamerasrc ISP processing)
+| Camera   | 15–50 ms  (sensor exposure up to 32ms + libcamerasrc ISP processing)
 | Encoder  | 20–30 ms  (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
-| UDP      | 1.0–2.5 ms (rtph264pay + udpsink, sync=false)
+| UDP      | 1.5–3 ms  (rtph264pay + udpsink, sync=false)
 ------------
-| Network  | 5–40 ms   (WiFi to 4G, variable; occasional spikes possible)
+| Network  | 5–100 ms  (WiFi to 4G, variable; occasional spikes possible)
 ------------
 | Viewer   |
 ------------
