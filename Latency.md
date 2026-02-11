@@ -98,6 +98,9 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 
 ## Pushing latency
 
+### Force wide FOV
+Using this option will increase the FOV significantly, but will also increase the time consumed in fetching the image from the camera - this option adds at least 15ms of latency.
+
 ### Uncapping viewer
 You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to whatever the system can handle, resulting in frames being displayed significantly quicker if they are available. This can improve latency by about 10ms.
 
