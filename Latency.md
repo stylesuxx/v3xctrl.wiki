@@ -101,9 +101,6 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 ### Force wide FOV
 Using this option will increase the FOV significantly, but will also increase the time consumed in fetching the image from the camera - this option adds at least 15ms of latency.
 
-### Uncapping viewer
-You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to whatever the system can handle, resulting in frames being displayed significantly quicker if they are available. This can improve latency by about 10ms.
-
 ### Overclocking streamer
 To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of around 15ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
 
@@ -112,3 +109,6 @@ gpu_freq=450
 ```
 
 > **NOTE:** When overclocking you will need some additional cooling, either a heatsink or a small fan, otherwise the RPi will overheat and start thermal throttling, resulting in jitter from the camera and ultimately, lots of dropped frames.
+
+### Uncapping viewer
+You can let the viewer run in uncapped mode - setting "_Main Loop FPS_" to 0, this will increase the loop to whatever the system can handle, resulting in frames being displayed significantly quicker if they are available. This can improve latency by about 10ms.
