@@ -103,6 +103,9 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 ### Force wide FOV / HDR enable
 Using either of thos options will increase the FOV significantly, but will also increase the time consumed to fetch the image from the camera - this option adds 15ms - 20ms of latency.
 
+### Change encoder profile
+Changing the encoder profile from "High" to "Constrained Baseline" saves about 5ms during the encoding step.
+
 ### Overclocking streamer
 To decrease latency more, you can overclock the GPU frequency to 450MHz instead of the default 400MHz, this will give you an additional improvement of around 15ms. But keep an eye on the thermals. In order to overclock the GPU add the following line to `/boot/firmware/config.txt`:
 
