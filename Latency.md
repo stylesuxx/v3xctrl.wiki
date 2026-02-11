@@ -13,21 +13,26 @@ There are multiple stages where latency is introduced, and only some of them are
 ------------
 | Streamer |
 ------------
-| Camera   | 15–50 ms  (sensor exposure up to 32ms + libcamerasrc ISP processing)
-| Encoder  | 20–30 ms  (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
-| UDP      | 1.5–3 ms  (rtph264pay + udpsink, sync=false)
+| Camera   | 15–33.3 ms  (sensor exposure)
+| ISP      | 15–50 ms    (libcamerasrc ISP processing)
+| Encoder  | 20–30 ms    (v4l2h264enc hardware, 1280x720@30fps, no B-frames)
+| UDP      | 1.5–3 ms    (rtph264pay + udpsink, sync=false)
 ------------
-| Network  | 5–100 ms  (WiFi to 4G, variable; occasional spikes possible)
+| Network  | 5–100 ms    (WiFi to 4G, variable; occasional spikes possible)
 ------------
 | Viewer   |
 ------------
 | UDP      | 0.5–1.5 ms
 | Decoder  | 1.5–15 ms  (software FFmpeg H.264)
-| Buffer   | 0–33 ms   (frame buffer, render_ratio dependent)
+| Buffer   | 0–33 ms    (FPS, frame buffer, render_ratio dependent)
 ------------
-| Display  | 8–16 ms   (pygame-ce at 60fps, vsync, monitor refresh)
+| Display  | 8–30 ms    (monitor refresh)
 ------------
 ```
+
+On the streamer it can take 51.5-116ms from the light hitting then lens until the frame leaves the streamer onto the network.
+On the viewer it can take from 2-52.ms until the frame is ready to be displayed.
+On the display it can take an additional 8-30ms 
 
 From capturing a frame to displaying it on-screen, the average latency is roughly **65–190 ms**, with typical values around **180–210 ms** depending on network conditions.
 
@@ -75,6 +80,33 @@ On the streamer, default settings are being used:
 * iFrame interval 15
 * 30FPS
 * 1.8Mbps
+
+### Preparations
+Make sure that both systems have very little time offset, otherwise you can not trust the network timing measurements in the viewers debug log:
+
+```
+echo "Offset: $(echo "$(ssh chris@v3xctrl-cr18-rc1.local 'date +%s.%N') - $(date +%s.%N)"  | bc)s"
+```
+
+The offset should be very small, in this case 2.5ms:
+
+```
+Offset: -.002573644s
+```
+
+
+### ETH (Direct)
+Connection via wired ETH adapter. This is meant to measure the best case, no interference from wireless at all. This allows us to access the general processing pipeline. Obviously those values are not to be expected in real usage but show the theoretical minimum that can be achieved and we can use it to sanity check the latency our debugging prints
+
+|     | PyAV | GST |
+|-----|--------|-----|
+| Min | 127 ms | 103ms |
+| Max | 180 ms | 158ms |
+| **Avg** | **158 ms** | **131ms** |
+
+Streamer debug latency: capture: 17.5ms; encode: 21.8ms; package: 2.7ms; total: 42.0ms
+Viewer debug latency GST: pipeline: 7.4ms; buffer: 8.3ms (1.1-15.2); total: 15.6ms
+Network latency has to be the difference, so lets take the average 131 - 42.0 - 15.6 = 73.4ms
 
 ### WiFi (Direct)
 Comparison via local WiFi and direct connections. Tests for different receivers repeated back to back with the streamer in the exact same position, only changing the receiver.
