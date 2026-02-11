@@ -98,6 +98,8 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 
 ## Pushing latency
 
+> **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, but also allows comparisons.
+
 ### Force wide FOV / HDR enable
 Using either of thos options will increase the FOV significantly, but will also increase the time consumed to fetch the image from the camera - this option adds 15ms - 20ms of latency.
 
