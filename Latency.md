@@ -157,8 +157,16 @@ A good WiFi should basically be on par with Ethernet - at least for our use case
 
 | GST      | min | max | avg |
 |----------|-----|-----|-----|
+| 60 FPS   | 128ms | 161ms | 144ms |
+| Uncapped | 114ms | 147ms | 130ms |
+
+## 4G/LTE
+Now this will depend on provider, location, band and reception. This is measured in a city with very dense coverage.
+
+| GST      | min | max | avg |
+|----------|-----|-----|-----|
 | 60 FPS   | | | |
-| Uncapped | 114 | 147 | 130ms |
+| Uncapped | | | |
 
 # Pushing latency
 
