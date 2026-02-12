@@ -140,8 +140,9 @@ As you can see from above, latency has a LOT of variables, when testing, we want
 * Control channel enabled
 * Viewer: 60 FPS loop
 * Viewer: Clock enabled, debug widget enabled
+* RPi Cam v3
 
-> **NOTE:** if any deviate from any of this defaults, it is mentioned so in the following tests. 
+> **NOTE:** if anything deviates from this defaults, it is mentioned so in the following tests. 
 
 ## Ethernet
 In this test we use an USB-C Ethernet adapter to exclude as much network latency as possible. We use the above described method to measure latency, we will pick min and max latency measurements from the recording and calculate the average.
