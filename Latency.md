@@ -137,7 +137,9 @@ As you can see from above, latency has a LOT of variables, when testing, we want
 * High Profile
 * No HDR, no wide FOV
 * No automatic I-Frame adjustments
+* Control channel enabled
 * Viewer: 60 FPS loop
+* Viewer: Clock enabled, debug widget enabled
 
 > **NOTE:** if any deviate from any of this defaults, it is mentioned so in the following tests. 
 
