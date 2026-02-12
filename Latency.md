@@ -70,25 +70,11 @@ Combined latency (video + control round-trip) is therefore in the range of **75â
 When using a UDP Relay instead of a direct connection, expect **additional latency of 6â€“8 ms** due to extra packet processing and routing through the relay server. The increase is typically negligible compared to total pipeline latency but may add up if the relay server is geographically distant.
 
 ## Measuring Network Latency
-> NOTE: This will only work when using the GST receiver.
-
-Make sure viewer and streamer are in debug mode - the streamer will send timestamps then.
-
-Confirm that both systems have very little time offset, otherwise you can not trust the network timing measurements in the viewers debug log:
-
-```
-echo "Offset: $(echo "$(ssh chris@v3xctrl-cr18-rc1.local 'date +%s.%N') - $(date +%s.%N)"  | bc)s"
-```
-
-The offset should be very small, in this case 2.5ms:
-
-```
-Offset: -.002573644s
-```
-
-> NOTE: if this deviates to much, sync NTP on both systems with the same server.
-
-You can now start the video service on the streamer and watch the logs, you will see the measured network latency there:
+On the control channel, we are sending Latency packets to measure network latency. Those packets are measuring round trip time:
+1. Viewer sends timestamped packet to streamer
+2. Streamer echos that packet back to viewer
+3. Viewer calculates round trip time
+4. Viewer displays RTT/2 as an estimate of one way network latency
 
 ## Measured Glass-to-Glass Video Latency
 
