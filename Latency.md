@@ -82,22 +82,50 @@ On the control channel, we are sending Latency packets to measure network latenc
 > **NOTE:** Be aware that there is a bit of overhead in this number since we need to process the packet on both sides but that overhead is consistent and in the range of 1-2ms
 
 ## End-to-End Latency
-On the viewer, enable the Clock element in the OSD menu. This will display a clock in the bottom right of the screen. With the streamer, film the screen - make sure you are filming the clock on the bottom left so it can be seen properly in the center of the viewer. Record the viewer with screen recording software like OBS.
+On the viewer, enable the Clock element in the OSD menu. This will display a clock in the bottom right of the screen. With the streamer, film the screen - make sure you are filming the clock on the bottom right so it can be seen properly in the center of the viewer. Record the viewer with screen recording software like OBS.
 
-In the recording, pick a frame and calculate the difference between the time in the center of the screen and the reference on the bottom right. This is your end-to-end latency - or at least a pretty good approximation of it. In the streamer and viewer logs you can find a breakdown of latency for the things we can easily measure. Some things we cannot measure in software:
+In the recording, pick a frame and calculate the difference between the time in the center of the screen and the reference on the bottom right. This is your end-to-end latency - or at least a pretty good approximation of it.
+
+<img src="https://github.com/user-attachments/assets/cd5ea95d-bead-43da-a8d0-7ed5bbd9dcd5" />
+
+* On the bottom right, we can see the reference time: **17:54:09.674**
+* In the center we see the measured time: **17:54:09.545**
+* The difference is the latency, we only need to look at the miliseconds. In our example that is **129ms**.
+
+In the streamer and viewer logs you can find a breakdown of latency for the things we can measure in software.
+
+Streamer:
+```
+[TIMING] capture: 17.8ms | encode: 23.8ms | package: 2.9ms | total: 44.5ms
+```
+
+Viewer:
+```
+[TIMING] receive: 1.7ms | decode: 8.8ms | buffer: 8.1ms (0.3-14.4) | total: 18.6ms
+```
+
+We can now compare that against the latency we read from the screenshot and calculate unaccounted latency:
+
+```
+measured - network - streamer - viewer = unaccounted
+129 - 4 - 44.5 - 18.6 = 61.9ms
+```
+
+Our **unaccounted latency is 61.9ms**. This has to be latency from things we can not measure in software:
 
 **Pre-capture (streamer side):**
 
-* Camera sensor exposure time
+* Display input lag (the monitor being filmed, e.g., ~10-15ms for typical monitors)
+* Camera sensor exposure time (varies with lighting)
 * Camera sensor readout time
-* V4L2 driver buffering
+* libcamerasrc ISP processing and buffering
 
 **Post-decode (viewer side):**
 
 * Pygame rendering and blit to screen
 * GPU compositing
-* Display/monitor input lag
-* VSync delays
+* VSync delays (~0-17ms at 60Hz)
+
 
 ## Glass-to-Glass Latency
 
