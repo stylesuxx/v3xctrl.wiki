@@ -76,6 +76,8 @@ On the control channel, we are sending Latency packets to measure network latenc
 3. Viewer calculates round trip time
 4. Viewer displays RTT/2 as an estimate of one way network latency
 
+> **NOTE:** Be aware that there is a bit of overhead in this number since we need to process the packet on both sides but that overhead is consistent and in the range of 1-2ms
+
 ## Measured Glass-to-Glass Video Latency
 
 100 measurements are taken with random delays of 0.5-1 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
