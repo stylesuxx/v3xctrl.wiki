@@ -126,6 +126,7 @@ Our **unaccounted latency is 61.9ms**. This has to be latency from things we can
 * GPU compositing
 * VSync delays (~0-17ms at 60Hz)
 
+> **Note:** The display being filmed by the camera adds its own input lag to the measurement. This is unavoidable when using a camera-based glass-to-glass test. In the real-world use case, this display latency wouldn't exist since you're filming the real world, not a monitor.
 
 ## Glass-to-Glass Latency
 
