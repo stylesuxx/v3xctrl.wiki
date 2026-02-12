@@ -70,7 +70,9 @@ Combined latency (video + control round-trip) is therefore in the range of **75â
 
 When using a UDP Relay instead of a direct connection, expect **additional latency of 6â€“8 ms** due to extra packet processing and routing through the relay server. The increase is typically negligible compared to total pipeline latency but may add up if the relay server is geographically distant.
 
-## Measuring Network Latency
+# Measuring Latency
+
+## Network Latency
 On the control channel, we are sending Latency packets to measure network latency. Those packets are measuring round trip time:
 1. Viewer sends timestamped packet to streamer
 2. Streamer echos that packet back to viewer
@@ -79,7 +81,7 @@ On the control channel, we are sending Latency packets to measure network latenc
 
 > **NOTE:** Be aware that there is a bit of overhead in this number since we need to process the packet on both sides but that overhead is consistent and in the range of 1-2ms
 
-## Measuring End-to-End Latency
+## End-to-End Latency
 On the viewer, enable the Clock element in the OSD menu. This will display a clock in the bottom right of the screen. With the streamer, film the screen - make sure you have the whole viewer in frame and that you can see the clock on the bottom right in the center of the viewer. Record the viewer with screen recording software like OBS.
 
 In the recording, pick a frame and calculate the difference between the two times on screen. This is your end-to-end latency - or at least a pretty good approximation of it. In the streamer and viewer logs you can find a breakdown of latency for the things we can easily measure. Some things we cannot measure in software:
@@ -97,7 +99,7 @@ In the recording, pick a frame and calculate the difference between the two time
 * Display/monitor input lag
 * VSync delays
 
-## Measured Glass-to-Glass Video Latency
+## Glass-to-Glass Latency
 
 100 measurements are taken with random delays of 0.5-1 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
 
@@ -143,9 +145,9 @@ Comparison via local WiFi and direct connections. Tests for different receivers 
 | **Avg** | **210 ms** | **216 ms** |
 
 
-## Pushing latency
+# Pushing latency
 
-> **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, but also allows comparisons.
+> **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, but also allows for easy comparisons.
 
 ### Force wide FOV / HDR enable
 Using either of thos options will increase the FOV significantly, but will also increase the time consumed to fetch the image from the camera - this option adds 15ms - 20ms of latency.
