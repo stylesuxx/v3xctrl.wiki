@@ -78,6 +78,24 @@ On the control channel, we are sending Latency packets to measure network latenc
 
 > **NOTE:** Be aware that there is a bit of overhead in this number since we need to process the packet on both sides but that overhead is consistent and in the range of 1-2ms
 
+## Measuring End-to-End Latency
+On the viewer, enable the Clock element. This will display a clock in the bottom right of the screen. With the streamer, film the screen—make sure you have the whole viewer in frame and that you can see the clock on the bottom right in the center of the viewer. Record the viewer with screen recording software like OBS.
+
+In the recording, pick a frame and calculate the difference between the two times on screen. This is your end-to-end latency—or at least a pretty good approximation of it. In the streamer and viewer logs you can find a breakdown of latency for the things we can easily measure. Some things we cannot measure in software:
+
+**Pre-capture (streamer side):**
+
+* Camera sensor exposure time
+* Camera sensor readout time
+* V4L2 driver buffering
+
+**Post-decode (viewer side):**
+
+* Pygame rendering and blit to screen
+* GPU compositing
+* Display/monitor input lag
+* VSync delays
+
 ## Measured Glass-to-Glass Video Latency
 
 100 measurements are taken with random delays of 0.5-1 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
