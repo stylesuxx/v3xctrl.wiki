@@ -165,7 +165,7 @@ Now this will depend on provider, location, band and reception. This is measured
 
 | GST      | min | max | avg |
 |----------|-----|-----|-----|
-| 60 FPS   | | | |
+| 60 FPS   | 164ms | 199ms | 181ms |
 | Uncapped | | | |
 
 # Pushing latency
