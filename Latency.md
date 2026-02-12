@@ -128,55 +128,9 @@ Our **unaccounted latency is 61.9ms**. This has to be latency from things we can
 
 > **Note:** The display being filmed by the camera adds its own input lag to the measurement. This is unavoidable when using a camera-based glass-to-glass test. In the real-world use case, this display latency wouldn't exist since you're filming the real world, not a monitor.
 
-## Glass-to-Glass Latency
-
-100 measurements are taken with random delays of 0.5-1 seconds between them. Minimum and maximum are captured and the average of all measurements is calculated.
-
-Benchmarks are done with all the OSD elements disabled and either direct connection within the local WiFi or 4G via direct connection and relay.
-
-On the streamer, default settings are being used:
-
-* iFrame interval 15
-* 30FPS
-* 1.8Mbps
-
-
-### ETH (Direct)
-Connection via wired ETH adapter. This is meant to measure the best case, no interference from wireless at all. This allows us to access the general processing pipeline. Obviously those values are not to be expected in real usage but show the theoretical minimum that can be achieved and we can use it to sanity check the latency our debugging prints
-
-|     | PyAV | GST |
-|-----|--------|-----|
-| Min | 127 ms | 103ms |
-| Max | 180 ms | 158ms |
-| **Avg** | **158 ms** | **131ms** |
-
-Streamer debug latency: capture: 17.5ms; encode: 21.8ms; package: 2.7ms; total: 42.0ms
-Viewer debug latency GST: pipeline: 7.4ms; buffer: 8.3ms (1.1-15.2); total: 15.6ms
-Network latency has to be the difference, so lets take the average 131 - 42.0 - 15.6 = 73.4ms
-
-### WiFi (Direct)
-Comparison via local WiFi and direct connections. Tests for different receivers repeated back to back with the streamer in the exact same position, only changing the receiver.
-
-> **NOTE:** When tests are repeated, repeat them all together so the results are always valid relative to each other.
-
-|     | PyAV | Gst |
-|-----|--------|-----|
-| Min | 156 ms | 139ms |
-| Max | 450 ms | 195ms |
-| **Avg** | **184 ms** | **166ms** |
-
-### 4G
-
-|     | PyAV | PyAV (Relay) |
-|-----|--------|-------|
-| Min | 165 ms | 167 ms |
-| Max | 259 ms | 566 ms |
-| **Avg** | **210 ms** | **216 ms** |
-
-
 # Pushing latency
 
-> **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, but also allows for easy comparisons.
+> **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, a "worst case" for the camera since it needs the longest exposure time, but also allows for easy comparisons.
 
 ### Force wide FOV / HDR enable
 Using either of thos options will increase the FOV significantly, but will also increase the time consumed to fetch the image from the camera - this option adds 15ms - 20ms of latency.
