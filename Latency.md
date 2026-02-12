@@ -128,6 +128,28 @@ Our **unaccounted latency is 61.9ms**. This has to be latency from things we can
 
 > **Note:** The display being filmed by the camera adds its own input lag to the measurement. This is unavoidable when using a camera-based glass-to-glass test. In the real-world use case, this display latency wouldn't exist since you're filming the real world, not a monitor.
 
+# Real world latency tests
+As you can see from above, latency has a LOT of variables, when testing, we want to reduce as many variables as possible, to do so we will run all the tests at the same settings:
+
+* 1.8Mbit target
+* 30FPS
+* I-Frame interval: 15
+* High Profile
+* No HDR, no wide FOV
+* No automatic I-Frame adjustments
+* Viewer: 60 FPS loop
+
+> **NOTE:** if any deviate from any of this defaults, it is mentioned so in the following tests. 
+
+## Ethernet
+In this test we use an USB-C Ethernet adapter to exclude as much network latency as possible. We use the above described method to measure latency, we will pick min and max latency measurements from the recording and calculate the average.
+
+| GST      | min | max | avg |
+|----------|-----|-----|-----|
+| 60 FPS   | | | |
+| Uncapped | | | |
+
+
 # Pushing latency
 
 > **NOTE:** When testing settings on the streamer and watching the logs, it is important to compare a consistent image, for this it makes sense to put something over the camera to have a black image. This obviously simulates a "best case" for the pipeline since the image is not changing at all, a "worst case" for the camera since it needs the longest exposure time, but also allows for easy comparisons.
