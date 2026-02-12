@@ -158,7 +158,7 @@ A good WiFi should basically be on par with Ethernet - at least for our use case
 | GST      | min | max | avg |
 |----------|-----|-----|-----|
 | 60 FPS   | | | |
-| Uncapped | | | |
+| Uncapped | 114 | 147 | 130ms |
 
 # Pushing latency
 
