@@ -149,9 +149,16 @@ In this test we use an USB-C Ethernet adapter to exclude as much network latency
 
 | GST      | min | max | avg |
 |----------|-----|-----|-----|
+| 60 FPS   | 120ms | 162ms | 141ms |
+| Uncapped | 115ms | 125ms | 120ms |
+
+## WiFi
+A good WiFi should basically be on par with Ethernet - at least for our use case
+
+| GST      | min | max | avg |
+|----------|-----|-----|-----|
 | 60 FPS   | | | |
 | Uncapped | | | |
-
 
 # Pushing latency
 
