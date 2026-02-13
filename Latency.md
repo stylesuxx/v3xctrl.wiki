@@ -166,7 +166,9 @@ Now this will depend on provider, location, band and reception. This is measured
 | GST      | min | max | avg |
 |----------|-----|-----|-----|
 | 60 FPS   | 164ms | 199ms | 181ms |
-| Uncapped | | | |
+| Uncapped | 139ms | 165ms | 152ms |
+
+> **NOTE:** This is a great example of fluctuations. Uncapped should improve by max 15ms, but in this case we could also see lower latency in general while doing the uncapped test.
 
 # Pushing latency
 
