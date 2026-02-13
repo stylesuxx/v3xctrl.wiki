@@ -16,10 +16,10 @@ On a Debian based Linux system you will have to install the following dependenci
 sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
 ```
 
-Install gst dependencies for python:
+Install gst dependencies for python (within your venv):
 
 ```
-pip install -r ./packages/requirements/viewer-gst.txt
+ pip install -r build/requirements/viewer_gst.txt
 ```
 
 Running with INFO log level will show you which plugins might be missing
