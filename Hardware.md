@@ -74,6 +74,8 @@ dtoverlay=ov5647,rotation=180
 
 * [INA266](https://s.click.aliexpress.com/e/_om5BMkb) - slightly bigger than the INA231, but more readily available on places like Amazon
 
+### v3xctrl PCB
+If you are using the v3xctrl PCB, you need to set Shuntresistance to 5 milliohm and the max expected current to 16A to get correct power draw readings.
 
 ## Potential Candidates
 
