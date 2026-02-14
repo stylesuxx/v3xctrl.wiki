@@ -1,5 +1,3 @@
-[WORK IN PROGRESS]
-
 By default the viewer uses **PyAV** as video receiver backend. This works cross platform and can be easily bundled.
 
 A gstreamer backend is also available but the user has to make sure that all the dependencies are installed on their system and the viewer has to be run from source. The viewer checks for those dependencies on startup and will notify if they are satisfied, you will then see a log like this during startup:
@@ -28,3 +26,5 @@ python -m v3xctrl_ui.main --log INFO
 ```
 
 ### Windows
+
+[WORK IN PROGRESS]
