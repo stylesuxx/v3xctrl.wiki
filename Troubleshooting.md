@@ -10,6 +10,13 @@ If after installation and first boot, you can not connect via SSH, check the fol
 ### No IP assigned
 If on the router you can not see your streamer in the list of connected devices, it is very likely that you did not set your WiFi credentials correctly when flashing the image. Double check the settings and flash the image again.
 
+## Stuck if Firstboot mode
+If you connect via SSH and you see the Firstboot message and Firstboot does not complete within 15 minutes (the system restarts automatically and removes the firstboot message), there is a high likelihood that something went wrong during firstboot setup, check the log:
+
+`cat /boot/firmware/firstboot.log`
+
+> **NOTE:** Often times this is an issue with the SD card. Make sure you use a high quality SD card since problems will only accumulate from this point.
+
 ## Config Server
 The webserver for configuration is started by default after installing the package.
 
