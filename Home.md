@@ -9,4 +9,5 @@ This is the Main entry point, have a look to the right to see what we have in st
 * [How to connect hardware to your RPi](/stylesuxx/v3xctrl/wiki/Pinout)
 * [Best carriers to use](/stylesuxx/v3xctrl/wiki/Carriers)
 * [Troubleshooting](/stylesuxx/v3xctrl/wiki/Troubleshooting)
+* [Limitations](/stylesuxx/v3xctrl/wiki/Limitations)
 * [Developer manual](/stylesuxx/v3xctrl/wiki/Development)
