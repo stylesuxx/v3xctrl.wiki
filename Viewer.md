@@ -1,4 +1,4 @@
-The GUI is designed to be straightforward to use.
+The Viewer (GUI) is designed to be straightforward to use.
 
 Press `[ESC]` at any time to toggle the menu.
 
