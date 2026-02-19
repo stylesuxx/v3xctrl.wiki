@@ -7,7 +7,7 @@
 ## In depth check
 Most issues should be caught by the extensive test suite, a manual check should still be performed, especially before major releases.
 
-### Viewer
+### Viewer (Desktop)
 
 #### Menu
 * [ ] Can open menu
@@ -56,6 +56,29 @@ Most issues should be caught by the extensive test suite, a manual check should 
 
 #### Edge Cases
 * [ ] Reboot streamer while viewer is running, make sure viewer will re-connect
+
+### Viewer (Android)
+* [ ] Can open app
+* [ ] Shows warning without session ID
+* [ ] Connects with valid session ID
+* [ ] Shows error with invalid session ID
+* [ ] Allows starting/stopping video from portrait mode
+* [ ] Allows starting/stopping recording from portrait mode
+* [ ] Shuts down from portrait mode
+* [ ] Reboots from portrait mode
+* [ ] Shows latency mode in portrait mode
+* [ ] Shows battery voltage in portrait mode
+* [ ] Shows signal reception in portrait mode
+* [ ] Shows image in landscape mode
+* [ ] Shows battery info in landscape mode
+* [ ] Shows signal info in landscape mode
+* [ ] Touch control works
+* [ ] Motion control works
+* [ ] Pairing gamepad works
+* [ ] Control via gamepad works
+* [ ] OSD elements are shown based on toggled settings
+* [ ] No signal/video is shown when control/video channel are lost
+* [ ] Disconnect works
 
 ### Streamer
 
