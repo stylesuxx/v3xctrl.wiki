@@ -14,7 +14,7 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 |Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive | Works out of the box | Brightness, Sharpness, Contrast, Saturation, Focus (Auto & Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
 |Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive | [additional Setup](#arducam-12mp-imx708) | Brightness, Sharpness, Contrast, Saturation, Focus (Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
 |Bewinner OV5647|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
-
+|Arducam IMX219|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/> +physical size <br/>|- medium resolution (8MP)<br/> - no HDR<br/>| [additional Setup] | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
 * (*) Autofocus is a downside for our use-case because the lens assembly will shake during operation
 * (**) M12 lenses are a standard and can be exchanged for other lenses
 
@@ -47,6 +47,16 @@ This should show output similar to following
 
 > NOTE: Do not forget to switch back to RO mode once you are done.
 
+#### Arducam 8MP IMX219
+Although this camera uses the same chipset as the RPi Cam v2, there are still some hardware differences that will not allow for the Arducam version to be picked up automatically and instead needs an overlay to be enabled. In order to do this, switch to [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode) and add the following line to `/boot/firmware/config.txt`:
+
+```
+dtoverlay=imx219
+``` 
+Optionally change the existing line in `/boot/firmware/config.txt`:
+```
+autodetect=0
+```
 ### Rotating Image
 If you can only mount your camera upside down, you can rotate the image by adding the following overlay in `/boot/firmware/config.txt` after changing [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode):
 
