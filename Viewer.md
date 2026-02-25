@@ -27,7 +27,7 @@ Logs are printed directly to the terminal where the GUI was started.
 On first start, a `settings.toml` file is generated with all available configuration values.
 
 * **Not all settings are exposed in the GUI.**
-You can manually edit settings.toml to access additional options.
+You can manually edit settings.toml to access additional options. Here you can find the path to your [config file](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#where-can-i-find-my-viewer-config-file).
 
 * **Example use case:** Moving or resizing OSD (On-Screen Display) elements by adjusting their coordinates in the config file.
 
