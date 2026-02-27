@@ -12,11 +12,7 @@ Follow the [Streamer installation guide](https://github.com/stylesuxx/v3xctrl/wi
 # 2. Viewer Setup
 The Viewer is where the video feed will be displayed and your inputs connect to, basically the UI you will use to control your streamer.
 
-Download, extract and run the GUI for your operating system:
-
-* [Linux](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-linux.AppImage)
-* [Windows](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-windows.zip)
-* [Android](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-android.apk)
+Download, extract and run the GUI for your operating system from the [releases section](https://github.com/stylesuxx/v3xctrl/releases/latest).
 
 On the machine running the viewer, make sure the following ports are open (you might need to forward them through your router):
 
