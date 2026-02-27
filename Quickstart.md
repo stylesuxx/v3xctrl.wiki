@@ -14,9 +14,9 @@ The Viewer is where the video feed will be displayed and your inputs connect to,
 
 Download, extract and run the GUI for your operating system:
 
-* [Linux](https://github.com/releases/latest/GUI_Linux.zip)
-* [Windows](https://github.com/releases/latest/GUI_Windows.zip)
-* [MacOS](https://github.com/releases/latest/GUI_MacOS.zip)
+* [Linux](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-linux.AppImage)
+* [Windows](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-windows.zip)
+* [Android](https://github.com/stylesuxx/v3xctrl/releases/download/latest/v3xctrl-viewer-android.apk)
 
 On the machine running the viewer, make sure the following ports are open (you might need to forward them through your router):
 
