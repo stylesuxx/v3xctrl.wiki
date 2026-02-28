@@ -76,6 +76,12 @@ dtoverlay=ov5647,rotation=180
 
 ## Tested
 
+### SBCs
+Our main platform is the **Raspberry Pi Zero 2 W** but you can also use:
+
+* RPi 3 (3B, 3B+ and 3A)
+* RPi 4 (B)
+
 ### Modems
 
 * [Cat 1, 4G Modem hat with GPS (Variant: Zero-4G-CAT1-GPS)](https://s.click.aliexpress.com/e/_oB0K4If) - Default frequency bands are set for the Chinese (Asian) market: `1, 3, 8, 34, 38, 39, 40, 41`
