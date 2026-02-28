@@ -37,7 +37,7 @@ Connect your peripherals according to the following pinout:
 
 > Some pins might be configurable, but wiring up like this will be the easiest, most consistent and reliable way.
 
-> ****NOTE:**** Although a Raspberry Pi Zero 2 W is depicted here, the pinout is the same for all supported Raspberry Pi's: **Raspberry Pi Zero 2 W, Pi 3 and Pi 4**.
+> ****NOTE:**** Although a Raspberry Pi Zero 2 W is depicted here, the pinout is the same for all supported Raspberry Pi's: ****Raspberry Pi Zero 2 W, Pi 3 and Pi 4****.
 
 The only really mandatory connections are `PWM1` and `PWM2` for Servo and Speed-controller. The INA is highly recommended for Voltage monitoring.
 
