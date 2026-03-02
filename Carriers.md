@@ -12,6 +12,8 @@ MVNOs—especially reseller types—may have some limitations compared to the ma
 
 > For the most reliable performance, using a SIM from one of the main MNOs is recommended.
 
+> Stay away from providers that need their own app to work, like Google Fi for example.
+
 ## Testing
 
 To assess your carrier, follow the [Network Testing procedure](/stylesuxx/v3xctrl/wiki/Network-Testing). A couple of tests will quickly show you if your carrier is up to snuff.
@@ -47,4 +49,4 @@ Country code is `232`.
 
 | Name      | Supported |
 |-----------|-----------|
-| Google Fi | No |
+|||
