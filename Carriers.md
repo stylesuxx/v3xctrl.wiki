@@ -41,3 +41,10 @@ Country code is `232`.
 | eety         | Drei    | No   | ?? | ???       | |  | | |
 | Lidl Connect | Drei    | No   | ?? | ???       | |  | | |
 | spusu        | Drei    | Yes  | ?? | ???       | |  | | |
+
+
+## USA
+
+| Name      | Supported |
+|-----------|-----------|
+| Google Fi | No |
