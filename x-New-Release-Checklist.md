@@ -102,16 +102,14 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Spectator is rejected with invalid ID
 
 #### UDP Detailed testing
-Verify with the stats dashboard if needed.
-* [ ] Establish session via UDP - make sure the timeouts keep getting updated while both peers are connected
-* [ ] Establish session via UDP, wait for connection. Restart viewer, make sure session is picked up again.
-* [ ] Establish session via UDP, wait for connection. Restart streamer, make sure session is picked up again.
-
-* [ ] Establish session via UDP, wait for connection. Change ports on viewer, restart viewer, make sure session is picked up again.
-* [ ] Establish session via UDP, wait for connection. Change ports on streamer, restart streamer, make sure session is picked up again.
-
-* [ ] Establish session via UDP, wait for connection. Stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
-* [ ] Establish session via UDP, wait for connection. Stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
+Verify with the stats dashboard if needed - make sure UDP is used on both ends.
+* [ ] Establish session, make sure the timeouts keep getting updated while both peers are connected
+* [ ] Establish session, restart viewer, make sure session is picked up again.
+* [ ] Establish session, restart streamer, make sure session is picked up again.
+* [ ] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
+* [ ] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
+* [ ] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
+* [ ] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
 
 #### Discord bot
 * [ ] Requesting ID works (session ID & spectator id)
