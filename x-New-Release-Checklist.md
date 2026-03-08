@@ -101,6 +101,11 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Spectator can connect with valid ID
 * [ ] Spectator is rejected with invalid ID
 
+#### UDP Detailed testing
+Verify with the stats dashboard
+* [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart viewer, make sure session is picked up again.
+* [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart streamer, make sure session is picked up again.
+
 #### UDP Relay (checked on server by admin)
 * [ ] Session does not time out as long as either streamer or viewer are still connected
 * [ ] Mapping times out after Viewer disconnects
