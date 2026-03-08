@@ -102,7 +102,7 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Spectator is rejected with invalid ID
 
 #### UDP Detailed testing
-Verify with the stats dashboard
+Verify with the stats dashboard if needed.
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart viewer, make sure session is picked up again.
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart streamer, make sure session is picked up again.
 
