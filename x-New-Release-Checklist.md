@@ -93,7 +93,7 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Shows RO state on login via SSH
 * [ ] Shows connection info on login via SSH
 
-### UDP Relay
+### Relay
 * [ ] Streamer can connect with valid ID
 * [ ] Viewer can connect with valid ID
 * [ ] Streamer is rejected with invalid ID
@@ -103,17 +103,11 @@ Most issues should be caught by the extensive test suite, a manual check should 
 
 #### UDP Detailed testing
 Verify with the stats dashboard if needed.
+* [ ] Establish session between viewer and streamer via UDP - make sure the timeouts keep getting updated while both peers are connected
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart viewer, make sure session is picked up again.
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Restart streamer, make sure session is picked up again.
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
 * [ ] Establish session between viewer and streamer via UDP, wait for connection. Stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
-
-#### UDP Relay (checked on server by admin)
-* [ ] Session does not time out as long as either streamer or viewer are still connected
-* [ ] Mapping times out after Viewer disconnects
-* [ ] Viewer can re-connect after mapping timed out
-* [ ] Session times out after both, viewer and streamer disconnect
-* [ ] New session can be established
 
 #### Discord bot
 * [ ] Requesting ID works (session ID & spectator id)
