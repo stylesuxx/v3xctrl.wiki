@@ -93,24 +93,106 @@ Most issues should be caught by the extensive test suite, a manual check should 
 * [ ] Shows RO state on login via SSH
 * [ ] Shows connection info on login via SSH
 
-### Relay
-* [ ] Streamer can connect with valid ID
-* [ ] Viewer can connect with valid ID
-* [ ] Streamer is rejected with invalid ID
-* [ ] Viewer is rejected with invalid ID
-* [ ] Spectator can connect with valid ID
-* [ ] Spectator is rejected with invalid ID
+### Relay Testing
+* Make sure, viewer, streamer and spectator all connect from the same IP.
+
+#### Relay Test Button in Viewer Menu
+* [x] Use the test button with an invalid session ID
+* [x] Use the test button with a valid session ID
+* [x] Use the test button with an invalid spectator ID
+* [x] Use the test button with a valid spectator ID
 
 #### UDP Detailed testing
 Verify with the stats dashboard if needed - make sure UDP is used on both ends.
-* [ ] Establish session, make sure the timeouts keep getting updated while both peers are connected
-* [ ] Establish session, restart viewer, make sure session is picked up again.
-* [ ] Establish session, restart streamer, make sure session is picked up again.
-* [ ] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
-* [ ] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
-* [ ] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
-* [ ] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
 
+* [x] Establish session, make sure the timeouts keep getting updated while both peers are connected
+* [x] Establish session, restart viewer, make sure session is picked up again.
+* [x] Establish session, restart streamer, make sure session is picked up again.
+* [x] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
+* [x] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
+* [x] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
+* [x] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
+* [x] Make sure timeouts are updated while session is fully established
+* [x] Make sure timeouts are updated when viewer is disconnected and viewer is removed from session
+* [x] Make sure timeouts are update when streamer is disconnected and streamer is removed from session
+* [x] Make sure timeouts are updated when streamer and viewer are disconnected and session is removed
+
+#### TCP Detailed testing
+Verify with the stats dashboard if needed - make sure TCP is used on both ends.
+* [x] Establish session, make sure the timeouts keep getting updated while both peers are connected
+* [x] Establish session, restart viewer, make sure session is picked up again.
+* [x] Establish session, restart streamer, make sure session is picked up again.
+* [x] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
+* [x] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
+* [x] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
+* [x] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
+* [x] Make sure timeouts are updated while session is fully established
+* [x] Make sure timeouts are updated when viewer is disconnected and viewer is removed from session
+* [x] Make sure timeouts are update when streamer is disconnected and streamer is removed from session
+* [x] Make sure timeouts are updated when streamer and viewer are disconnected and session is removed
+
+#### Mixed Mode Detailed testing 1/3
+Verify with the stats dashboard if needed - make sure TCP is used on the streamer, UDP on the viewer.
+* [x] Establish session, make sure the timeouts keep getting updated while both peers are connected
+* [x] Establish session, restart viewer, make sure session is picked up again.
+* [x] Establish session, restart streamer, make sure session is picked up again.
+* [x] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
+* [x] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
+* [x] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
+* [x] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
+* [x] Make sure timeouts are updated while session is fully established
+* [x] Make sure timeouts are updated when viewer is disconnected and viewer is removed from session
+* [x] Make sure timeouts are update when streamer is disconnected and streamer is removed from session
+* [x] Make sure timeouts are updated when streamer and viewer are disconnected and session is removed
+
+#### Mixed Mode Detailed testing 2/3
+Verify with the stats dashboard if needed - make sure UDP is used on the streamer, TCP on the viewer.
+* [x] Establish session, make sure the timeouts keep getting updated while both peers are connected
+* [x] Establish session, restart viewer, make sure session is picked up again.
+* [x] Establish session, restart streamer, make sure session is picked up again.
+* [x] Establish session, change ports on viewer, restart viewer, make sure session is picked up again.
+* [x] Establish session, change ports on streamer, restart streamer, make sure session is picked up again.
+* [x] Establish session, stop viewer, wait for the session to time out. Make sure session is picked up again when starting the viewer.
+* [x] Establish session, stop Streamer, wait for the session to time out. Make sure session is picked up again when starting the streamer.
+* [x] Make sure timeouts are updated while session is fully established
+* [x] Make sure timeouts are updated when viewer is disconnected and viewer is removed from session
+* [x] Make sure timeouts are update when streamer is disconnected and streamer is removed from session
+* [x] Make sure timeouts are updated when streamer and viewer are disconnected and session is removed
+
+#### Mixed Mode Detailed testing 3/3
+* [x] Make sure that switching protocol on the viewer will allow the viewer to reconnect
+* [x] Make sure that switching protocol on the streamer will allow the streamer to reconnect
+
+#### Spectator
+Make sure the session is established before attempting to connect.
+
+* [x] Make sure you can connect to a session as spectator via UDP while streamer is transmitting via UDP
+* [x] Make sure you can connect to a session as spectator via TCP while streamer is transmitting via UDP
+* [x] Make sure you can connect to a session as spectator via UDP while streamer is transmitting via TCP
+* [x] Make sure you can connect to a session as spectator via TCP while streamer is transmitting via TCP
+* [x] Restart Spectator, make sure you can reconnect via UDP
+* [x] Restart Spectator, make sure you can reconnect via TCP
+* [x] Make sure you can switch from TCP to UDP
+* [x] Make sure you can switch from UDP to TCP
+* [x] Make sure the timeout is properly updated while connected via UDP
+* [x] Make sure the timeout is properly updated while connected via TCP
+* [x] Make sure the timeout is properly updated when disconnected and spectator is removed via UDP
+* [x] Make sure the timeout is properly updated when disconnected and spectator is removed via TCP
+
+#### Android
+When you reached this point, we can assume that the relay itself is working as it is expected to. This will validate that the android viewer matches the functionality of the Desktop Viewer.
+
+##### Viewer
+* [x] Make sure you can establish a new session via UDP
+* [x] Make sure you can establish a new session via TCP
+* [x] Make sure you can switch between UDP and TCP
+
+##### Spectator
+* [x] Make sure you can join a session via UDP
+* [x] Make sure you can join session via TCP
+* [x] Make sure you can switch between UDP and TCP
+* [x] Make sure timeouts are updated while connected
+* [x] Make sure spectator is removed when disconnected
 #### Discord bot
 * [ ] Requesting ID works (session ID & spectator id)
 * [ ] Reewing ID works (session ID & spectator id are both changed)
