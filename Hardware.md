@@ -47,7 +47,10 @@ This should show output similar to following
 
 > NOTE: Do not forget to switch back to RO mode once you are done.
 
-#### Arducam 8MP IMX219
+#### IMX219 (Arducam 8MP)
+
+> There are a lot of IMX219 based cameras you can find on Ali-Express for very little money.
+
 Although this camera uses the same chipset as the RPi Cam v2, there are still some hardware differences that will not allow for the Arducam version to be picked up automatically and instead needs an overlay to be enabled. In order to do this, switch to [RW mode](https://github.com/stylesuxx/v3xctrl/wiki/FAQ#how-can-i-enable-rw-mode) and add the following line to `/boot/firmware/config.txt`:
 
 ```
