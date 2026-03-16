@@ -13,8 +13,8 @@ This is a list of tested and recommended Hardware. **Recommended** means it has 
 |-----|------|------|-------|----------|
 |Raspberry Pi Cam V3 | + HDR  <br/> + different FOV options <br/> + No IR option for darkness<br/> + good noise handling<br /> + high resoluiton (12MP)| - autofocus (*)<br /> - expensive | Works out of the box | Brightness, Sharpness, Contrast, Saturation, Focus (Auto & Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
 |Arducam 12MP IMX708|+ HDR<br/> + M12 lens (**)<br/> + small PCB<br/> + high resoluiton (12MP)| - availability<br /> - expensive | [additional Setup](#arducam-12mp-imx708) | Brightness, Sharpness, Contrast, Saturation, Focus (Manual), Exposure (Auto & Manual), Gain (Auto & Manual) |
-|Bewinner OV5647|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
-|Arducam IMX219|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/> +physical size <br/>|- medium resolution (8MP)<br/> - no HDR<br/>| [additional Setup](#imx219-arducam-8mp) | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
+|OV5647|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/>|- low resolution (5MP)<br/> - no HDR<br/> - pyhsical size<br/>| Works out of the box | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
+|IMX219|+ fixed focus<br/> + Inexpensive<br/> + M12 lens (**)<br/> +physical size <br/>|- medium resolution (8MP)<br/> - no HDR<br/>| [additional Setup](#imx219-arducam-8mp) | Brightness, Sharpness, Contrast, Saturation, Exposure (Auto & Manual), Gain (Auto & Manual) |
 * (*) Autofocus is a downside for our use-case because the lens assembly will shake during operation
 * (**) M12 lenses are a standard and can be exchanged for other lenses
 
@@ -47,7 +47,11 @@ This should show output similar to following
 
 > NOTE: Do not forget to switch back to RO mode once you are done.
 
-#### IMX219 (Arducam 8MP)
+#### OV5647 (Picamera V1.3, Bewinner)
+
+This was the chip being used for the Picamera v1.3. Lots of generic options exist on Ali-Express. Generally speaking, IMX219 options will always be better than this one, so unless you already have one of those lying around, there is little upside of getting one of those.
+
+#### IMX219 (Arducam 8MP, generic Ali-Express options)
 
 > There are a lot of IMX219 based cameras you can find on Ali-Express for very little money.
 
